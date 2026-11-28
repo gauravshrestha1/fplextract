@@ -21,10 +21,10 @@
             "last_rank": 43648,
             "league_id": 1,
             "phase": 1,
-            "rank": 29103,
-            "rank_count": 1292939,
-            "rank_sort": 29358,
-            "total": 734
+            "rank": 36141,
+            "rank_count": 1292931,
+            "rank_sort": 36450,
+            "total": 732
           },
           {
             "contest": null,
@@ -32,10 +32,10 @@
             "last_rank": 103719,
             "league_id": 1,
             "phase": 5,
-            "rank": 33028,
+            "rank": 53646,
             "rank_count": 1292943,
-            "rank_sort": 33913,
-            "total": 137
+            "rank_sort": 55055,
+            "total": 135
           }
         ],
         "admin_entry": null,
@@ -48,7 +48,7 @@
         "entry_can_leave": false,
         "entry_last_rank": 43648,
         "entry_percentile_rank": 5,
-        "entry_rank": 29103,
+        "entry_rank": 36141,
         "featured_entry_ids": [],
         "has_cup": true,
         "id": 1,
@@ -56,7 +56,7 @@
         "max_entries": null,
         "name": "Arsenal",
         "rank": null,
-        "rank_count": 1292939,
+        "rank_count": 1292931,
         "scoring": "c",
         "short_name": "team-1",
         "start_event": 1
@@ -69,10 +69,10 @@
             "last_rank": 1639,
             "league_id": 170,
             "phase": 1,
-            "rank": 1066,
-            "rank_count": 49480,
-            "rank_sort": 1075,
-            "total": 734
+            "rank": 1286,
+            "rank_count": 49481,
+            "rank_sort": 1292,
+            "total": 732
           },
           {
             "contest": null,
@@ -80,10 +80,10 @@
             "last_rank": 3166,
             "league_id": 170,
             "phase": 5,
-            "rank": 1009,
+            "rank": 1574,
             "rank_count": 49480,
-            "rank_sort": 1038,
-            "total": 137
+            "rank_sort": 1611,
+            "total": 135
           }
         ],
         "admin_entry": null,
@@ -96,7 +96,7 @@
         "entry_can_leave": false,
         "entry_last_rank": 1639,
         "entry_percentile_rank": 5,
-        "entry_rank": 1066,
+        "entry_rank": 1286,
         "featured_entry_ids": [],
         "has_cup": true,
         "id": 170,
@@ -104,7 +104,7 @@
         "max_entries": null,
         "name": "Nepal",
         "rank": null,
-        "rank_count": 49480,
+        "rank_count": 49481,
         "scoring": "c",
         "short_name": "region-150",
         "start_event": 1
@@ -117,10 +117,10 @@
             "last_rank": 378168,
             "league_id": 276,
             "phase": 1,
-            "rank": 251790,
-            "rank_count": 8885810,
-            "rank_sort": 254234,
-            "total": 734
+            "rank": 311998,
+            "rank_count": 8885575,
+            "rank_sort": 314792,
+            "total": 732
           },
           {
             "contest": null,
@@ -128,10 +128,10 @@
             "last_rank": 763565,
             "league_id": 276,
             "phase": 5,
-            "rank": 267721,
+            "rank": 425339,
             "rank_count": 8885806,
-            "rank_sort": 275250,
-            "total": 137
+            "rank_sort": 436956,
+            "total": 135
           }
         ],
         "admin_entry": null,
@@ -144,7 +144,7 @@
         "entry_can_leave": false,
         "entry_last_rank": 378168,
         "entry_percentile_rank": 5,
-        "entry_rank": 251790,
+        "entry_rank": 311998,
         "featured_entry_ids": [],
         "has_cup": false,
         "id": 276,
@@ -152,7 +152,7 @@
         "max_entries": null,
         "name": "Gameweek 1",
         "rank": null,
-        "rank_count": 8885810,
+        "rank_count": 8885575,
         "scoring": "c",
         "short_name": "event-1",
         "start_event": 1
@@ -165,10 +165,10 @@
             "last_rank": 378200,
             "league_id": 314,
             "phase": 1,
-            "rank": 251802,
-            "rank_count": 11287417,
-            "rank_sort": 254246,
-            "total": 734
+            "rank": 312018,
+            "rank_count": 11287002,
+            "rank_sort": 314812,
+            "total": 732
           },
           {
             "contest": null,
@@ -176,10 +176,10 @@
             "last_rank": 874854,
             "league_id": 314,
             "phase": 5,
-            "rank": 293133,
+            "rank": 467781,
             "rank_count": 11287406,
-            "rank_sort": 300662,
-            "total": 137
+            "rank_sort": 479398,
+            "total": 135
           }
         ],
         "admin_entry": null,
@@ -192,7 +192,7 @@
         "entry_can_leave": false,
         "entry_last_rank": 378200,
         "entry_percentile_rank": 5,
-        "entry_rank": 251802,
+        "entry_rank": 312018,
         "featured_entry_ids": [],
         "has_cup": true,
         "id": 314,
@@ -200,7 +200,7 @@
         "max_entries": null,
         "name": "Overall",
         "rank": null,
-        "rank_count": 11287417,
+        "rank_count": 11287002,
         "scoring": "c",
         "short_name": "overall",
         "start_event": 1
@@ -209,14 +209,14 @@
         "active_phases": [
           {
             "contest": null,
-            "entry_percentile_rank": 25,
+            "entry_percentile_rank": 20,
             "last_rank": 6,
             "league_id": 150632,
             "phase": 1,
-            "rank": 4,
+            "rank": 5,
             "rank_count": 25,
-            "rank_sort": 4,
-            "total": 734
+            "rank_sort": 5,
+            "total": 732
           },
           {
             "contest": null,
@@ -227,7 +227,7 @@
             "rank": 3,
             "rank_count": 25,
             "rank_sort": 3,
-            "total": 137
+            "total": 135
           }
         ],
         "admin_entry": 776885,
@@ -239,8 +239,8 @@
         "entry_can_invite": false,
         "entry_can_leave": true,
         "entry_last_rank": 6,
-        "entry_percentile_rank": 25,
-        "entry_rank": 4,
+        "entry_percentile_rank": 20,
+        "entry_rank": 5,
         "featured_entry_ids": [],
         "has_cup": true,
         "id": 150632,
@@ -257,14 +257,14 @@
         "active_phases": [
           {
             "contest": null,
-            "entry_percentile_rank": 15,
+            "entry_percentile_rank": 10,
             "last_rank": 1310188,
             "league_id": 2430021,
             "phase": 1,
-            "rank": 720552,
-            "rank_count": 11287408,
-            "rank_sort": 727390,
-            "total": 370
+            "rank": 921488,
+            "rank_count": 11287016,
+            "rank_sort": 929398,
+            "total": 368
           },
           {
             "contest": null,
@@ -272,10 +272,10 @@
             "last_rank": 874854,
             "league_id": 2430021,
             "phase": 5,
-            "rank": 293133,
+            "rank": 467781,
             "rank_count": 11287406,
-            "rank_sort": 300662,
-            "total": 137
+            "rank_sort": 479398,
+            "total": 135
           }
         ],
         "admin_entry": null,
@@ -287,8 +287,8 @@
         "entry_can_invite": false,
         "entry_can_leave": false,
         "entry_last_rank": 1310188,
-        "entry_percentile_rank": 15,
-        "entry_rank": 720552,
+        "entry_percentile_rank": 10,
+        "entry_rank": 921488,
         "featured_entry_ids": [],
         "has_cup": false,
         "id": 2430021,
@@ -296,7 +296,7 @@
         "max_entries": null,
         "name": "Second Chance",
         "rank": null,
-        "rank_count": 11287408,
+        "rank_count": 11287016,
         "scoring": "c",
         "short_name": "sc",
         "start_event": 6
@@ -363,8 +363,8 @@
   "last_deadline_value": 1016,
   "last_deadline_total_transfers": 10,
   "club_badge_src": null,
-  "summary_overall_points": 734,
-  "summary_event_points": 24,
-  "summary_event_rank": 746875,
-  "summary_overall_rank": 251802
+  "summary_overall_points": 732,
+  "summary_event_points": 22,
+  "summary_event_rank": 1391793,
+  "summary_overall_rank": 312018
 }
