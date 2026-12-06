@@ -32,9 +32,9 @@
             "last_rank": 12903,
             "league_id": 1,
             "phase": 6,
-            "rank": 37271,
+            "rank": 37275,
             "rank_count": 1297736,
-            "rank_sort": 38356,
+            "rank_sort": 38360,
             "total": 111
           }
         ],
@@ -128,9 +128,9 @@
             "last_rank": 108084,
             "league_id": 276,
             "phase": 6,
-            "rank": 361316,
+            "rank": 361314,
             "rank_count": 8884107,
-            "rank_sort": 371718,
+            "rank_sort": 371716,
             "total": 111
           }
         ],
@@ -176,9 +176,9 @@
             "last_rank": 121997,
             "league_id": 314,
             "phase": 6,
-            "rank": 401217,
+            "rank": 401214,
             "rank_count": 11324790,
-            "rank_sort": 411619,
+            "rank_sort": 411616,
             "total": 111
           },
           {
@@ -272,9 +272,9 @@
             "last_rank": 496203,
             "league_id": 2430021,
             "phase": 1,
-            "rank": 497441,
+            "rank": 497439,
             "rank_count": 11324790,
-            "rank_sort": 501726,
+            "rank_sort": 501724,
             "total": 509
           },
           {
@@ -283,9 +283,9 @@
             "last_rank": 121997,
             "league_id": 2430021,
             "phase": 6,
-            "rank": 401217,
+            "rank": 401214,
             "rank_count": 11324790,
-            "rank_sort": 411619,
+            "rank_sort": 411616,
             "total": 111
           }
         ],
@@ -299,7 +299,7 @@
         "entry_can_leave": false,
         "entry_last_rank": 496203,
         "entry_percentile_rank": 5,
-        "entry_rank": 497441,
+        "entry_rank": 497439,
         "featured_entry_ids": [],
         "has_cup": false,
         "id": 2430021,
@@ -378,6 +378,6 @@
   "club_badge_src": null,
   "summary_overall_points": 873,
   "summary_event_points": 42,
-  "summary_event_rank": 3323275,
+  "summary_event_rank": 3323267,
   "summary_overall_rank": 196855
 }
