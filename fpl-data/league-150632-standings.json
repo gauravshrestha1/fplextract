@@ -206,23 +206,23 @@
         "total": 756
       },
       {
-        "club_badge_src": "https://fantasy.premierleague.com/gcs/plfpl-production-adobe-approved/plfpl-production/3799384/887ae1d9-135e-4a30-82a7-0fc601ed5994.png",
-        "entry": 1465381,
-        "entry_name": "Nepalese Warriors FC",
-        "event_total": 41,
-        "last_rank": 19,
-        "player_name": "Shishir Joshi",
-        "rank": 18,
-        "rank_sort": 18,
-        "total": 754
-      },
-      {
         "club_badge_src": "https://fantasy.premierleague.com/gcs/plfpl-production-adobe-approved/plfpl-production/4766761/8efac951-b44c-41fd-8187-07743a28d32a.png",
         "entry": 4766761,
         "entry_name": "Eki-tiki-taka",
         "event_total": 27,
         "last_rank": 17,
         "player_name": "Anurag Thapa",
+        "rank": 18,
+        "rank_sort": 18,
+        "total": 753
+      },
+      {
+        "club_badge_src": "https://fantasy.premierleague.com/gcs/plfpl-production-adobe-approved/plfpl-production/3799384/887ae1d9-135e-4a30-82a7-0fc601ed5994.png",
+        "entry": 1465381,
+        "entry_name": "Nepalese Warriors FC",
+        "event_total": 40,
+        "last_rank": 19,
+        "player_name": "Shishir Joshi",
         "rank": 19,
         "rank_sort": 19,
         "total": 753
@@ -295,7 +295,7 @@
       }
     ]
   },
-  "last_updated_data": "2026-12-05T21:52:33Z",
+  "last_updated_data": "2026-12-06T03:12:26Z",
   "new_entries": {
     "has_next": false,
     "page": 1,
