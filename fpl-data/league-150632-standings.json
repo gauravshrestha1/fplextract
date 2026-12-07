@@ -176,12 +176,12 @@
         "club_badge_src": null,
         "entry": 5985005,
         "entry_name": "GP2",
-        "event_total": 41,
+        "event_total": 46,
         "last_rank": 15,
         "player_name": "Dinesh Shrestha",
         "rank": 15,
         "rank_sort": 15,
-        "total": 790
+        "total": 795
       },
       {
         "club_badge_src": null,
@@ -198,12 +198,12 @@
         "club_badge_src": null,
         "entry": 1756357,
         "entry_name": "ysatnaf 11",
-        "event_total": 58,
+        "event_total": 60,
         "last_rank": 20,
         "player_name": "Pablo Emilio",
         "rank": 17,
         "rank_sort": 17,
-        "total": 765
+        "total": 767
       },
       {
         "club_badge_src": "https://fantasy.premierleague.com/gcs/plfpl-production-adobe-approved/plfpl-production/4766761/8efac951-b44c-41fd-8187-07743a28d32a.png",
@@ -251,13 +251,24 @@
       },
       {
         "club_badge_src": null,
+        "entry": 1687776,
+        "entry_name": "NFW",
+        "event_total": 50,
+        "last_rank": 24,
+        "player_name": "Anup Jon",
+        "rank": 22,
+        "rank_sort": 22,
+        "total": 735
+      },
+      {
+        "club_badge_src": null,
         "entry": 1671771,
         "entry_name": "BsalFc",
         "event_total": 41,
         "last_rank": 22,
         "player_name": "Bishal Ghimire",
-        "rank": 22,
-        "rank_sort": 22,
+        "rank": 23,
+        "rank_sort": 23,
         "total": 729
       },
       {
@@ -267,20 +278,9 @@
         "event_total": 37,
         "last_rank": 23,
         "player_name": "Sujan Timalsina",
-        "rank": 23,
-        "rank_sort": 23,
-        "total": 725
-      },
-      {
-        "club_badge_src": null,
-        "entry": 1687776,
-        "entry_name": "NFW",
-        "event_total": 39,
-        "last_rank": 24,
-        "player_name": "Anup Jon",
         "rank": 24,
         "rank_sort": 24,
-        "total": 724
+        "total": 725
       },
       {
         "club_badge_src": null,
@@ -295,7 +295,7 @@
       }
     ]
   },
-  "last_updated_data": "2026-12-07T03:27:24Z",
+  "last_updated_data": "2026-12-07T15:12:54Z",
   "new_entries": {
     "has_next": false,
     "page": 1,
