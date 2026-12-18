@@ -21,9 +21,9 @@
             "last_rank": 11157,
             "league_id": 1,
             "phase": 1,
-            "rank": 33998,
+            "rank": 34000,
             "rank_count": 1301300,
-            "rank_sort": 34193,
+            "rank_sort": 34195,
             "total": 936
           },
           {
@@ -32,9 +32,9 @@
             "last_rank": 6280,
             "league_id": 1,
             "phase": 6,
-            "rank": 151668,
+            "rank": 151672,
             "rank_count": 1301299,
-            "rank_sort": 153853,
+            "rank_sort": 153857,
             "total": 174
           }
         ],
@@ -48,7 +48,7 @@
         "entry_can_leave": false,
         "entry_last_rank": 11157,
         "entry_percentile_rank": 5,
-        "entry_rank": 33998,
+        "entry_rank": 34000,
         "featured_entry_ids": [],
         "has_cup": true,
         "id": 1,
@@ -128,9 +128,9 @@
             "last_rank": 58207,
             "league_id": 276,
             "phase": 6,
-            "rank": 1134972,
+            "rank": 1134973,
             "rank_count": 8882976,
-            "rank_sort": 1153832,
+            "rank_sort": 1153833,
             "total": 174
           }
         ],
@@ -176,9 +176,9 @@
             "last_rank": 64720,
             "league_id": 314,
             "phase": 6,
-            "rank": 1295834,
+            "rank": 1295836,
             "rank_count": 11352449,
-            "rank_sort": 1314694,
+            "rank_sort": 1314696,
             "total": 174
           },
           {
@@ -283,9 +283,9 @@
             "last_rank": 64720,
             "league_id": 2430021,
             "phase": 6,
-            "rank": 1295834,
+            "rank": 1295836,
             "rank_count": 11352449,
-            "rank_sort": 1314694,
+            "rank_sort": 1314696,
             "total": 174
           }
         ],
@@ -407,6 +407,6 @@
   "club_badge_src": null,
   "summary_overall_points": 936,
   "summary_event_points": 41,
-  "summary_event_rank": 9317262,
+  "summary_event_rank": 9317255,
   "summary_overall_rank": 297289
 }
