@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T21:07:41.167103+00:00",
+ "generated_at": "2026-12-20T00:40:18.822344+00:00",
  "current_event": 16,
  "next_event": 17,
  "deadlines": {
@@ -68,8 +68,8 @@
    "expected_goals": "0.00",
    "expected_assists": "0.01",
    "expected_goals_conceded": "14.72",
-   "transfers_in_event": 7860,
-   "transfers_out_event": 3098
+   "transfers_in_event": 9162,
+   "transfers_out_event": 3637
   },
   {
    "id": 2,
@@ -95,8 +95,8 @@
    "expected_goals": "0.00",
    "expected_assists": "0.00",
    "expected_goals_conceded": "0.26",
-   "transfers_in_event": 11,
-   "transfers_out_event": 51
+   "transfers_in_event": 15,
+   "transfers_out_event": 61
   },
   {
    "id": 3,
@@ -122,8 +122,8 @@
    "expected_goals": "0.00",
    "expected_assists": "0.00",
    "expected_goals_conceded": "0.00",
-   "transfers_in_event": 8,
-   "transfers_out_event": 1
+   "transfers_in_event": 9,
+   "transfers_out_event": 2
   },
   {
    "id": 4,
@@ -149,8 +149,8 @@
    "expected_goals": "2.07",
    "expected_assists": "0.36",
    "expected_goals_conceded": "14.98",
-   "transfers_in_event": 8336,
-   "transfers_out_event": 3106
+   "transfers_in_event": 10016,
+   "transfers_out_event": 3690
   },
   {
    "id": 5,
@@ -176,8 +176,8 @@
    "expected_goals": "0.67",
    "expected_assists": "0.73",
    "expected_goals_conceded": "8.54",
-   "transfers_in_event": 1355,
-   "transfers_out_event": 891
+   "transfers_in_event": 1641,
+   "transfers_out_event": 1058
   },
   {
    "id": 6,
@@ -203,8 +203,8 @@
    "expected_goals": "0.26",
    "expected_assists": "0.00",
    "expected_goals_conceded": "3.13",
-   "transfers_in_event": 3172,
-   "transfers_out_event": 416
+   "transfers_in_event": 3775,
+   "transfers_out_event": 485
   },
   {
    "id": 7,
@@ -230,8 +230,8 @@
    "expected_goals": "0.22",
    "expected_assists": "0.68",
    "expected_goals_conceded": "3.18",
-   "transfers_in_event": 32,
-   "transfers_out_event": 72
+   "transfers_in_event": 38,
+   "transfers_out_event": 81
   },
   {
    "id": 8,
@@ -257,8 +257,8 @@
    "expected_goals": "1.26",
    "expected_assists": "1.12",
    "expected_goals_conceded": "11.09",
-   "transfers_in_event": 3923,
-   "transfers_out_event": 5991
+   "transfers_in_event": 4724,
+   "transfers_out_event": 7228
   },
   {
    "id": 9,
@@ -284,8 +284,8 @@
    "expected_goals": "0.02",
    "expected_assists": "0.11",
    "expected_goals_conceded": "3.70",
-   "transfers_in_event": 76,
-   "transfers_out_event": 91
+   "transfers_in_event": 86,
+   "transfers_out_event": 100
   },
   {
    "id": 10,
@@ -311,8 +311,8 @@
    "expected_goals": "0.18",
    "expected_assists": "1.35",
    "expected_goals_conceded": "5.75",
-   "transfers_in_event": 334,
-   "transfers_out_event": 684
+   "transfers_in_event": 396,
+   "transfers_out_event": 803
   },
   {
    "id": 11,
@@ -338,8 +338,8 @@
    "expected_goals": "0.00",
    "expected_assists": "0.01",
    "expected_goals_conceded": "0.53",
-   "transfers_in_event": 27,
-   "transfers_out_event": 109
+   "transfers_in_event": 29,
+   "transfers_out_event": 125
   },
   {
    "id": 12,
@@ -365,8 +365,8 @@
    "expected_goals": "3.63",
    "expected_assists": "1.20",
    "expected_goals_conceded": "5.10",
-   "transfers_in_event": 84,
-   "transfers_out_event": 791
+   "transfers_in_event": 94,
+   "transfers_out_event": 923
   },
   {
    "id": 13,
@@ -392,8 +392,8 @@
    "expected_goals": "0.61",
    "expected_assists": "3.23",
    "expected_goals_conceded": "12.02",
-   "transfers_in_event": 1668,
-   "transfers_out_event": 2849
+   "transfers_in_event": 1959,
+   "transfers_out_event": 3400
   },
   {
    "id": 14,
@@ -419,8 +419,8 @@
    "expected_goals": "1.65",
    "expected_assists": "0.65",
    "expected_goals_conceded": "6.76",
-   "transfers_in_event": 198,
-   "transfers_out_event": 658
+   "transfers_in_event": 234,
+   "transfers_out_event": 778
   },
   {
    "id": 15,
@@ -446,8 +446,8 @@
    "expected_goals": "3.71",
    "expected_assists": "3.65",
    "expected_goals_conceded": "12.78",
-   "transfers_in_event": 21085,
-   "transfers_out_event": 1889
+   "transfers_in_event": 24827,
+   "transfers_out_event": 2276
   },
   {
    "id": 16,
@@ -473,8 +473,8 @@
    "expected_goals": "1.69",
    "expected_assists": "2.12",
    "expected_goals_conceded": "10.06",
-   "transfers_in_event": 282,
-   "transfers_out_event": 796
+   "transfers_in_event": 328,
+   "transfers_out_event": 905
   },
   {
    "id": 17,
@@ -500,8 +500,8 @@
    "expected_goals": "1.50",
    "expected_assists": "0.68",
    "expected_goals_conceded": "5.04",
-   "transfers_in_event": 29,
-   "transfers_out_event": 73
+   "transfers_in_event": 34,
+   "transfers_out_event": 91
   },
   {
    "id": 18,
@@ -554,8 +554,8 @@
    "expected_goals": "0.21",
    "expected_assists": "0.05",
    "expected_goals_conceded": "1.58",
-   "transfers_in_event": 1,
-   "transfers_out_event": 59
+   "transfers_in_event": 2,
+   "transfers_out_event": 62
   },
   {
    "id": 20,
@@ -581,8 +581,8 @@
    "expected_goals": "0.00",
    "expected_assists": "0.13",
    "expected_goals_conceded": "1.26",
-   "transfers_in_event": 17,
-   "transfers_out_event": 13
+   "transfers_in_event": 19,
+   "transfers_out_event": 18
   },
   {
    "id": 22,
@@ -689,8 +689,8 @@
    "expected_goals": "2.02",
    "expected_assists": "1.14",
    "expected_goals_conceded": "4.43",
-   "transfers_in_event": 295,
-   "transfers_out_event": 451
+   "transfers_in_event": 339,
+   "transfers_out_event": 518
   },
   {
    "id": 26,
@@ -716,8 +716,8 @@
    "expected_goals": "4.31",
    "expected_assists": "0.84",
    "expected_goals_conceded": "11.35",
-   "transfers_in_event": 5493,
-   "transfers_out_event": 2067
+   "transfers_in_event": 6558,
+   "transfers_out_event": 2397
   },
   {
    "id": 27,
@@ -744,7 +744,7 @@
    "expected_assists": "0.00",
    "expected_goals_conceded": "0.00",
    "transfers_in_event": 0,
-   "transfers_out_event": 12
+   "transfers_out_event": 14
   },
   {
    "id": 31,
@@ -770,8 +770,8 @@
    "expected_goals": "0.64",
    "expected_assists": "0.07",
    "expected_goals_conceded": "11.32",
-   "transfers_in_event": 1284,
-   "transfers_out_event": 13886
+   "transfers_in_event": 1491,
+   "transfers_out_event": 16405
   },
   {
    "id": 452,
@@ -797,8 +797,8 @@
    "expected_goals": "1.50",
    "expected_assists": "0.74",
    "expected_goals_conceded": "10.65",
-   "transfers_in_event": 226,
-   "transfers_out_event": 475
+   "transfers_in_event": 254,
+   "transfers_out_event": 562
   },
   {
    "id": 557,
@@ -824,8 +824,8 @@
    "expected_goals": "1.07",
    "expected_assists": "1.65",
    "expected_goals_conceded": "6.64",
-   "transfers_in_event": 484,
-   "transfers_out_event": 541
+   "transfers_in_event": 554,
+   "transfers_out_event": 637
   },
   {
    "id": 29,
@@ -851,8 +851,8 @@
    "expected_goals": "0.00",
    "expected_assists": "0.00",
    "expected_goals_conceded": "3.77",
-   "transfers_in_event": 10,
-   "transfers_out_event": 20
+   "transfers_in_event": 12,
+   "transfers_out_event": 23
   },
   {
    "id": 30,
@@ -879,7 +879,7 @@
    "expected_assists": "0.00",
    "expected_goals_conceded": "0.00",
    "transfers_in_event": 0,
-   "transfers_out_event": 7
+   "transfers_out_event": 8
   },
   {
    "id": 32,
@@ -905,8 +905,8 @@
    "expected_goals": "0.21",
    "expected_assists": "0.74",
    "expected_goals_conceded": "14.73",
-   "transfers_in_event": 220,
-   "transfers_out_event": 575
+   "transfers_in_event": 260,
+   "transfers_out_event": 699
   },
   {
    "id": 33,
@@ -932,8 +932,8 @@
    "expected_goals": "0.20",
    "expected_assists": "0.03",
    "expected_goals_conceded": "7.34",
-   "transfers_in_event": 48,
-   "transfers_out_event": 55
+   "transfers_in_event": 58,
+   "transfers_out_event": 64
   },
   {
    "id": 34,
@@ -959,8 +959,8 @@
    "expected_goals": "1.21",
    "expected_assists": "0.58",
    "expected_goals_conceded": "16.35",
-   "transfers_in_event": 79,
-   "transfers_out_event": 165
+   "transfers_in_event": 94,
+   "transfers_out_event": 193
   },
   {
    "id": 35,
@@ -986,8 +986,8 @@
    "expected_goals": "0.00",
    "expected_assists": "0.00",
    "expected_goals_conceded": "0.22",
-   "transfers_in_event": 2,
-   "transfers_out_event": 6
+   "transfers_in_event": 3,
+   "transfers_out_event": 7
   },
   {
    "id": 36,
@@ -1013,8 +1013,8 @@
    "expected_goals": "0.56",
    "expected_assists": "0.82",
    "expected_goals_conceded": "18.52",
-   "transfers_in_event": 208,
-   "transfers_out_event": 132
+   "transfers_in_event": 239,
+   "transfers_out_event": 156
   },
   {
    "id": 37,
@@ -1040,8 +1040,8 @@
    "expected_goals": "0.60",
    "expected_assists": "0.25",
    "expected_goals_conceded": "22.76",
-   "transfers_in_event": 7,
-   "transfers_out_event": 1086
+   "transfers_in_event": 8,
+   "transfers_out_event": 1258
   },
   {
    "id": 38,
@@ -1068,7 +1068,7 @@
    "expected_assists": "0.00",
    "expected_goals_conceded": "0.00",
    "transfers_in_event": 0,
-   "transfers_out_event": 254
+   "transfers_out_event": 304
   },
   {
    "id": 39,
@@ -1095,7 +1095,7 @@
    "expected_assists": "0.00",
    "expected_goals_conceded": "0.00",
    "transfers_in_event": 0,
-   "transfers_out_event": 9
+   "transfers_out_event": 12
   },
   {
    "id": 41,
@@ -1121,8 +1121,8 @@
    "expected_goals": "2.15",
    "expected_assists": "1.79",
    "expected_goals_conceded": "11.50",
-   "transfers_in_event": 132,
-   "transfers_out_event": 276
+   "transfers_in_event": 158,
+   "transfers_out_event": 325
   },
   {
    "id": 44,
@@ -1149,7 +1149,7 @@
    "expected_assists": "0.00",
    "expected_goals_conceded": "0.00",
    "transfers_in_event": 0,
-   "transfers_out_event": 4
+   "transfers_out_event": 5
   },
   {
    "id": 45,
@@ -1157,8 +1157,8 @@
    "full_name": "John McGinn",
    "team": "AVL",
    "pos": "MID",
-   "price": 5.4,
-   "cost_change_event": 0,
+   "price": 5.3,
+   "cost_change_event": -1,
    "selected_by_percent": "3.5",
    "form": "2.0",
    "points_per_game": "3.7",
@@ -1175,8 +1175,8 @@
    "expected_goals": "3.47",
    "expected_assists": "2.36",
    "expected_goals_conceded": "20.12",
-   "transfers_in_event": 659,
-   "transfers_out_event": 3161
+   "transfers_in_event": 763,
+   "transfers_out_event": 4077
   },
   {
    "id": 46,
@@ -1203,7 +1203,7 @@
    "expected_assists": "0.23",
    "expected_goals_conceded": "10.13",
    "transfers_in_event": 21,
-   "transfers_out_event": 50
+   "transfers_out_event": 57
   },
   {
    "id": 47,
@@ -1229,8 +1229,8 @@
    "expected_goals": "0.49",
    "expected_assists": "0.45",
    "expected_goals_conceded": "20.94",
-   "transfers_in_event": 45,
-   "transfers_out_event": 179
+   "transfers_in_event": 58,
+   "transfers_out_event": 201
   },
   {
    "id": 48,
@@ -1310,8 +1310,8 @@
    "expected_goals": "0.00",
    "expected_assists": "0.00",
    "expected_goals_conceded": "0.00",
-   "transfers_in_event": 22,
-   "transfers_out_event": 109
+   "transfers_in_event": 28,
+   "transfers_out_event": 132
   },
   {
    "id": 51,
@@ -1337,8 +1337,8 @@
    "expected_goals": "0.07",
    "expected_assists": "0.18",
    "expected_goals_conceded": "7.57",
-   "transfers_in_event": 416,
-   "transfers_out_event": 301
+   "transfers_in_event": 516,
+   "transfers_out_event": 353
   },
   {
    "id": 52,
@@ -1364,8 +1364,8 @@
    "expected_goals": "1.69",
    "expected_assists": "0.21",
    "expected_goals_conceded": "10.39",
-   "transfers_in_event": 2595,
-   "transfers_out_event": 1021
+   "transfers_in_event": 2990,
+   "transfers_out_event": 1206
   },
   {
    "id": 53,
@@ -1391,8 +1391,8 @@
    "expected_goals": "2.67",
    "expected_assists": "1.98",
    "expected_goals_conceded": "12.36",
-   "transfers_in_event": 3082,
-   "transfers_out_event": 5327
+   "transfers_in_event": 3554,
+   "transfers_out_event": 6367
   },
   {
    "id": 54,
@@ -1418,8 +1418,8 @@
    "expected_goals": "0.74",
    "expected_assists": "0.41",
    "expected_goals_conceded": "12.33",
-   "transfers_in_event": 166,
-   "transfers_out_event": 113
+   "transfers_in_event": 194,
+   "transfers_out_event": 135
   },
   {
    "id": 55,
@@ -1446,7 +1446,7 @@
    "expected_assists": "0.00",
    "expected_goals_conceded": "0.00",
    "transfers_in_event": 0,
-   "transfers_out_event": 136
+   "transfers_out_event": 152
   },
   {
    "id": 56,
@@ -1472,8 +1472,8 @@
    "expected_goals": "0.00",
    "expected_assists": "0.00",
    "expected_goals_conceded": "2.69",
-   "transfers_in_event": 76,
-   "transfers_out_event": 52
+   "transfers_in_event": 85,
+   "transfers_out_event": 64
   },
   {
    "id": 160,
@@ -1499,8 +1499,8 @@
    "expected_goals": "0.09",
    "expected_assists": "0.05",
    "expected_goals_conceded": "0.49",
-   "transfers_in_event": 1,
-   "transfers_out_event": 92
+   "transfers_in_event": 3,
+   "transfers_out_event": 102
   },
   {
    "id": 166,
@@ -1526,8 +1526,8 @@
    "expected_goals": "6.46",
    "expected_assists": "1.22",
    "expected_goals_conceded": "14.73",
-   "transfers_in_event": 22677,
-   "transfers_out_event": 9776
+   "transfers_in_event": 26000,
+   "transfers_out_event": 11809
   },
   {
    "id": 582,
@@ -1553,8 +1553,8 @@
    "expected_goals": "1.16",
    "expected_assists": "0.00",
    "expected_goals_conceded": "2.05",
-   "transfers_in_event": 122,
-   "transfers_out_event": 348
+   "transfers_in_event": 152,
+   "transfers_out_event": 422
   },
   {
    "id": 596,
@@ -1580,8 +1580,8 @@
    "expected_goals": "0.03",
    "expected_assists": "0.02",
    "expected_goals_conceded": "2.48",
-   "transfers_in_event": 10,
-   "transfers_out_event": 6
+   "transfers_in_event": 11,
+   "transfers_out_event": 7
   },
   {
    "id": 597,
@@ -1607,8 +1607,8 @@
    "expected_goals": "0.00",
    "expected_assists": "0.01",
    "expected_goals_conceded": "19.48",
-   "transfers_in_event": 1056,
-   "transfers_out_event": 1382
+   "transfers_in_event": 1181,
+   "transfers_out_event": 1617
   },
   {
    "id": 606,
@@ -1634,8 +1634,8 @@
    "expected_goals": "0.00",
    "expected_assists": "0.00",
    "expected_goals_conceded": "0.00",
-   "transfers_in_event": 10,
-   "transfers_out_event": 16
+   "transfers_in_event": 13,
+   "transfers_out_event": 19
   },
   {
    "id": 607,
@@ -1662,7 +1662,7 @@
    "expected_assists": "0.00",
    "expected_goals_conceded": "0.00",
    "transfers_in_event": 0,
-   "transfers_out_event": 4
+   "transfers_out_event": 5
   },
   {
    "id": 611,
@@ -1688,8 +1688,8 @@
    "expected_goals": "0.00",
    "expected_assists": "0.14",
    "expected_goals_conceded": "4.71",
-   "transfers_in_event": 45,
-   "transfers_out_event": 80
+   "transfers_in_event": 53,
+   "transfers_out_event": 97
   },
   {
    "id": 618,
@@ -1715,8 +1715,8 @@
    "expected_goals": "0.84",
    "expected_assists": "0.26",
    "expected_goals_conceded": "5.58",
-   "transfers_in_event": 9,
-   "transfers_out_event": 132
+   "transfers_in_event": 12,
+   "transfers_out_event": 152
   },
   {
    "id": 630,
@@ -1742,8 +1742,8 @@
    "expected_goals": "0.22",
    "expected_assists": "0.30",
    "expected_goals_conceded": "6.67",
-   "transfers_in_event": 47,
-   "transfers_out_event": 18
+   "transfers_in_event": 58,
+   "transfers_out_event": 23
   },
   {
    "id": 631,
@@ -1769,8 +1769,8 @@
    "expected_goals": "0.51",
    "expected_assists": "0.78",
    "expected_goals_conceded": "5.97",
-   "transfers_in_event": 156,
-   "transfers_out_event": 116
+   "transfers_in_event": 177,
+   "transfers_out_event": 136
   },
   {
    "id": 667,
@@ -1796,8 +1796,8 @@
    "expected_goals": "0.00",
    "expected_assists": "0.00",
    "expected_goals_conceded": "0.00",
-   "transfers_in_event": 47,
-   "transfers_out_event": 97
+   "transfers_in_event": 59,
+   "transfers_out_event": 114
   },
   {
    "id": 672,
@@ -1823,7 +1823,7 @@
    "expected_goals": "0.00",
    "expected_assists": "0.00",
    "expected_goals_conceded": "0.00",
-   "transfers_in_event": 15,
+   "transfers_in_event": 20,
    "transfers_out_event": 4
   },
   {
@@ -1849,9 +1849,9 @@
    "ict_index": "24.0",
    "expected_goals": "0.00",
    "expected_assists": "0.00",
-   "expected_goals_conceded": "21.83",
-   "transfers_in_event": 844,
-   "transfers_out_event": 922
+   "expected_goals_conceded": "21.82",
+   "transfers_in_event": 1015,
+   "transfers_out_event": 1124
   },
   {
    "id": 58,
@@ -1877,8 +1877,8 @@
    "expected_goals": "0.00",
    "expected_assists": "0.00",
    "expected_goals_conceded": "0.00",
-   "transfers_in_event": 113,
-   "transfers_out_event": 684
+   "transfers_in_event": 138,
+   "transfers_out_event": 820
   },
   {
    "id": 59,
@@ -1905,7 +1905,7 @@
    "expected_assists": "0.00",
    "expected_goals_conceded": "0.00",
    "transfers_in_event": 0,
-   "transfers_out_event": 21
+   "transfers_out_event": 23
   },
   {
    "id": 60,
@@ -1915,7 +1915,7 @@
    "pos": "DEF",
    "price": 5.9,
    "cost_change_event": 0,
-   "selected_by_percent": "13.0",
+   "selected_by_percent": "13.1",
    "form": "6.7",
    "points_per_game": "5.1",
    "total_points": 82,
@@ -1928,11 +1928,11 @@
    "assists": 2,
    "clean_sheets": 5,
    "ict_index": "63.9",
-   "expected_goals": "1.05",
+   "expected_goals": "1.04",
    "expected_assists": "1.29",
-   "expected_goals_conceded": "21.83",
-   "transfers_in_event": 12573,
-   "transfers_out_event": 1961
+   "expected_goals_conceded": "21.82",
+   "transfers_in_event": 14583,
+   "transfers_out_event": 2465
   },
   {
    "id": 61,
@@ -1956,10 +1956,10 @@
    "clean_sheets": 5,
    "ict_index": "53.3",
    "expected_goals": "0.24",
-   "expected_assists": "1.43",
-   "expected_goals_conceded": "21.83",
-   "transfers_in_event": 281,
-   "transfers_out_event": 1562
+   "expected_assists": "1.42",
+   "expected_goals_conceded": "21.82",
+   "transfers_in_event": 335,
+   "transfers_out_event": 1912
   },
   {
    "id": 62,
@@ -1985,8 +1985,8 @@
    "expected_goals": "0.00",
    "expected_assists": "0.01",
    "expected_goals_conceded": "1.40",
-   "transfers_in_event": 34,
-   "transfers_out_event": 33
+   "transfers_in_event": 43,
+   "transfers_out_event": 40
   },
   {
    "id": 63,
@@ -2012,8 +2012,8 @@
    "expected_goals": "0.00",
    "expected_assists": "0.00",
    "expected_goals_conceded": "0.00",
-   "transfers_in_event": 10,
-   "transfers_out_event": 11
+   "transfers_in_event": 11,
+   "transfers_out_event": 12
   },
   {
    "id": 64,
@@ -2039,8 +2039,8 @@
    "expected_goals": "0.72",
    "expected_assists": "0.54",
    "expected_goals_conceded": "19.18",
-   "transfers_in_event": 162,
-   "transfers_out_event": 127
+   "transfers_in_event": 193,
+   "transfers_out_event": 148
   },
   {
    "id": 65,
@@ -2093,8 +2093,8 @@
    "expected_goals": "0.00",
    "expected_assists": "0.00",
    "expected_goals_conceded": "0.00",
-   "transfers_in_event": 42,
-   "transfers_out_event": 57
+   "transfers_in_event": 48,
+   "transfers_out_event": 71
   },
   {
    "id": 67,
@@ -2120,8 +2120,8 @@
    "expected_goals": "3.61",
    "expected_assists": "1.26",
    "expected_goals_conceded": "18.45",
-   "transfers_in_event": 148,
-   "transfers_out_event": 2430
+   "transfers_in_event": 164,
+   "transfers_out_event": 2902
   },
   {
    "id": 68,
@@ -2144,11 +2144,11 @@
    "assists": 1,
    "clean_sheets": 5,
    "ict_index": "116.6",
-   "expected_goals": "4.96",
-   "expected_assists": "3.01",
+   "expected_goals": "4.93",
+   "expected_assists": "2.99",
    "expected_goals_conceded": "19.09",
-   "transfers_in_event": 4552,
-   "transfers_out_event": 37822
+   "transfers_in_event": 5272,
+   "transfers_out_event": 45493
   },
   {
    "id": 69,
@@ -2174,8 +2174,8 @@
    "expected_goals": "1.32",
    "expected_assists": "1.43",
    "expected_goals_conceded": "13.72",
-   "transfers_in_event": 141,
-   "transfers_out_event": 1231
+   "transfers_in_event": 151,
+   "transfers_out_event": 1499
   },
   {
    "id": 70,
@@ -2200,9 +2200,9 @@
    "ict_index": "77.7",
    "expected_goals": "2.95",
    "expected_assists": "2.02",
-   "expected_goals_conceded": "11.84",
-   "transfers_in_event": 560,
-   "transfers_out_event": 1597
+   "expected_goals_conceded": "11.83",
+   "transfers_in_event": 637,
+   "transfers_out_event": 1901
   },
   {
    "id": 71,
@@ -2228,8 +2228,8 @@
    "expected_goals": "0.08",
    "expected_assists": "0.39",
    "expected_goals_conceded": "9.16",
-   "transfers_in_event": 13,
-   "transfers_out_event": 42
+   "transfers_in_event": 16,
+   "transfers_out_event": 48
   },
   {
    "id": 72,
@@ -2256,7 +2256,7 @@
    "expected_assists": "0.30",
    "expected_goals_conceded": "2.74",
    "transfers_in_event": 15,
-   "transfers_out_event": 18
+   "transfers_out_event": 22
   },
   {
    "id": 73,
@@ -2267,10 +2267,10 @@
    "price": 5.0,
    "cost_change_event": 0,
    "selected_by_percent": "0.3",
-   "form": "3.2",
-   "points_per_game": "2.8",
-   "total_points": 45,
-   "event_points": 4,
+   "form": "3.5",
+   "points_per_game": "2.9",
+   "total_points": 47,
+   "event_points": 6,
    "status": "a",
    "news": "",
    "chance_of_playing_next_round": 100,
@@ -2280,10 +2280,10 @@
    "clean_sheets": 5,
    "ict_index": "26.1",
    "expected_goals": "0.20",
-   "expected_assists": "0.66",
-   "expected_goals_conceded": "15.98",
-   "transfers_in_event": 127,
-   "transfers_out_event": 104
+   "expected_assists": "0.67",
+   "expected_goals_conceded": "15.97",
+   "transfers_in_event": 139,
+   "transfers_out_event": 117
   },
   {
    "id": 74,
@@ -2308,8 +2308,8 @@
    "ict_index": "11.0",
    "expected_goals": "0.60",
    "expected_assists": "0.27",
-   "expected_goals_conceded": "3.28",
-   "transfers_in_event": 10,
+   "expected_goals_conceded": "3.27",
+   "transfers_in_event": 12,
    "transfers_out_event": 23
   },
   {
@@ -2336,8 +2336,8 @@
    "expected_goals": "1.18",
    "expected_assists": "0.99",
    "expected_goals_conceded": "7.34",
-   "transfers_in_event": 10,
-   "transfers_out_event": 45
+   "transfers_in_event": 17,
+   "transfers_out_event": 52
   },
   {
    "id": 76,
@@ -2390,8 +2390,8 @@
    "expected_goals": "0.93",
    "expected_assists": "0.52",
    "expected_goals_conceded": "3.08",
-   "transfers_in_event": 37,
-   "transfers_out_event": 29
+   "transfers_in_event": 45,
+   "transfers_out_event": 34
   },
   {
    "id": 78,
@@ -2415,10 +2415,10 @@
    "clean_sheets": 1,
    "ict_index": "14.2",
    "expected_goals": "1.73",
-   "expected_assists": "0.46",
+   "expected_assists": "0.45",
    "expected_goals_conceded": "6.28",
-   "transfers_in_event": 318,
-   "transfers_out_event": 2004
+   "transfers_in_event": 345,
+   "transfers_out_event": 2309
   },
   {
    "id": 79,
@@ -2428,7 +2428,7 @@
    "pos": "FWD",
    "price": 6.8,
    "cost_change_event": 0,
-   "selected_by_percent": "32.9",
+   "selected_by_percent": "32.8",
    "form": "3.5",
    "points_per_game": "5.1",
    "total_points": 82,
@@ -2444,8 +2444,8 @@
    "expected_goals": "6.11",
    "expected_assists": "1.42",
    "expected_goals_conceded": "18.99",
-   "transfers_in_event": 5372,
-   "transfers_out_event": 65550
+   "transfers_in_event": 6334,
+   "transfers_out_event": 76737
   },
   {
    "id": 80,
@@ -2498,8 +2498,8 @@
    "expected_goals": "0.64",
    "expected_assists": "0.05",
    "expected_goals_conceded": "1.04",
-   "transfers_in_event": 124,
-   "transfers_out_event": 121
+   "transfers_in_event": 136,
+   "transfers_out_event": 144
   },
   {
    "id": 566,
@@ -2507,8 +2507,8 @@
    "full_name": "Ant\u00f3nio Jo\u00e3o Pereira de Albuquerque Tavares da Silva",
    "team": "BOU",
    "pos": "DEF",
-   "price": 5.2,
-   "cost_change_event": 0,
+   "price": 5.3,
+   "cost_change_event": 1,
    "selected_by_percent": "7.4",
    "form": "5.7",
    "points_per_game": "4.6",
@@ -2522,11 +2522,11 @@
    "assists": 0,
    "clean_sheets": 5,
    "ict_index": "65.6",
-   "expected_goals": "2.85",
+   "expected_goals": "2.81",
    "expected_assists": "0.76",
-   "expected_goals_conceded": "21.83",
-   "transfers_in_event": 6288,
-   "transfers_out_event": 658
+   "expected_goals_conceded": "21.82",
+   "transfers_in_event": 7931,
+   "transfers_out_event": 768
   },
   {
    "id": 573,
@@ -2553,7 +2553,7 @@
    "expected_assists": "0.00",
    "expected_goals_conceded": "0.00",
    "transfers_in_event": 1,
-   "transfers_out_event": 21
+   "transfers_out_event": 25
   },
   {
    "id": 608,
@@ -2579,8 +2579,8 @@
    "expected_goals": "0.10",
    "expected_assists": "0.00",
    "expected_goals_conceded": "0.61",
-   "transfers_in_event": 29,
-   "transfers_out_event": 36
+   "transfers_in_event": 30,
+   "transfers_out_event": 46
   },
   {
    "id": 615,
@@ -2606,8 +2606,8 @@
    "expected_goals": "0.00",
    "expected_assists": "0.00",
    "expected_goals_conceded": "0.00",
-   "transfers_in_event": 14,
-   "transfers_out_event": 28
+   "transfers_in_event": 16,
+   "transfers_out_event": 31
   },
   {
    "id": 82,
@@ -2633,8 +2633,8 @@
    "expected_goals": "0.00",
    "expected_assists": "0.05",
    "expected_goals_conceded": "24.76",
-   "transfers_in_event": 927,
-   "transfers_out_event": 17559
+   "transfers_in_event": 953,
+   "transfers_out_event": 19861
   },
   {
    "id": 83,
@@ -2660,8 +2660,8 @@
    "expected_goals": "0.00",
    "expected_assists": "0.00",
    "expected_goals_conceded": "1.56",
-   "transfers_in_event": 739,
-   "transfers_out_event": 32
+   "transfers_in_event": 856,
+   "transfers_out_event": 40
   },
   {
    "id": 84,
@@ -2687,8 +2687,8 @@
    "expected_goals": "0.51",
    "expected_assists": "0.05",
    "expected_goals_conceded": "2.81",
-   "transfers_in_event": 8,
-   "transfers_out_event": 142
+   "transfers_in_event": 10,
+   "transfers_out_event": 169
   },
   {
    "id": 85,
@@ -2714,8 +2714,8 @@
    "expected_goals": "0.42",
    "expected_assists": "0.23",
    "expected_goals_conceded": "17.23",
-   "transfers_in_event": 1183,
-   "transfers_out_event": 277
+   "transfers_in_event": 1414,
+   "transfers_out_event": 324
   },
   {
    "id": 86,
@@ -2723,8 +2723,8 @@
    "full_name": "Keane Lewis-Potter",
    "team": "BRE",
    "pos": "MID",
-   "price": 5.6,
-   "cost_change_event": 0,
+   "price": 5.7,
+   "cost_change_event": 1,
    "selected_by_percent": "4.0",
    "form": "5.7",
    "points_per_game": "4.6",
@@ -2741,8 +2741,8 @@
    "expected_goals": "2.91",
    "expected_assists": "1.95",
    "expected_goals_conceded": "22.39",
-   "transfers_in_event": 10349,
-   "transfers_out_event": 2512
+   "transfers_in_event": 12843,
+   "transfers_out_event": 2893
   },
   {
    "id": 87,
@@ -2768,8 +2768,8 @@
    "expected_goals": "1.42",
    "expected_assists": "0.54",
    "expected_goals_conceded": "24.30",
-   "transfers_in_event": 6554,
-   "transfers_out_event": 1256
+   "transfers_in_event": 7835,
+   "transfers_out_event": 1513
   },
   {
    "id": 88,
@@ -2795,8 +2795,8 @@
    "expected_goals": "1.04",
    "expected_assists": "1.46",
    "expected_goals_conceded": "23.24",
-   "transfers_in_event": 5028,
-   "transfers_out_event": 1827
+   "transfers_in_event": 5877,
+   "transfers_out_event": 2154
   },
   {
    "id": 89,
@@ -2823,7 +2823,7 @@
    "expected_assists": "0.00",
    "expected_goals_conceded": "0.00",
    "transfers_in_event": 1,
-   "transfers_out_event": 29
+   "transfers_out_event": 33
   },
   {
    "id": 90,
@@ -2850,7 +2850,7 @@
    "expected_assists": "0.08",
    "expected_goals_conceded": "6.40",
    "transfers_in_event": 3,
-   "transfers_out_event": 13
+   "transfers_out_event": 16
   },
   {
    "id": 92,
@@ -2876,8 +2876,8 @@
    "expected_goals": "0.00",
    "expected_assists": "0.00",
    "expected_goals_conceded": "0.00",
-   "transfers_in_event": 4,
-   "transfers_out_event": 4
+   "transfers_in_event": 7,
+   "transfers_out_event": 5
   },
   {
    "id": 93,
@@ -2904,7 +2904,7 @@
    "expected_assists": "0.54",
    "expected_goals_conceded": "5.81",
    "transfers_in_event": 3,
-   "transfers_out_event": 164
+   "transfers_out_event": 202
   },
   {
    "id": 94,
@@ -2930,8 +2930,8 @@
    "expected_goals": "3.82",
    "expected_assists": "0.78",
    "expected_goals_conceded": "18.95",
-   "transfers_in_event": 764,
-   "transfers_out_event": 9633
+   "transfers_in_event": 892,
+   "transfers_out_event": 11158
   },
   {
    "id": 95,
@@ -2957,8 +2957,8 @@
    "expected_goals": "2.58",
    "expected_assists": "1.52",
    "expected_goals_conceded": "16.54",
-   "transfers_in_event": 20114,
-   "transfers_out_event": 433
+   "transfers_in_event": 23391,
+   "transfers_out_event": 514
   },
   {
    "id": 96,
@@ -2984,8 +2984,8 @@
    "expected_goals": "0.49",
    "expected_assists": "2.66",
    "expected_goals_conceded": "12.50",
-   "transfers_in_event": 216,
-   "transfers_out_event": 178
+   "transfers_in_event": 246,
+   "transfers_out_event": 212
   },
   {
    "id": 97,
@@ -3011,8 +3011,8 @@
    "expected_goals": "0.18",
    "expected_assists": "0.94",
    "expected_goals_conceded": "6.88",
-   "transfers_in_event": 23,
-   "transfers_out_event": 16
+   "transfers_in_event": 24,
+   "transfers_out_event": 20
   },
   {
    "id": 98,
@@ -3038,8 +3038,8 @@
    "expected_goals": "0.61",
    "expected_assists": "0.98",
    "expected_goals_conceded": "24.52",
-   "transfers_in_event": 391,
-   "transfers_out_event": 735
+   "transfers_in_event": 467,
+   "transfers_out_event": 892
   },
   {
    "id": 99,
@@ -3065,7 +3065,7 @@
    "expected_goals": "0.00",
    "expected_assists": "0.00",
    "expected_goals_conceded": "0.00",
-   "transfers_in_event": 1,
+   "transfers_in_event": 3,
    "transfers_out_event": 0
   },
   {
@@ -3092,8 +3092,8 @@
    "expected_goals": "1.18",
    "expected_assists": "0.60",
    "expected_goals_conceded": "1.24",
-   "transfers_in_event": 9,
-   "transfers_out_event": 13
+   "transfers_in_event": 11,
+   "transfers_out_event": 16
   },
   {
    "id": 102,
@@ -3119,8 +3119,8 @@
    "expected_goals": "0.25",
    "expected_assists": "0.94",
    "expected_goals_conceded": "10.12",
-   "transfers_in_event": 97,
-   "transfers_out_event": 88
+   "transfers_in_event": 115,
+   "transfers_out_event": 103
   },
   {
    "id": 103,
@@ -3173,8 +3173,8 @@
    "expected_goals": "3.33",
    "expected_assists": "1.29",
    "expected_goals_conceded": "18.99",
-   "transfers_in_event": 1193,
-   "transfers_out_event": 348
+   "transfers_in_event": 1398,
+   "transfers_out_event": 405
   },
   {
    "id": 106,
@@ -3184,7 +3184,7 @@
    "pos": "FWD",
    "price": 7.8,
    "cost_change_event": 0,
-   "selected_by_percent": "8.0",
+   "selected_by_percent": "8.1",
    "form": "2.7",
    "points_per_game": "3.5",
    "total_points": 46,
@@ -3200,8 +3200,8 @@
    "expected_goals": "6.27",
    "expected_assists": "1.52",
    "expected_goals_conceded": "18.57",
-   "transfers_in_event": 19170,
-   "transfers_out_event": 1091
+   "transfers_in_event": 24229,
+   "transfers_out_event": 1288
   },
   {
    "id": 107,
@@ -3227,8 +3227,8 @@
    "expected_goals": "0.00",
    "expected_assists": "0.00",
    "expected_goals_conceded": "0.00",
-   "transfers_in_event": 20,
-   "transfers_out_event": 145
+   "transfers_in_event": 21,
+   "transfers_out_event": 171
   },
   {
    "id": 108,
@@ -3255,7 +3255,7 @@
    "expected_assists": "0.29",
    "expected_goals_conceded": "2.50",
    "transfers_in_event": 5,
-   "transfers_out_event": 130
+   "transfers_out_event": 147
   },
   {
    "id": 565,
@@ -3265,7 +3265,7 @@
    "pos": "MID",
    "price": 5.2,
    "cost_change_event": 0,
-   "selected_by_percent": "4.6",
+   "selected_by_percent": "4.5",
    "form": "2.5",
    "points_per_game": "2.9",
    "total_points": 47,
@@ -3281,8 +3281,8 @@
    "expected_goals": "0.69",
    "expected_assists": "0.90",
    "expected_goals_conceded": "19.67",
-   "transfers_in_event": 212,
-   "transfers_out_event": 1121
+   "transfers_in_event": 248,
+   "transfers_out_event": 1353
   },
   {
    "id": 620,
@@ -3308,8 +3308,8 @@
    "expected_goals": "0.15",
    "expected_assists": "0.25",
    "expected_goals_conceded": "6.06",
-   "transfers_in_event": 38,
-   "transfers_out_event": 43
+   "transfers_in_event": 50,
+   "transfers_out_event": 51
   },
   {
    "id": 657,
@@ -3336,7 +3336,7 @@
    "expected_assists": "0.00",
    "expected_goals_conceded": "0.00",
    "transfers_in_event": 16,
-   "transfers_out_event": 20
+   "transfers_out_event": 22
   },
   {
    "id": 660,
@@ -3362,8 +3362,8 @@
    "expected_goals": "0.00",
    "expected_assists": "0.00",
    "expected_goals_conceded": "0.00",
-   "transfers_in_event": 14,
-   "transfers_out_event": 11
+   "transfers_in_event": 15,
+   "transfers_out_event": 14
   },
   {
    "id": 661,
@@ -3389,8 +3389,8 @@
    "expected_goals": "0.00",
    "expected_assists": "0.00",
    "expected_goals_conceded": "0.00",
-   "transfers_in_event": 42,
-   "transfers_out_event": 39
+   "transfers_in_event": 53,
+   "transfers_out_event": 44
   },
   {
    "id": 109,
@@ -3416,8 +3416,8 @@
    "expected_goals": "0.00",
    "expected_assists": "0.23",
    "expected_goals_conceded": "20.27",
-   "transfers_in_event": 7152,
-   "transfers_out_event": 2076
+   "transfers_in_event": 8286,
+   "transfers_out_event": 2502
   },
   {
    "id": 111,
@@ -3443,8 +3443,8 @@
    "expected_goals": "0.00",
    "expected_assists": "0.00",
    "expected_goals_conceded": "0.00",
-   "transfers_in_event": 493,
-   "transfers_out_event": 642
+   "transfers_in_event": 590,
+   "transfers_out_event": 766
   },
   {
    "id": 113,
@@ -3470,8 +3470,8 @@
    "expected_goals": "0.23",
    "expected_assists": "0.50",
    "expected_goals_conceded": "14.48",
-   "transfers_in_event": 413,
-   "transfers_out_event": 234
+   "transfers_in_event": 477,
+   "transfers_out_event": 299
   },
   {
    "id": 114,
@@ -3497,8 +3497,8 @@
    "expected_goals": "0.17",
    "expected_assists": "1.54",
    "expected_goals_conceded": "14.10",
-   "transfers_in_event": 107,
-   "transfers_out_event": 133
+   "transfers_in_event": 122,
+   "transfers_out_event": 168
   },
   {
    "id": 115,
@@ -3506,8 +3506,8 @@
    "full_name": "Maxim De Cuyper",
    "team": "BHA",
    "pos": "DEF",
-   "price": 5.7,
-   "cost_change_event": 0,
+   "price": 5.8,
+   "cost_change_event": 1,
    "selected_by_percent": "54.2",
    "form": "2.7",
    "points_per_game": "6.1",
@@ -3524,8 +3524,8 @@
    "expected_goals": "3.49",
    "expected_assists": "2.87",
    "expected_goals_conceded": "18.68",
-   "transfers_in_event": 6553,
-   "transfers_out_event": 2034
+   "transfers_in_event": 8107,
+   "transfers_out_event": 2377
   },
   {
    "id": 116,
@@ -3552,7 +3552,7 @@
    "expected_assists": "0.21",
    "expected_goals_conceded": "13.27",
    "transfers_in_event": 3,
-   "transfers_out_event": 743
+   "transfers_out_event": 851
   },
   {
    "id": 117,
@@ -3578,7 +3578,7 @@
    "expected_goals": "0.00",
    "expected_assists": "0.00",
    "expected_goals_conceded": "0.00",
-   "transfers_in_event": 3,
+   "transfers_in_event": 5,
    "transfers_out_event": 4
   },
   {
@@ -3632,8 +3632,8 @@
    "expected_goals": "0.65",
    "expected_assists": "0.71",
    "expected_goals_conceded": "8.74",
-   "transfers_in_event": 34,
-   "transfers_out_event": 23
+   "transfers_in_event": 37,
+   "transfers_out_event": 27
   },
   {
    "id": 120,
@@ -3659,8 +3659,8 @@
    "expected_goals": "0.01",
    "expected_assists": "0.03",
    "expected_goals_conceded": "1.16",
-   "transfers_in_event": 21,
-   "transfers_out_event": 26
+   "transfers_in_event": 27,
+   "transfers_out_event": 30
   },
   {
    "id": 121,
@@ -3686,8 +3686,8 @@
    "expected_goals": "0.00",
    "expected_assists": "0.00",
    "expected_goals_conceded": "0.00",
-   "transfers_in_event": 3,
-   "transfers_out_event": 3
+   "transfers_in_event": 6,
+   "transfers_out_event": 6
   },
   {
    "id": 122,
@@ -3713,8 +3713,8 @@
    "expected_goals": "0.14",
    "expected_assists": "0.03",
    "expected_goals_conceded": "1.92",
-   "transfers_in_event": 36,
-   "transfers_out_event": 29
+   "transfers_in_event": 39,
+   "transfers_out_event": 34
   },
   {
    "id": 123,
@@ -3740,8 +3740,8 @@
    "expected_goals": "3.28",
    "expected_assists": "0.30",
    "expected_goals_conceded": "4.65",
-   "transfers_in_event": 85,
-   "transfers_out_event": 145
+   "transfers_in_event": 101,
+   "transfers_out_event": 173
   },
   {
    "id": 124,
@@ -3767,8 +3767,8 @@
    "expected_goals": "4.51",
    "expected_assists": "3.64",
    "expected_goals_conceded": "20.10",
-   "transfers_in_event": 6040,
-   "transfers_out_event": 3819
+   "transfers_in_event": 7076,
+   "transfers_out_event": 4517
   },
   {
    "id": 125,
@@ -3794,8 +3794,8 @@
    "expected_goals": "1.18",
    "expected_assists": "1.04",
    "expected_goals_conceded": "5.83",
-   "transfers_in_event": 96,
-   "transfers_out_event": 131
+   "transfers_in_event": 106,
+   "transfers_out_event": 149
   },
   {
    "id": 126,
@@ -3821,8 +3821,8 @@
    "expected_goals": "0.28",
    "expected_assists": "0.01",
    "expected_goals_conceded": "0.18",
-   "transfers_in_event": 10,
-   "transfers_out_event": 10
+   "transfers_in_event": 11,
+   "transfers_out_event": 11
   },
   {
    "id": 127,
@@ -3848,8 +3848,8 @@
    "expected_goals": "2.87",
    "expected_assists": "2.12",
    "expected_goals_conceded": "18.11",
-   "transfers_in_event": 2216,
-   "transfers_out_event": 1309
+   "transfers_in_event": 2622,
+   "transfers_out_event": 1613
   },
   {
    "id": 128,
@@ -3902,8 +3902,8 @@
    "expected_goals": "2.87",
    "expected_assists": "0.75",
    "expected_goals_conceded": "14.00",
-   "transfers_in_event": 181,
-   "transfers_out_event": 1469
+   "transfers_in_event": 208,
+   "transfers_out_event": 1719
   },
   {
    "id": 130,
@@ -3929,8 +3929,8 @@
    "expected_goals": "0.25",
    "expected_assists": "0.23",
    "expected_goals_conceded": "4.85",
-   "transfers_in_event": 30,
-   "transfers_out_event": 11
+   "transfers_in_event": 33,
+   "transfers_out_event": 12
   },
   {
    "id": 132,
@@ -3957,7 +3957,7 @@
    "expected_assists": "0.00",
    "expected_goals_conceded": "0.00",
    "transfers_in_event": 0,
-   "transfers_out_event": 5
+   "transfers_out_event": 6
   },
   {
    "id": 133,
@@ -4010,8 +4010,8 @@
    "expected_goals": "0.00",
    "expected_assists": "0.00",
    "expected_goals_conceded": "0.00",
-   "transfers_in_event": 7,
-   "transfers_out_event": 39
+   "transfers_in_event": 9,
+   "transfers_out_event": 48
   },
   {
    "id": 135,
@@ -4065,7 +4065,7 @@
    "expected_assists": "0.00",
    "expected_goals_conceded": "0.00",
    "transfers_in_event": 1,
-   "transfers_out_event": 2
+   "transfers_out_event": 3
   },
   {
    "id": 138,
@@ -4091,8 +4091,8 @@
    "expected_goals": "3.58",
    "expected_assists": "0.28",
    "expected_goals_conceded": "14.15",
-   "transfers_in_event": 1874,
-   "transfers_out_event": 3002
+   "transfers_in_event": 2170,
+   "transfers_out_event": 3546
   },
   {
    "id": 139,
@@ -4119,7 +4119,7 @@
    "expected_assists": "0.00",
    "expected_goals_conceded": "0.00",
    "transfers_in_event": 3,
-   "transfers_out_event": 5
+   "transfers_out_event": 7
   },
   {
    "id": 328,
@@ -4145,8 +4145,8 @@
    "expected_goals": "0.64",
    "expected_assists": "0.14",
    "expected_goals_conceded": "6.12",
-   "transfers_in_event": 4,
-   "transfers_out_event": 79
+   "transfers_in_event": 5,
+   "transfers_out_event": 97
   },
   {
    "id": 504,
@@ -4172,8 +4172,8 @@
    "expected_goals": "1.58",
    "expected_assists": "0.43",
    "expected_goals_conceded": "19.96",
-   "transfers_in_event": 7370,
-   "transfers_out_event": 1584
+   "transfers_in_event": 8936,
+   "transfers_out_event": 1875
   },
   {
    "id": 594,
@@ -4199,8 +4199,8 @@
    "expected_goals": "0.42",
    "expected_assists": "0.00",
    "expected_goals_conceded": "0.14",
-   "transfers_in_event": 95,
-   "transfers_out_event": 84
+   "transfers_in_event": 108,
+   "transfers_out_event": 89
   },
   {
    "id": 600,
@@ -4227,7 +4227,7 @@
    "expected_assists": "0.12",
    "expected_goals_conceded": "1.20",
    "transfers_in_event": 5,
-   "transfers_out_event": 7
+   "transfers_out_event": 10
   },
   {
    "id": 605,
@@ -4253,8 +4253,8 @@
    "expected_goals": "1.46",
    "expected_assists": "0.62",
    "expected_goals_conceded": "7.67",
-   "transfers_in_event": 18,
-   "transfers_out_event": 979
+   "transfers_in_event": 23,
+   "transfers_out_event": 1184
   },
   {
    "id": 614,
@@ -4280,8 +4280,8 @@
    "expected_goals": "0.15",
    "expected_assists": "0.05",
    "expected_goals_conceded": "1.38",
-   "transfers_in_event": 9,
-   "transfers_out_event": 13
+   "transfers_in_event": 10,
+   "transfers_out_event": 19
   },
   {
    "id": 624,
@@ -4334,8 +4334,8 @@
    "expected_goals": "0.63",
    "expected_assists": "0.49",
    "expected_goals_conceded": "10.38",
-   "transfers_in_event": 20,
-   "transfers_out_event": 24
+   "transfers_in_event": 25,
+   "transfers_out_event": 32
   },
   {
    "id": 652,
@@ -4362,7 +4362,7 @@
    "expected_assists": "0.00",
    "expected_goals_conceded": "0.23",
    "transfers_in_event": 3,
-   "transfers_out_event": 3
+   "transfers_out_event": 4
   },
   {
    "id": 658,
@@ -4388,8 +4388,8 @@
    "expected_goals": "0.00",
    "expected_assists": "0.00",
    "expected_goals_conceded": "0.00",
-   "transfers_in_event": 17,
-   "transfers_out_event": 3
+   "transfers_in_event": 19,
+   "transfers_out_event": 5
   },
   {
    "id": 28,
@@ -4415,8 +4415,8 @@
    "expected_goals": "0.00",
    "expected_assists": "0.04",
    "expected_goals_conceded": "18.26",
-   "transfers_in_event": 2470,
-   "transfers_out_event": 305
+   "transfers_in_event": 2844,
+   "transfers_out_event": 361
   },
   {
    "id": 40,
@@ -4442,8 +4442,8 @@
    "expected_goals": "3.92",
    "expected_assists": "2.16",
    "expected_goals_conceded": "23.92",
-   "transfers_in_event": 16409,
-   "transfers_out_event": 4043
+   "transfers_in_event": 19333,
+   "transfers_out_event": 4844
   },
   {
    "id": 101,
@@ -4469,8 +4469,8 @@
    "expected_goals": "0.48",
    "expected_assists": "0.65",
    "expected_goals_conceded": "13.64",
-   "transfers_in_event": 69,
-   "transfers_out_event": 518
+   "transfers_in_event": 80,
+   "transfers_out_event": 613
   },
   {
    "id": 136,
@@ -4496,8 +4496,8 @@
    "expected_goals": "0.38",
    "expected_assists": "0.20",
    "expected_goals_conceded": "6.18",
-   "transfers_in_event": 292,
-   "transfers_out_event": 191
+   "transfers_in_event": 342,
+   "transfers_out_event": 214
   },
   {
    "id": 140,
@@ -4524,7 +4524,7 @@
    "expected_assists": "0.01",
    "expected_goals_conceded": "1.33",
    "transfers_in_event": 0,
-   "transfers_out_event": 37
+   "transfers_out_event": 44
   },
   {
    "id": 141,
@@ -4577,8 +4577,8 @@
    "expected_goals": "0.33",
    "expected_assists": "0.26",
    "expected_goals_conceded": "4.90",
-   "transfers_in_event": 9,
-   "transfers_out_event": 409
+   "transfers_in_event": 12,
+   "transfers_out_event": 462
   },
   {
    "id": 143,
@@ -4631,8 +4631,8 @@
    "expected_goals": "0.20",
    "expected_assists": "0.46",
    "expected_goals_conceded": "6.17",
-   "transfers_in_event": 91,
-   "transfers_out_event": 116
+   "transfers_in_event": 102,
+   "transfers_out_event": 138
   },
   {
    "id": 145,
@@ -4658,8 +4658,8 @@
    "expected_goals": "0.19",
    "expected_assists": "0.13",
    "expected_goals_conceded": "13.16",
-   "transfers_in_event": 89,
-   "transfers_out_event": 86
+   "transfers_in_event": 110,
+   "transfers_out_event": 99
   },
   {
    "id": 146,
@@ -4713,7 +4713,7 @@
    "expected_assists": "0.23",
    "expected_goals_conceded": "5.77",
    "transfers_in_event": 2,
-   "transfers_out_event": 122
+   "transfers_out_event": 139
   },
   {
    "id": 149,
@@ -4739,8 +4739,8 @@
    "expected_goals": "1.64",
    "expected_assists": "0.36",
    "expected_goals_conceded": "20.20",
-   "transfers_in_event": 1660,
-   "transfers_out_event": 173
+   "transfers_in_event": 1955,
+   "transfers_out_event": 202
   },
   {
    "id": 150,
@@ -4793,8 +4793,8 @@
    "expected_goals": "0.23",
    "expected_assists": "0.10",
    "expected_goals_conceded": "16.28",
-   "transfers_in_event": 755,
-   "transfers_out_event": 126
+   "transfers_in_event": 911,
+   "transfers_out_event": 143
   },
   {
    "id": 152,
@@ -4820,8 +4820,8 @@
    "expected_goals": "0.14",
    "expected_assists": "0.16",
    "expected_goals_conceded": "6.29",
-   "transfers_in_event": 353,
-   "transfers_out_event": 84
+   "transfers_in_event": 417,
+   "transfers_out_event": 98
   },
   {
    "id": 154,
@@ -4847,8 +4847,8 @@
    "expected_goals": "3.48",
    "expected_assists": "1.82",
    "expected_goals_conceded": "23.67",
-   "transfers_in_event": 5953,
-   "transfers_out_event": 2952
+   "transfers_in_event": 6942,
+   "transfers_out_event": 3514
   },
   {
    "id": 156,
@@ -4874,8 +4874,8 @@
    "expected_goals": "2.03",
    "expected_assists": "2.59",
    "expected_goals_conceded": "18.72",
-   "transfers_in_event": 9582,
-   "transfers_out_event": 1062
+   "transfers_in_event": 11437,
+   "transfers_out_event": 1262
   },
   {
    "id": 157,
@@ -4901,8 +4901,8 @@
    "expected_goals": "0.64",
    "expected_assists": "0.87",
    "expected_goals_conceded": "6.20",
-   "transfers_in_event": 582,
-   "transfers_out_event": 649
+   "transfers_in_event": 670,
+   "transfers_out_event": 750
   },
   {
    "id": 158,
@@ -4928,7 +4928,7 @@
    "expected_goals": "0.00",
    "expected_assists": "0.00",
    "expected_goals_conceded": "0.00",
-   "transfers_in_event": 9,
+   "transfers_in_event": 10,
    "transfers_out_event": 4
   },
   {
@@ -4955,8 +4955,8 @@
    "expected_goals": "0.19",
    "expected_assists": "0.66",
    "expected_goals_conceded": "12.03",
-   "transfers_in_event": 1050,
-   "transfers_out_event": 332
+   "transfers_in_event": 1228,
+   "transfers_out_event": 385
   },
   {
    "id": 161,
@@ -4982,8 +4982,8 @@
    "expected_goals": "0.96",
    "expected_assists": "0.26",
    "expected_goals_conceded": "17.57",
-   "transfers_in_event": 83,
-   "transfers_out_event": 73
+   "transfers_in_event": 95,
+   "transfers_out_event": 84
   },
   {
    "id": 163,
@@ -5010,7 +5010,7 @@
    "expected_assists": "0.00",
    "expected_goals_conceded": "0.00",
    "transfers_in_event": 0,
-   "transfers_out_event": 7
+   "transfers_out_event": 9
   },
   {
    "id": 164,
@@ -5036,8 +5036,8 @@
    "expected_goals": "0.13",
    "expected_assists": "0.03",
    "expected_goals_conceded": "2.23",
-   "transfers_in_event": 2,
-   "transfers_out_event": 8
+   "transfers_in_event": 4,
+   "transfers_out_event": 10
   },
   {
    "id": 165,
@@ -5063,8 +5063,8 @@
    "expected_goals": "3.05",
    "expected_assists": "0.31",
    "expected_goals_conceded": "7.92",
-   "transfers_in_event": 14870,
-   "transfers_out_event": 4122
+   "transfers_in_event": 17737,
+   "transfers_out_event": 4822
   },
   {
    "id": 168,
@@ -5091,7 +5091,7 @@
    "expected_assists": "0.00",
    "expected_goals_conceded": "0.00",
    "transfers_in_event": 0,
-   "transfers_out_event": 13
+   "transfers_out_event": 15
   },
   {
    "id": 169,
@@ -5117,8 +5117,8 @@
    "expected_goals": "0.00",
    "expected_assists": "0.00",
    "expected_goals_conceded": "0.00",
-   "transfers_in_event": 88,
-   "transfers_out_event": 103
+   "transfers_in_event": 94,
+   "transfers_out_event": 120
   },
   {
    "id": 170,
@@ -5144,8 +5144,8 @@
    "expected_goals": "3.14",
    "expected_assists": "0.00",
    "expected_goals_conceded": "4.80",
-   "transfers_in_event": 92,
-   "transfers_out_event": 4120
+   "transfers_in_event": 101,
+   "transfers_out_event": 4679
   },
   {
    "id": 200,
@@ -5171,8 +5171,8 @@
    "expected_goals": "0.40",
    "expected_assists": "0.22",
    "expected_goals_conceded": "10.48",
-   "transfers_in_event": 474,
-   "transfers_out_event": 319
+   "transfers_in_event": 558,
+   "transfers_out_event": 357
   },
   {
    "id": 560,
@@ -5198,8 +5198,8 @@
    "expected_goals": "0.00",
    "expected_assists": "0.00",
    "expected_goals_conceded": "4.48",
-   "transfers_in_event": 26,
-   "transfers_out_event": 143
+   "transfers_in_event": 28,
+   "transfers_out_event": 174
   },
   {
    "id": 561,
@@ -5252,7 +5252,7 @@
    "expected_goals": "0.58",
    "expected_assists": "0.23",
    "expected_goals_conceded": "3.02",
-   "transfers_in_event": 8,
+   "transfers_in_event": 10,
    "transfers_out_event": 16
   },
   {
@@ -5279,8 +5279,8 @@
    "expected_goals": "0.10",
    "expected_assists": "0.62",
    "expected_goals_conceded": "16.61",
-   "transfers_in_event": 236,
-   "transfers_out_event": 49
+   "transfers_in_event": 277,
+   "transfers_out_event": 52
   },
   {
    "id": 662,
@@ -5306,7 +5306,7 @@
    "expected_goals": "0.00",
    "expected_assists": "0.00",
    "expected_goals_conceded": "0.43",
-   "transfers_in_event": 9,
+   "transfers_in_event": 10,
    "transfers_out_event": 7
   },
   {
@@ -5333,8 +5333,8 @@
    "expected_goals": "0.00",
    "expected_assists": "0.00",
    "expected_goals_conceded": "0.00",
-   "transfers_in_event": 31,
-   "transfers_out_event": 32
+   "transfers_in_event": 35,
+   "transfers_out_event": 36
   },
   {
    "id": 670,
@@ -5360,8 +5360,8 @@
    "expected_goals": "0.00",
    "expected_assists": "0.00",
    "expected_goals_conceded": "0.00",
-   "transfers_in_event": 4,
-   "transfers_out_event": 3
+   "transfers_in_event": 5,
+   "transfers_out_event": 4
   },
   {
    "id": 91,
@@ -5386,9 +5386,9 @@
    "ict_index": "38.7",
    "expected_goals": "0.44",
    "expected_assists": "0.37",
-   "expected_goals_conceded": "26.12",
-   "transfers_in_event": 16,
-   "transfers_out_event": 47
+   "expected_goals_conceded": "26.06",
+   "transfers_in_event": 19,
+   "transfers_out_event": 57
   },
   {
    "id": 104,
@@ -5412,10 +5412,10 @@
    "clean_sheets": 1,
    "ict_index": "11.4",
    "expected_goals": "0.14",
-   "expected_assists": "0.24",
-   "expected_goals_conceded": "9.62",
-   "transfers_in_event": 12,
-   "transfers_out_event": 18
+   "expected_assists": "0.25",
+   "expected_goals_conceded": "9.59",
+   "transfers_in_event": 13,
+   "transfers_out_event": 21
   },
   {
    "id": 110,
@@ -5440,9 +5440,9 @@
    "ict_index": "35.5",
    "expected_goals": "0.00",
    "expected_assists": "0.03",
-   "expected_goals_conceded": "28.18",
-   "transfers_in_event": 292,
-   "transfers_out_event": 218
+   "expected_goals_conceded": "28.12",
+   "transfers_in_event": 353,
+   "transfers_out_event": 264
   },
   {
    "id": 171,
@@ -5469,7 +5469,7 @@
    "expected_assists": "0.00",
    "expected_goals_conceded": "0.00",
    "transfers_in_event": 0,
-   "transfers_out_event": 154
+   "transfers_out_event": 183
   },
   {
    "id": 172,
@@ -5477,8 +5477,8 @@
    "full_name": "Ben Wilson",
    "team": "COV",
    "pos": "GKP",
-   "price": 4.4,
-   "cost_change_event": 0,
+   "price": 4.3,
+   "cost_change_event": -1,
    "selected_by_percent": "0.3",
    "form": "0.0",
    "points_per_game": "0.0",
@@ -5495,8 +5495,8 @@
    "expected_goals": "0.00",
    "expected_assists": "0.00",
    "expected_goals_conceded": "0.00",
-   "transfers_in_event": 9,
-   "transfers_out_event": 52
+   "transfers_in_event": 12,
+   "transfers_out_event": 64
   },
   {
    "id": 173,
@@ -5521,9 +5521,9 @@
    "ict_index": "45.4",
    "expected_goals": "0.63",
    "expected_assists": "0.82",
-   "expected_goals_conceded": "24.20",
-   "transfers_in_event": 410,
-   "transfers_out_event": 1424
+   "expected_goals_conceded": "24.14",
+   "transfers_in_event": 522,
+   "transfers_out_event": 1765
   },
   {
    "id": 174,
@@ -5550,7 +5550,7 @@
    "expected_assists": "0.00",
    "expected_goals_conceded": "0.00",
    "transfers_in_event": 0,
-   "transfers_out_event": 25
+   "transfers_out_event": 32
   },
   {
    "id": 175,
@@ -5575,9 +5575,9 @@
    "ict_index": "41.8",
    "expected_goals": "0.04",
    "expected_assists": "0.63",
-   "expected_goals_conceded": "26.55",
-   "transfers_in_event": 1263,
-   "transfers_out_event": 1585
+   "expected_goals_conceded": "26.49",
+   "transfers_in_event": 1516,
+   "transfers_out_event": 1966
   },
   {
    "id": 176,
@@ -5603,8 +5603,8 @@
    "expected_goals": "0.53",
    "expected_assists": "0.79",
    "expected_goals_conceded": "20.62",
-   "transfers_in_event": 37,
-   "transfers_out_event": 402
+   "transfers_in_event": 42,
+   "transfers_out_event": 493
   },
   {
    "id": 177,
@@ -5631,7 +5631,7 @@
    "expected_assists": "0.00",
    "expected_goals_conceded": "0.07",
    "transfers_in_event": 0,
-   "transfers_out_event": 20
+   "transfers_out_event": 21
   },
   {
    "id": 178,
@@ -5657,8 +5657,8 @@
    "expected_goals": "0.00",
    "expected_assists": "0.00",
    "expected_goals_conceded": "0.00",
-   "transfers_in_event": 15,
-   "transfers_out_event": 17
+   "transfers_in_event": 19,
+   "transfers_out_event": 23
   },
   {
    "id": 179,
@@ -5684,8 +5684,8 @@
    "expected_goals": "0.00",
    "expected_assists": "0.00",
    "expected_goals_conceded": "0.02",
-   "transfers_in_event": 0,
-   "transfers_out_event": 9
+   "transfers_in_event": 1,
+   "transfers_out_event": 13
   },
   {
    "id": 180,
@@ -5711,8 +5711,8 @@
    "expected_goals": "0.00",
    "expected_assists": "0.00",
    "expected_goals_conceded": "0.00",
-   "transfers_in_event": 4,
-   "transfers_out_event": 27
+   "transfers_in_event": 6,
+   "transfers_out_event": 33
   },
   {
    "id": 181,
@@ -5739,7 +5739,7 @@
    "expected_assists": "0.00",
    "expected_goals_conceded": "0.00",
    "transfers_in_event": 0,
-   "transfers_out_event": 1
+   "transfers_out_event": 2
   },
   {
    "id": 182,
@@ -5764,9 +5764,9 @@
    "ict_index": "9.4",
    "expected_goals": "0.02",
    "expected_assists": "0.39",
-   "expected_goals_conceded": "8.57",
-   "transfers_in_event": 156,
-   "transfers_out_event": 42
+   "expected_goals_conceded": "8.54",
+   "transfers_in_event": 184,
+   "transfers_out_event": 47
   },
   {
    "id": 183,
@@ -5790,10 +5790,10 @@
    "clean_sheets": 3,
    "ict_index": "111.9",
    "expected_goals": "3.51",
-   "expected_assists": "2.83",
-   "expected_goals_conceded": "21.59",
-   "transfers_in_event": 1584,
-   "transfers_out_event": 5519
+   "expected_assists": "2.79",
+   "expected_goals_conceded": "21.56",
+   "transfers_in_event": 1850,
+   "transfers_out_event": 6559
   },
   {
    "id": 184,
@@ -5819,8 +5819,8 @@
    "expected_goals": "0.17",
    "expected_assists": "0.46",
    "expected_goals_conceded": "17.27",
-   "transfers_in_event": 33,
-   "transfers_out_event": 43
+   "transfers_in_event": 39,
+   "transfers_out_event": 54
   },
   {
    "id": 185,
@@ -5845,9 +5845,9 @@
    "ict_index": "37.3",
    "expected_goals": "1.06",
    "expected_assists": "0.73",
-   "expected_goals_conceded": "14.73",
-   "transfers_in_event": 112,
-   "transfers_out_event": 53
+   "expected_goals_conceded": "14.70",
+   "transfers_in_event": 138,
+   "transfers_out_event": 59
   },
   {
    "id": 186,
@@ -5874,7 +5874,7 @@
    "expected_assists": "0.44",
    "expected_goals_conceded": "7.01",
    "transfers_in_event": 6,
-   "transfers_out_event": 11
+   "transfers_out_event": 14
   },
   {
    "id": 187,
@@ -5926,9 +5926,9 @@
    "ict_index": "38.2",
    "expected_goals": "0.63",
    "expected_assists": "0.89",
-   "expected_goals_conceded": "12.79",
-   "transfers_in_event": 20,
-   "transfers_out_event": 10
+   "expected_goals_conceded": "12.73",
+   "transfers_in_event": 25,
+   "transfers_out_event": 12
   },
   {
    "id": 189,
@@ -5954,8 +5954,8 @@
    "expected_goals": "0.00",
    "expected_assists": "0.00",
    "expected_goals_conceded": "0.00",
-   "transfers_in_event": 5,
-   "transfers_out_event": 52
+   "transfers_in_event": 10,
+   "transfers_out_event": 66
   },
   {
    "id": 190,
@@ -5982,7 +5982,7 @@
    "expected_assists": "0.18",
    "expected_goals_conceded": "3.28",
    "transfers_in_event": 0,
-   "transfers_out_event": 11
+   "transfers_out_event": 12
   },
   {
    "id": 191,
@@ -6036,7 +6036,7 @@
    "expected_assists": "0.00",
    "expected_goals_conceded": "0.00",
    "transfers_in_event": 0,
-   "transfers_out_event": 41
+   "transfers_out_event": 44
   },
   {
    "id": 193,
@@ -6063,7 +6063,7 @@
    "expected_assists": "0.00",
    "expected_goals_conceded": "0.00",
    "transfers_in_event": 4,
-   "transfers_out_event": 6
+   "transfers_out_event": 7
   },
   {
    "id": 194,
@@ -6088,9 +6088,9 @@
    "ict_index": "50.1",
    "expected_goals": "3.98",
    "expected_assists": "0.13",
-   "expected_goals_conceded": "16.85",
-   "transfers_in_event": 814,
-   "transfers_out_event": 769
+   "expected_goals_conceded": "16.79",
+   "transfers_in_event": 938,
+   "transfers_out_event": 928
   },
   {
    "id": 195,
@@ -6116,8 +6116,8 @@
    "expected_goals": "0.40",
    "expected_assists": "0.01",
    "expected_goals_conceded": "4.28",
-   "transfers_in_event": 198,
-   "transfers_out_event": 220
+   "transfers_in_event": 227,
+   "transfers_out_event": 259
   },
   {
    "id": 196,
@@ -6198,7 +6198,7 @@
    "expected_assists": "0.05",
    "expected_goals_conceded": "8.14",
    "transfers_in_event": 9,
-   "transfers_out_event": 81
+   "transfers_out_event": 90
   },
   {
    "id": 575,
@@ -6223,9 +6223,9 @@
    "ict_index": "13.6",
    "expected_goals": "0.15",
    "expected_assists": "0.20",
-   "expected_goals_conceded": "12.52",
-   "transfers_in_event": 14,
-   "transfers_out_event": 19
+   "expected_goals_conceded": "12.49",
+   "transfers_in_event": 16,
+   "transfers_out_event": 25
   },
   {
    "id": 584,
@@ -6249,10 +6249,10 @@
    "clean_sheets": 0,
    "ict_index": "9.7",
    "expected_goals": "0.19",
-   "expected_assists": "0.74",
-   "expected_goals_conceded": "9.56",
-   "transfers_in_event": 15,
-   "transfers_out_event": 11
+   "expected_assists": "0.76",
+   "expected_goals_conceded": "9.50",
+   "transfers_in_event": 16,
+   "transfers_out_event": 13
   },
   {
    "id": 599,
@@ -6277,9 +6277,9 @@
    "ict_index": "11.5",
    "expected_goals": "0.57",
    "expected_assists": "0.02",
-   "expected_goals_conceded": "8.92",
-   "transfers_in_event": 52,
-   "transfers_out_event": 150
+   "expected_goals_conceded": "8.89",
+   "transfers_in_event": 54,
+   "transfers_out_event": 186
   },
   {
    "id": 623,
@@ -6305,8 +6305,8 @@
    "expected_goals": "0.00",
    "expected_assists": "0.00",
    "expected_goals_conceded": "0.00",
-   "transfers_in_event": 72,
-   "transfers_out_event": 111
+   "transfers_in_event": 82,
+   "transfers_out_event": 130
   },
   {
    "id": 655,
@@ -6332,8 +6332,8 @@
    "expected_goals": "0.60",
    "expected_assists": "0.26",
    "expected_goals_conceded": "9.92",
-   "transfers_in_event": 7,
-   "transfers_out_event": 28
+   "transfers_in_event": 8,
+   "transfers_out_event": 30
   },
   {
    "id": 656,
@@ -6358,9 +6358,9 @@
    "ict_index": "45.7",
    "expected_goals": "0.73",
    "expected_assists": "0.43",
-   "expected_goals_conceded": "17.73",
-   "transfers_in_event": 100,
-   "transfers_out_event": 98
+   "expected_goals_conceded": "17.67",
+   "transfers_in_event": 126,
+   "transfers_out_event": 109
   },
   {
    "id": 42,
@@ -6413,8 +6413,8 @@
    "expected_goals": "0.60",
    "expected_assists": "0.15",
    "expected_goals_conceded": "18.88",
-   "transfers_in_event": 48,
-   "transfers_out_event": 26
+   "transfers_in_event": 51,
+   "transfers_out_event": 31
   },
   {
    "id": 198,
@@ -6440,8 +6440,8 @@
    "expected_goals": "0.00",
    "expected_assists": "0.00",
    "expected_goals_conceded": "22.51",
-   "transfers_in_event": 144,
-   "transfers_out_event": 150
+   "transfers_in_event": 166,
+   "transfers_out_event": 177
   },
   {
    "id": 199,
@@ -6467,8 +6467,8 @@
    "expected_goals": "0.00",
    "expected_assists": "0.00",
    "expected_goals_conceded": "9.28",
-   "transfers_in_event": 14,
-   "transfers_out_event": 45
+   "transfers_in_event": 19,
+   "transfers_out_event": 54
   },
   {
    "id": 202,
@@ -6494,8 +6494,8 @@
    "expected_goals": "0.26",
    "expected_assists": "0.13",
    "expected_goals_conceded": "31.79",
-   "transfers_in_event": 32,
-   "transfers_out_event": 126
+   "transfers_in_event": 40,
+   "transfers_out_event": 153
   },
   {
    "id": 203,
@@ -6521,8 +6521,8 @@
    "expected_goals": "0.05",
    "expected_assists": "0.17",
    "expected_goals_conceded": "24.87",
-   "transfers_in_event": 6,
-   "transfers_out_event": 18
+   "transfers_in_event": 10,
+   "transfers_out_event": 23
   },
   {
    "id": 204,
@@ -6549,7 +6549,7 @@
    "expected_assists": "1.08",
    "expected_goals_conceded": "24.57",
    "transfers_in_event": 3,
-   "transfers_out_event": 3239
+   "transfers_out_event": 3836
   },
   {
    "id": 205,
@@ -6603,7 +6603,7 @@
    "expected_assists": "0.01",
    "expected_goals_conceded": "0.98",
    "transfers_in_event": 3,
-   "transfers_out_event": 2
+   "transfers_out_event": 4
   },
   {
    "id": 207,
@@ -6629,7 +6629,7 @@
    "expected_goals": "0.07",
    "expected_assists": "0.14",
    "expected_goals_conceded": "8.22",
-   "transfers_in_event": 25,
+   "transfers_in_event": 30,
    "transfers_out_event": 9
   },
   {
@@ -6656,8 +6656,8 @@
    "expected_goals": "0.00",
    "expected_assists": "0.01",
    "expected_goals_conceded": "0.18",
-   "transfers_in_event": 8,
-   "transfers_out_event": 79
+   "transfers_in_event": 10,
+   "transfers_out_event": 86
   },
   {
    "id": 210,
@@ -6683,8 +6683,8 @@
    "expected_goals": "0.58",
    "expected_assists": "1.54",
    "expected_goals_conceded": "30.63",
-   "transfers_in_event": 44,
-   "transfers_out_event": 152
+   "transfers_in_event": 51,
+   "transfers_out_event": 181
   },
   {
    "id": 211,
@@ -6710,8 +6710,8 @@
    "expected_goals": "2.31",
    "expected_assists": "1.98",
    "expected_goals_conceded": "21.54",
-   "transfers_in_event": 293,
-   "transfers_out_event": 651
+   "transfers_in_event": 327,
+   "transfers_out_event": 745
   },
   {
    "id": 212,
@@ -6737,8 +6737,8 @@
    "expected_goals": "0.00",
    "expected_assists": "0.04",
    "expected_goals_conceded": "3.07",
-   "transfers_in_event": 544,
-   "transfers_out_event": 1653
+   "transfers_in_event": 634,
+   "transfers_out_event": 1988
   },
   {
    "id": 213,
@@ -6764,8 +6764,8 @@
    "expected_goals": "1.02",
    "expected_assists": "0.06",
    "expected_goals_conceded": "13.18",
-   "transfers_in_event": 2,
-   "transfers_out_event": 23
+   "transfers_in_event": 4,
+   "transfers_out_event": 34
   },
   {
    "id": 214,
@@ -6791,8 +6791,8 @@
    "expected_goals": "1.39",
    "expected_assists": "0.93",
    "expected_goals_conceded": "29.46",
-   "transfers_in_event": 33,
-   "transfers_out_event": 298
+   "transfers_in_event": 40,
+   "transfers_out_event": 350
   },
   {
    "id": 215,
@@ -6846,7 +6846,7 @@
    "expected_assists": "0.00",
    "expected_goals_conceded": "0.00",
    "transfers_in_event": 0,
-   "transfers_out_event": 2
+   "transfers_out_event": 3
   },
   {
    "id": 217,
@@ -6900,7 +6900,7 @@
    "expected_assists": "0.00",
    "expected_goals_conceded": "0.00",
    "transfers_in_event": 2,
-   "transfers_out_event": 18
+   "transfers_out_event": 22
   },
   {
    "id": 219,
@@ -6981,7 +6981,7 @@
    "expected_assists": "0.00",
    "expected_goals_conceded": "0.00",
    "transfers_in_event": 5,
-   "transfers_out_event": 14
+   "transfers_out_event": 18
   },
   {
    "id": 222,
@@ -7007,8 +7007,8 @@
    "expected_goals": "2.60",
    "expected_assists": "0.57",
    "expected_goals_conceded": "16.60",
-   "transfers_in_event": 102,
-   "transfers_out_event": 274
+   "transfers_in_event": 113,
+   "transfers_out_event": 308
   },
   {
    "id": 223,
@@ -7034,8 +7034,8 @@
    "expected_goals": "4.92",
    "expected_assists": "0.05",
    "expected_goals_conceded": "7.79",
-   "transfers_in_event": 4358,
-   "transfers_out_event": 3135
+   "transfers_in_event": 4983,
+   "transfers_out_event": 3632
   },
   {
    "id": 224,
@@ -7061,8 +7061,8 @@
    "expected_goals": "2.15",
    "expected_assists": "0.63",
    "expected_goals_conceded": "9.20",
-   "transfers_in_event": 36,
-   "transfers_out_event": 80
+   "transfers_in_event": 38,
+   "transfers_out_event": 98
   },
   {
    "id": 225,
@@ -7116,7 +7116,7 @@
    "expected_assists": "0.56",
    "expected_goals_conceded": "12.33",
    "transfers_in_event": 6,
-   "transfers_out_event": 21
+   "transfers_out_event": 27
   },
   {
    "id": 555,
@@ -7142,8 +7142,8 @@
    "expected_goals": "0.00",
    "expected_assists": "0.00",
    "expected_goals_conceded": "0.00",
-   "transfers_in_event": 29,
-   "transfers_out_event": 182
+   "transfers_in_event": 35,
+   "transfers_out_event": 221
   },
   {
    "id": 577,
@@ -7169,8 +7169,8 @@
    "expected_goals": "0.00",
    "expected_assists": "0.03",
    "expected_goals_conceded": "3.98",
-   "transfers_in_event": 12,
-   "transfers_out_event": 13
+   "transfers_in_event": 14,
+   "transfers_out_event": 15
   },
   {
    "id": 588,
@@ -7196,8 +7196,8 @@
    "expected_goals": "1.28",
    "expected_assists": "1.04",
    "expected_goals_conceded": "22.53",
-   "transfers_in_event": 14,
-   "transfers_out_event": 63
+   "transfers_in_event": 16,
+   "transfers_out_event": 79
   },
   {
    "id": 595,
@@ -7223,7 +7223,7 @@
    "expected_goals": "0.44",
    "expected_assists": "0.03",
    "expected_goals_conceded": "0.68",
-   "transfers_in_event": 2,
+   "transfers_in_event": 3,
    "transfers_out_event": 2
   },
   {
@@ -7251,7 +7251,7 @@
    "expected_assists": "0.01",
    "expected_goals_conceded": "3.17",
    "transfers_in_event": 0,
-   "transfers_out_event": 19
+   "transfers_out_event": 22
   },
   {
    "id": 643,
@@ -7277,8 +7277,8 @@
    "expected_goals": "0.27",
    "expected_assists": "0.11",
    "expected_goals_conceded": "6.75",
-   "transfers_in_event": 44,
-   "transfers_out_event": 32
+   "transfers_in_event": 50,
+   "transfers_out_event": 37
   },
   {
    "id": 644,
@@ -7305,7 +7305,7 @@
    "expected_assists": "0.40",
    "expected_goals_conceded": "14.88",
    "transfers_in_event": 1,
-   "transfers_out_event": 50
+   "transfers_out_event": 62
   },
   {
    "id": 647,
@@ -7331,8 +7331,8 @@
    "expected_goals": "0.33",
    "expected_assists": "1.06",
    "expected_goals_conceded": "4.52",
-   "transfers_in_event": 40,
-   "transfers_out_event": 40
+   "transfers_in_event": 46,
+   "transfers_out_event": 41
   },
   {
    "id": 21,
@@ -7358,8 +7358,8 @@
    "expected_goals": "0.00",
    "expected_assists": "0.00",
    "expected_goals_conceded": "1.10",
-   "transfers_in_event": 4,
-   "transfers_out_event": 15
+   "transfers_in_event": 5,
+   "transfers_out_event": 17
   },
   {
    "id": 209,
@@ -7385,8 +7385,8 @@
    "expected_goals": "1.16",
    "expected_assists": "0.39",
    "expected_goals_conceded": "8.92",
-   "transfers_in_event": 8,
-   "transfers_out_event": 16
+   "transfers_in_event": 11,
+   "transfers_out_event": 23
   },
   {
    "id": 226,
@@ -7412,8 +7412,8 @@
    "expected_goals": "0.00",
    "expected_assists": "0.09",
    "expected_goals_conceded": "23.70",
-   "transfers_in_event": 1051,
-   "transfers_out_event": 1318
+   "transfers_in_event": 1247,
+   "transfers_out_event": 1558
   },
   {
    "id": 227,
@@ -7439,8 +7439,8 @@
    "expected_goals": "0.00",
    "expected_assists": "0.00",
    "expected_goals_conceded": "0.00",
-   "transfers_in_event": 55,
-   "transfers_out_event": 20
+   "transfers_in_event": 66,
+   "transfers_out_event": 22
   },
   {
    "id": 228,
@@ -7467,7 +7467,7 @@
    "expected_assists": "0.00",
    "expected_goals_conceded": "0.00",
    "transfers_in_event": 5,
-   "transfers_out_event": 6
+   "transfers_out_event": 7
   },
   {
    "id": 229,
@@ -7493,8 +7493,8 @@
    "expected_goals": "0.18",
    "expected_assists": "0.14",
    "expected_goals_conceded": "17.10",
-   "transfers_in_event": 1579,
-   "transfers_out_event": 2267
+   "transfers_in_event": 1911,
+   "transfers_out_event": 2673
   },
   {
    "id": 230,
@@ -7520,8 +7520,8 @@
    "expected_goals": "1.18",
    "expected_assists": "0.26",
    "expected_goals_conceded": "21.08",
-   "transfers_in_event": 831,
-   "transfers_out_event": 480
+   "transfers_in_event": 1031,
+   "transfers_out_event": 559
   },
   {
    "id": 231,
@@ -7547,8 +7547,8 @@
    "expected_goals": "0.18",
    "expected_assists": "0.02",
    "expected_goals_conceded": "7.29",
-   "transfers_in_event": 37,
-   "transfers_out_event": 84
+   "transfers_in_event": 43,
+   "transfers_out_event": 96
   },
   {
    "id": 232,
@@ -7574,8 +7574,8 @@
    "expected_goals": "0.51",
    "expected_assists": "0.09",
    "expected_goals_conceded": "9.76",
-   "transfers_in_event": 61,
-   "transfers_out_event": 72
+   "transfers_in_event": 70,
+   "transfers_out_event": 85
   },
   {
    "id": 233,
@@ -7601,8 +7601,8 @@
    "expected_goals": "0.23",
    "expected_assists": "0.83",
    "expected_goals_conceded": "22.32",
-   "transfers_in_event": 291,
-   "transfers_out_event": 817
+   "transfers_in_event": 349,
+   "transfers_out_event": 961
   },
   {
    "id": 234,
@@ -7682,8 +7682,8 @@
    "expected_goals": "3.17",
    "expected_assists": "1.72",
    "expected_goals_conceded": "22.42",
-   "transfers_in_event": 1672,
-   "transfers_out_event": 3482
+   "transfers_in_event": 1923,
+   "transfers_out_event": 4057
   },
   {
    "id": 238,
@@ -7709,8 +7709,8 @@
    "expected_goals": "0.28",
    "expected_assists": "1.85",
    "expected_goals_conceded": "12.29",
-   "transfers_in_event": 59,
-   "transfers_out_event": 109
+   "transfers_in_event": 72,
+   "transfers_out_event": 122
   },
   {
    "id": 239,
@@ -7736,8 +7736,8 @@
    "expected_goals": "0.77",
    "expected_assists": "1.66",
    "expected_goals_conceded": "19.46",
-   "transfers_in_event": 123,
-   "transfers_out_event": 104
+   "transfers_in_event": 143,
+   "transfers_out_event": 113
   },
   {
    "id": 242,
@@ -7763,8 +7763,8 @@
    "expected_goals": "0.62",
    "expected_assists": "1.22",
    "expected_goals_conceded": "10.71",
-   "transfers_in_event": 38,
-   "transfers_out_event": 109
+   "transfers_in_event": 40,
+   "transfers_out_event": 135
   },
   {
    "id": 243,
@@ -7790,8 +7790,8 @@
    "expected_goals": "0.39",
    "expected_assists": "0.06",
    "expected_goals_conceded": "0.44",
-   "transfers_in_event": 12,
-   "transfers_out_event": 15
+   "transfers_in_event": 18,
+   "transfers_out_event": 17
   },
   {
    "id": 244,
@@ -7817,8 +7817,8 @@
    "expected_goals": "1.07",
    "expected_assists": "0.81",
    "expected_goals_conceded": "17.77",
-   "transfers_in_event": 15,
-   "transfers_out_event": 91
+   "transfers_in_event": 17,
+   "transfers_out_event": 104
   },
   {
    "id": 245,
@@ -7844,8 +7844,8 @@
    "expected_goals": "0.72",
    "expected_assists": "0.62",
    "expected_goals_conceded": "6.20",
-   "transfers_in_event": 18,
-   "transfers_out_event": 8
+   "transfers_in_event": 22,
+   "transfers_out_event": 12
   },
   {
    "id": 246,
@@ -7871,8 +7871,8 @@
    "expected_goals": "0.11",
    "expected_assists": "0.46",
    "expected_goals_conceded": "17.10",
-   "transfers_in_event": 18,
-   "transfers_out_event": 6
+   "transfers_in_event": 23,
+   "transfers_out_event": 7
   },
   {
    "id": 247,
@@ -7898,8 +7898,8 @@
    "expected_goals": "0.17",
    "expected_assists": "0.50",
    "expected_goals_conceded": "10.57",
-   "transfers_in_event": 4,
-   "transfers_out_event": 56
+   "transfers_in_event": 5,
+   "transfers_out_event": 67
   },
   {
    "id": 248,
@@ -7926,7 +7926,7 @@
    "expected_assists": "0.00",
    "expected_goals_conceded": "1.92",
    "transfers_in_event": 0,
-   "transfers_out_event": 43
+   "transfers_out_event": 49
   },
   {
    "id": 249,
@@ -7952,8 +7952,8 @@
    "expected_goals": "9.24",
    "expected_assists": "0.51",
    "expected_goals_conceded": "20.10",
-   "transfers_in_event": 8976,
-   "transfers_out_event": 6246
+   "transfers_in_event": 10438,
+   "transfers_out_event": 7466
   },
   {
    "id": 649,
@@ -7979,8 +7979,8 @@
    "expected_goals": "0.06",
    "expected_assists": "0.75",
    "expected_goals_conceded": "4.64",
-   "transfers_in_event": 18,
-   "transfers_out_event": 271
+   "transfers_in_event": 23,
+   "transfers_out_event": 327
   },
   {
    "id": 654,
@@ -8006,8 +8006,8 @@
    "expected_goals": "0.00",
    "expected_assists": "0.00",
    "expected_goals_conceded": "0.00",
-   "transfers_in_event": 8,
-   "transfers_out_event": 28
+   "transfers_in_event": 9,
+   "transfers_out_event": 36
   },
   {
    "id": 676,
@@ -8033,8 +8033,8 @@
    "expected_goals": "0.00",
    "expected_assists": "0.00",
    "expected_goals_conceded": "0.00",
-   "transfers_in_event": 268,
-   "transfers_out_event": 41
+   "transfers_in_event": 310,
+   "transfers_out_event": 45
   },
   {
    "id": 250,
@@ -8060,8 +8060,8 @@
    "expected_goals": "0.00",
    "expected_assists": "0.00",
    "expected_goals_conceded": "26.39",
-   "transfers_in_event": 279,
-   "transfers_out_event": 735
+   "transfers_in_event": 373,
+   "transfers_out_event": 843
   },
   {
    "id": 251,
@@ -8087,8 +8087,8 @@
    "expected_goals": "0.00",
    "expected_assists": "0.00",
    "expected_goals_conceded": "0.00",
-   "transfers_in_event": 12,
-   "transfers_out_event": 257
+   "transfers_in_event": 14,
+   "transfers_out_event": 302
   },
   {
    "id": 252,
@@ -8115,7 +8115,7 @@
    "expected_assists": "0.00",
    "expected_goals_conceded": "0.00",
    "transfers_in_event": 0,
-   "transfers_out_event": 22
+   "transfers_out_event": 27
   },
   {
    "id": 253,
@@ -8141,8 +8141,8 @@
    "expected_goals": "0.05",
    "expected_assists": "0.10",
    "expected_goals_conceded": "7.45",
-   "transfers_in_event": 38,
-   "transfers_out_event": 36
+   "transfers_in_event": 47,
+   "transfers_out_event": 39
   },
   {
    "id": 254,
@@ -8168,8 +8168,8 @@
    "expected_goals": "0.47",
    "expected_assists": "0.93",
    "expected_goals_conceded": "18.96",
-   "transfers_in_event": 23,
-   "transfers_out_event": 1905
+   "transfers_in_event": 24,
+   "transfers_out_event": 2234
   },
   {
    "id": 255,
@@ -8195,8 +8195,8 @@
    "expected_goals": "0.00",
    "expected_assists": "0.04",
    "expected_goals_conceded": "3.47",
-   "transfers_in_event": 2,
-   "transfers_out_event": 5
+   "transfers_in_event": 7,
+   "transfers_out_event": 9
   },
   {
    "id": 256,
@@ -8222,8 +8222,8 @@
    "expected_goals": "0.35",
    "expected_assists": "0.38",
    "expected_goals_conceded": "13.16",
-   "transfers_in_event": 52,
-   "transfers_out_event": 37
+   "transfers_in_event": 57,
+   "transfers_out_event": 43
   },
   {
    "id": 257,
@@ -8249,8 +8249,8 @@
    "expected_goals": "0.47",
    "expected_assists": "0.17",
    "expected_goals_conceded": "24.61",
-   "transfers_in_event": 175,
-   "transfers_out_event": 234
+   "transfers_in_event": 199,
+   "transfers_out_event": 273
   },
   {
    "id": 258,
@@ -8276,8 +8276,8 @@
    "expected_goals": "0.81",
    "expected_assists": "0.98",
    "expected_goals_conceded": "14.45",
-   "transfers_in_event": 36,
-   "transfers_out_event": 433
+   "transfers_in_event": 41,
+   "transfers_out_event": 513
   },
   {
    "id": 261,
@@ -8303,8 +8303,8 @@
    "expected_goals": "1.73",
    "expected_assists": "3.23",
    "expected_goals_conceded": "20.01",
-   "transfers_in_event": 86,
-   "transfers_out_event": 680
+   "transfers_in_event": 101,
+   "transfers_out_event": 822
   },
   {
    "id": 262,
@@ -8331,7 +8331,7 @@
    "expected_assists": "0.02",
    "expected_goals_conceded": "1.12",
    "transfers_in_event": 3,
-   "transfers_out_event": 23
+   "transfers_out_event": 27
   },
   {
    "id": 263,
@@ -8357,7 +8357,7 @@
    "expected_goals": "0.31",
    "expected_assists": "0.44",
    "expected_goals_conceded": "7.04",
-   "transfers_in_event": 11,
+   "transfers_in_event": 13,
    "transfers_out_event": 14
   },
   {
@@ -8385,7 +8385,7 @@
    "expected_assists": "1.76",
    "expected_goals_conceded": "11.46",
    "transfers_in_event": 4,
-   "transfers_out_event": 229
+   "transfers_out_event": 271
   },
   {
    "id": 265,
@@ -8411,8 +8411,8 @@
    "expected_goals": "1.23",
    "expected_assists": "1.02",
    "expected_goals_conceded": "24.25",
-   "transfers_in_event": 40,
-   "transfers_out_event": 82
+   "transfers_in_event": 44,
+   "transfers_out_event": 97
   },
   {
    "id": 266,
@@ -8438,7 +8438,7 @@
    "expected_goals": "0.05",
    "expected_assists": "0.35",
    "expected_goals_conceded": "3.18",
-   "transfers_in_event": 8,
+   "transfers_in_event": 9,
    "transfers_out_event": 1
   },
   {
@@ -8465,8 +8465,8 @@
    "expected_goals": "2.38",
    "expected_assists": "1.39",
    "expected_goals_conceded": "16.15",
-   "transfers_in_event": 7,
-   "transfers_out_event": 1715
+   "transfers_in_event": 8,
+   "transfers_out_event": 2024
   },
   {
    "id": 269,
@@ -8493,7 +8493,7 @@
    "expected_assists": "0.55",
    "expected_goals_conceded": "7.02",
    "transfers_in_event": 1,
-   "transfers_out_event": 87
+   "transfers_out_event": 97
   },
   {
    "id": 270,
@@ -8519,8 +8519,8 @@
    "expected_goals": "0.00",
    "expected_assists": "0.00",
    "expected_goals_conceded": "0.00",
-   "transfers_in_event": 379,
-   "transfers_out_event": 289
+   "transfers_in_event": 440,
+   "transfers_out_event": 343
   },
   {
    "id": 271,
@@ -8546,8 +8546,8 @@
    "expected_goals": "2.88",
    "expected_assists": "0.34",
    "expected_goals_conceded": "11.87",
-   "transfers_in_event": 880,
-   "transfers_out_event": 1742
+   "transfers_in_event": 1032,
+   "transfers_out_event": 2069
   },
   {
    "id": 272,
@@ -8573,8 +8573,8 @@
    "expected_goals": "0.00",
    "expected_assists": "0.00",
    "expected_goals_conceded": "0.00",
-   "transfers_in_event": 1265,
-   "transfers_out_event": 1285
+   "transfers_in_event": 1503,
+   "transfers_out_event": 1544
   },
   {
    "id": 569,
@@ -8600,8 +8600,8 @@
    "expected_goals": "4.80",
    "expected_assists": "0.79",
    "expected_goals_conceded": "17.28",
-   "transfers_in_event": 66,
-   "transfers_out_event": 674
+   "transfers_in_event": 78,
+   "transfers_out_event": 796
   },
   {
    "id": 570,
@@ -8627,8 +8627,8 @@
    "expected_goals": "1.32",
    "expected_assists": "0.16",
    "expected_goals_conceded": "9.21",
-   "transfers_in_event": 9,
-   "transfers_out_event": 24
+   "transfers_in_event": 10,
+   "transfers_out_event": 27
   },
   {
    "id": 580,
@@ -8655,7 +8655,7 @@
    "expected_assists": "1.63",
    "expected_goals_conceded": "22.76",
    "transfers_in_event": 21,
-   "transfers_out_event": 92
+   "transfers_out_event": 125
   },
   {
    "id": 610,
@@ -8682,7 +8682,7 @@
    "expected_assists": "0.00",
    "expected_goals_conceded": "0.00",
    "transfers_in_event": 0,
-   "transfers_out_event": 9
+   "transfers_out_event": 12
   },
   {
    "id": 626,
@@ -8708,8 +8708,8 @@
    "expected_goals": "0.08",
    "expected_assists": "0.19",
    "expected_goals_conceded": "1.55",
-   "transfers_in_event": 8,
-   "transfers_out_event": 90
+   "transfers_in_event": 11,
+   "transfers_out_event": 106
   },
   {
    "id": 635,
@@ -8762,8 +8762,8 @@
    "expected_goals": "0.00",
    "expected_assists": "0.03",
    "expected_goals_conceded": "3.34",
-   "transfers_in_event": 0,
-   "transfers_out_event": 1
+   "transfers_in_event": 1,
+   "transfers_out_event": 3
   },
   {
    "id": 650,
@@ -8771,8 +8771,8 @@
    "full_name": "David Affengruber",
    "team": "FUL",
    "pos": "DEF",
-   "price": 4.4,
-   "cost_change_event": 0,
+   "price": 4.3,
+   "cost_change_event": -1,
    "selected_by_percent": "0.4",
    "form": "2.0",
    "points_per_game": "3.4",
@@ -8789,8 +8789,8 @@
    "expected_goals": "0.66",
    "expected_assists": "0.26",
    "expected_goals_conceded": "18.88",
-   "transfers_in_event": 44,
-   "transfers_out_event": 315
+   "transfers_in_event": 57,
+   "transfers_out_event": 416
   },
   {
    "id": 674,
@@ -8816,8 +8816,8 @@
    "expected_goals": "0.00",
    "expected_assists": "0.00",
    "expected_goals_conceded": "0.00",
-   "transfers_in_event": 16,
-   "transfers_out_event": 5
+   "transfers_in_event": 19,
+   "transfers_out_event": 6
   },
   {
    "id": 680,
@@ -8843,8 +8843,8 @@
    "expected_goals": "0.00",
    "expected_assists": "0.00",
    "expected_goals_conceded": "0.00",
-   "transfers_in_event": 14,
-   "transfers_out_event": 3
+   "transfers_in_event": 15,
+   "transfers_out_event": 5
   },
   {
    "id": 240,
@@ -8871,7 +8871,7 @@
    "expected_assists": "0.16",
    "expected_goals_conceded": "6.25",
    "transfers_in_event": 2,
-   "transfers_out_event": 14
+   "transfers_out_event": 18
   },
   {
    "id": 273,
@@ -8897,8 +8897,8 @@
    "expected_goals": "0.00",
    "expected_assists": "0.00",
    "expected_goals_conceded": "0.00",
-   "transfers_in_event": 37,
-   "transfers_out_event": 215
+   "transfers_in_event": 44,
+   "transfers_out_event": 255
   },
   {
    "id": 274,
@@ -8924,8 +8924,8 @@
    "expected_goals": "0.00",
    "expected_assists": "0.00",
    "expected_goals_conceded": "0.00",
-   "transfers_in_event": 14,
-   "transfers_out_event": 20
+   "transfers_in_event": 15,
+   "transfers_out_event": 24
   },
   {
    "id": 275,
@@ -9004,9 +9004,9 @@
    "ict_index": "33.2",
    "expected_goals": "0.35",
    "expected_assists": "0.20",
-   "expected_goals_conceded": "19.87",
-   "transfers_in_event": 869,
-   "transfers_out_event": 1698
+   "expected_goals_conceded": "20.08",
+   "transfers_in_event": 1011,
+   "transfers_out_event": 2121
   },
   {
    "id": 278,
@@ -9032,8 +9032,8 @@
    "expected_goals": "0.00",
    "expected_assists": "0.00",
    "expected_goals_conceded": "0.00",
-   "transfers_in_event": 35,
-   "transfers_out_event": 27
+   "transfers_in_event": 36,
+   "transfers_out_event": 34
   },
   {
    "id": 279,
@@ -9057,10 +9057,10 @@
    "clean_sheets": 7,
    "ict_index": "41.8",
    "expected_goals": "1.11",
-   "expected_assists": "0.13",
-   "expected_goals_conceded": "22.41",
-   "transfers_in_event": 4200,
-   "transfers_out_event": 2754
+   "expected_assists": "0.12",
+   "expected_goals_conceded": "22.55",
+   "transfers_in_event": 4869,
+   "transfers_out_event": 3337
   },
   {
    "id": 280,
@@ -9085,9 +9085,9 @@
    "ict_index": "18.0",
    "expected_goals": "0.33",
    "expected_assists": "0.16",
-   "expected_goals_conceded": "17.69",
-   "transfers_in_event": 150,
-   "transfers_out_event": 140
+   "expected_goals_conceded": "17.86",
+   "transfers_in_event": 172,
+   "transfers_out_event": 165
   },
   {
    "id": 281,
@@ -9114,7 +9114,7 @@
    "expected_assists": "0.00",
    "expected_goals_conceded": "0.87",
    "transfers_in_event": 0,
-   "transfers_out_event": 3
+   "transfers_out_event": 4
   },
   {
    "id": 282,
@@ -9140,8 +9140,8 @@
    "expected_goals": "0.02",
    "expected_assists": "0.83",
    "expected_goals_conceded": "15.41",
-   "transfers_in_event": 12,
-   "transfers_out_event": 2255
+   "transfers_in_event": 14,
+   "transfers_out_event": 2669
   },
   {
    "id": 283,
@@ -9194,8 +9194,8 @@
    "expected_goals": "0.00",
    "expected_assists": "0.00",
    "expected_goals_conceded": "0.00",
-   "transfers_in_event": 24,
-   "transfers_out_event": 22
+   "transfers_in_event": 27,
+   "transfers_out_event": 24
   },
   {
    "id": 285,
@@ -9219,10 +9219,10 @@
    "clean_sheets": 0,
    "ict_index": "0.6",
    "expected_goals": "0.00",
-   "expected_assists": "0.01",
-   "expected_goals_conceded": "1.48",
-   "transfers_in_event": 14,
-   "transfers_out_event": 21
+   "expected_assists": "0.06",
+   "expected_goals_conceded": "1.41",
+   "transfers_in_event": 16,
+   "transfers_out_event": 26
   },
   {
    "id": 286,
@@ -9230,8 +9230,8 @@
    "full_name": "Mohamed Belloumi",
    "team": "HUL",
    "pos": "MID",
-   "price": 5.1,
-   "cost_change_event": 0,
+   "price": 5.0,
+   "cost_change_event": -1,
    "selected_by_percent": "7.0",
    "form": "3.7",
    "points_per_game": "4.7",
@@ -9245,11 +9245,11 @@
    "assists": 4,
    "clean_sheets": 5,
    "ict_index": "81.6",
-   "expected_goals": "3.27",
+   "expected_goals": "3.31",
    "expected_assists": "1.53",
-   "expected_goals_conceded": "18.41",
-   "transfers_in_event": 1120,
-   "transfers_out_event": 9004
+   "expected_goals_conceded": "18.55",
+   "transfers_in_event": 1288,
+   "transfers_out_event": 10847
   },
   {
    "id": 287,
@@ -9302,8 +9302,8 @@
    "expected_goals": "0.00",
    "expected_assists": "0.00",
    "expected_goals_conceded": "0.00",
-   "transfers_in_event": 24,
-   "transfers_out_event": 64
+   "transfers_in_event": 25,
+   "transfers_out_event": 81
   },
   {
    "id": 289,
@@ -9328,9 +9328,9 @@
    "ict_index": "21.5",
    "expected_goals": "0.29",
    "expected_assists": "0.19",
-   "expected_goals_conceded": "13.37",
-   "transfers_in_event": 405,
-   "transfers_out_event": 154
+   "expected_goals_conceded": "13.55",
+   "transfers_in_event": 468,
+   "transfers_out_event": 185
   },
   {
    "id": 290,
@@ -9355,9 +9355,9 @@
    "ict_index": "54.4",
    "expected_goals": "0.70",
    "expected_assists": "1.22",
-   "expected_goals_conceded": "23.31",
-   "transfers_in_event": 1189,
-   "transfers_out_event": 1869
+   "expected_goals_conceded": "23.45",
+   "transfers_in_event": 1439,
+   "transfers_out_event": 2273
   },
   {
    "id": 291,
@@ -9410,8 +9410,8 @@
    "expected_goals": "0.00",
    "expected_assists": "0.00",
    "expected_goals_conceded": "0.00",
-   "transfers_in_event": 7,
-   "transfers_out_event": 9
+   "transfers_in_event": 9,
+   "transfers_out_event": 10
   },
   {
    "id": 293,
@@ -9464,8 +9464,8 @@
    "expected_goals": "0.00",
    "expected_assists": "0.00",
    "expected_goals_conceded": "0.00",
-   "transfers_in_event": 28,
-   "transfers_out_event": 34
+   "transfers_in_event": 31,
+   "transfers_out_event": 37
   },
   {
    "id": 295,
@@ -9491,8 +9491,8 @@
    "expected_goals": "5.22",
    "expected_assists": "0.41",
    "expected_goals_conceded": "18.57",
-   "transfers_in_event": 258,
-   "transfers_out_event": 11988
+   "transfers_in_event": 295,
+   "transfers_out_event": 13855
   },
   {
    "id": 296,
@@ -9519,7 +9519,7 @@
    "expected_assists": "0.00",
    "expected_goals_conceded": "0.00",
    "transfers_in_event": 0,
-   "transfers_out_event": 0
+   "transfers_out_event": 1
   },
   {
    "id": 297,
@@ -9546,7 +9546,7 @@
    "expected_assists": "0.00",
    "expected_goals_conceded": "0.00",
    "transfers_in_event": 1,
-   "transfers_out_event": 2
+   "transfers_out_event": 4
   },
   {
    "id": 298,
@@ -9573,7 +9573,7 @@
    "expected_assists": "0.00",
    "expected_goals_conceded": "0.00",
    "transfers_in_event": 0,
-   "transfers_out_event": 24
+   "transfers_out_event": 29
   },
   {
    "id": 299,
@@ -9625,7 +9625,7 @@
    "ict_index": "13.9",
    "expected_goals": "1.24",
    "expected_assists": "0.09",
-   "expected_goals_conceded": "3.12",
+   "expected_goals_conceded": "3.05",
    "transfers_in_event": 5,
    "transfers_out_event": 5
   },
@@ -9653,8 +9653,8 @@
    "expected_goals": "0.00",
    "expected_assists": "0.00",
    "expected_goals_conceded": "0.07",
-   "transfers_in_event": 166,
-   "transfers_out_event": 291
+   "transfers_in_event": 198,
+   "transfers_out_event": 348
   },
   {
    "id": 563,
@@ -9680,8 +9680,8 @@
    "expected_goals": "0.00",
    "expected_assists": "0.01",
    "expected_goals_conceded": "1.70",
-   "transfers_in_event": 0,
-   "transfers_out_event": 0
+   "transfers_in_event": 1,
+   "transfers_out_event": 1
   },
   {
    "id": 572,
@@ -9706,9 +9706,9 @@
    "ict_index": "52.8",
    "expected_goals": "0.00",
    "expected_assists": "0.00",
-   "expected_goals_conceded": "24.12",
-   "transfers_in_event": 8146,
-   "transfers_out_event": 1817
+   "expected_goals_conceded": "24.26",
+   "transfers_in_event": 9507,
+   "transfers_out_event": 2169
   },
   {
    "id": 574,
@@ -9735,7 +9735,7 @@
    "expected_assists": "0.01",
    "expected_goals_conceded": "1.69",
    "transfers_in_event": 5,
-   "transfers_out_event": 14
+   "transfers_out_event": 17
   },
   {
    "id": 576,
@@ -9762,7 +9762,7 @@
    "expected_assists": "0.32",
    "expected_goals_conceded": "11.49",
    "transfers_in_event": 1,
-   "transfers_out_event": 30
+   "transfers_out_event": 37
   },
   {
    "id": 585,
@@ -9787,9 +9787,9 @@
    "ict_index": "15.6",
    "expected_goals": "0.02",
    "expected_assists": "0.06",
-   "expected_goals_conceded": "9.52",
-   "transfers_in_event": 42,
-   "transfers_out_event": 70
+   "expected_goals_conceded": "9.48",
+   "transfers_in_event": 49,
+   "transfers_out_event": 89
   },
   {
    "id": 586,
@@ -9800,10 +9800,10 @@
    "price": 4.1,
    "cost_change_event": 0,
    "selected_by_percent": "4.3",
-   "form": "4.7",
-   "points_per_game": "4.8",
-   "total_points": 62,
-   "event_points": 1,
+   "form": "5.0",
+   "points_per_game": "4.9",
+   "total_points": 64,
+   "event_points": 3,
    "status": "a",
    "news": "",
    "chance_of_playing_next_round": 100,
@@ -9814,9 +9814,9 @@
    "ict_index": "39.8",
    "expected_goals": "0.71",
    "expected_assists": "0.01",
-   "expected_goals_conceded": "17.62",
-   "transfers_in_event": 1458,
-   "transfers_out_event": 703
+   "expected_goals_conceded": "17.76",
+   "transfers_in_event": 1700,
+   "transfers_out_event": 866
   },
   {
    "id": 589,
@@ -9841,9 +9841,9 @@
    "ict_index": "19.0",
    "expected_goals": "0.20",
    "expected_assists": "0.32",
-   "expected_goals_conceded": "9.39",
-   "transfers_in_event": 25,
-   "transfers_out_event": 10
+   "expected_goals_conceded": "9.53",
+   "transfers_in_event": 29,
+   "transfers_out_event": 13
   },
   {
    "id": 617,
@@ -9868,9 +9868,9 @@
    "ict_index": "28.8",
    "expected_goals": "1.11",
    "expected_assists": "0.92",
-   "expected_goals_conceded": "6.26",
+   "expected_goals_conceded": "6.21",
    "transfers_in_event": 6,
-   "transfers_out_event": 9
+   "transfers_out_event": 12
   },
   {
    "id": 632,
@@ -9893,11 +9893,11 @@
    "assists": 0,
    "clean_sheets": 0,
    "ict_index": "1.4",
-   "expected_goals": "0.18",
+   "expected_goals": "0.25",
    "expected_assists": "0.01",
-   "expected_goals_conceded": "4.05",
-   "transfers_in_event": 166,
-   "transfers_out_event": 19
+   "expected_goals_conceded": "4.01",
+   "transfers_in_event": 217,
+   "transfers_out_event": 30
   },
   {
    "id": 637,
@@ -9923,8 +9923,8 @@
    "expected_goals": "0.00",
    "expected_assists": "0.01",
    "expected_goals_conceded": "0.94",
-   "transfers_in_event": 62,
-   "transfers_out_event": 41
+   "transfers_in_event": 66,
+   "transfers_out_event": 48
   },
   {
    "id": 638,
@@ -9949,9 +9949,9 @@
    "ict_index": "12.0",
    "expected_goals": "0.10",
    "expected_assists": "0.03",
-   "expected_goals_conceded": "7.10",
-   "transfers_in_event": 93,
-   "transfers_out_event": 125
+   "expected_goals_conceded": "7.31",
+   "transfers_in_event": 102,
+   "transfers_out_event": 146
   },
   {
    "id": 642,
@@ -9976,9 +9976,9 @@
    "ict_index": "36.4",
    "expected_goals": "0.79",
    "expected_assists": "0.89",
-   "expected_goals_conceded": "8.61",
-   "transfers_in_event": 49,
-   "transfers_out_event": 53
+   "expected_goals_conceded": "8.78",
+   "transfers_in_event": 57,
+   "transfers_out_event": 63
   },
   {
    "id": 645,
@@ -10004,8 +10004,8 @@
    "expected_goals": "0.00",
    "expected_assists": "0.01",
    "expected_goals_conceded": "1.07",
-   "transfers_in_event": 3,
-   "transfers_out_event": 9
+   "transfers_in_event": 4,
+   "transfers_out_event": 11
   },
   {
    "id": 259,
@@ -10031,8 +10031,8 @@
    "expected_goals": "0.12",
    "expected_assists": "0.18",
    "expected_goals_conceded": "28.51",
-   "transfers_in_event": 732,
-   "transfers_out_event": 2175
+   "transfers_in_event": 849,
+   "transfers_out_event": 2694
   },
   {
    "id": 267,
@@ -10058,8 +10058,8 @@
    "expected_goals": "0.02",
    "expected_assists": "0.52",
    "expected_goals_conceded": "17.03",
-   "transfers_in_event": 7,
-   "transfers_out_event": 9
+   "transfers_in_event": 9,
+   "transfers_out_event": 11
   },
   {
    "id": 300,
@@ -10085,8 +10085,8 @@
    "expected_goals": "0.00",
    "expected_assists": "0.04",
    "expected_goals_conceded": "21.95",
-   "transfers_in_event": 76,
-   "transfers_out_event": 95
+   "transfers_in_event": 91,
+   "transfers_out_event": 111
   },
   {
    "id": 301,
@@ -10112,8 +10112,8 @@
    "expected_goals": "0.00",
    "expected_assists": "0.00",
    "expected_goals_conceded": "0.00",
-   "transfers_in_event": 57,
-   "transfers_out_event": 596
+   "transfers_in_event": 62,
+   "transfers_out_event": 715
   },
   {
    "id": 302,
@@ -10139,8 +10139,8 @@
    "expected_goals": "0.00",
    "expected_assists": "0.00",
    "expected_goals_conceded": "0.00",
-   "transfers_in_event": 12,
-   "transfers_out_event": 75
+   "transfers_in_event": 16,
+   "transfers_out_event": 92
   },
   {
    "id": 303,
@@ -10166,8 +10166,8 @@
    "expected_goals": "0.04",
    "expected_assists": "0.00",
    "expected_goals_conceded": "0.36",
-   "transfers_in_event": 136,
-   "transfers_out_event": 158
+   "transfers_in_event": 162,
+   "transfers_out_event": 186
   },
   {
    "id": 304,
@@ -10193,8 +10193,8 @@
    "expected_goals": "0.54",
    "expected_assists": "0.43",
    "expected_goals_conceded": "28.69",
-   "transfers_in_event": 87,
-   "transfers_out_event": 619
+   "transfers_in_event": 98,
+   "transfers_out_event": 748
   },
   {
    "id": 305,
@@ -10220,8 +10220,8 @@
    "expected_goals": "1.94",
    "expected_assists": "0.90",
    "expected_goals_conceded": "28.69",
-   "transfers_in_event": 223,
-   "transfers_out_event": 1749
+   "transfers_in_event": 264,
+   "transfers_out_event": 2101
   },
   {
    "id": 306,
@@ -10247,8 +10247,8 @@
    "expected_goals": "0.10",
    "expected_assists": "0.10",
    "expected_goals_conceded": "12.25",
-   "transfers_in_event": 439,
-   "transfers_out_event": 315
+   "transfers_in_event": 513,
+   "transfers_out_event": 352
   },
   {
    "id": 307,
@@ -10275,7 +10275,7 @@
    "expected_assists": "0.00",
    "expected_goals_conceded": "0.00",
    "transfers_in_event": 0,
-   "transfers_out_event": 17
+   "transfers_out_event": 19
   },
   {
    "id": 308,
@@ -10302,7 +10302,7 @@
    "expected_assists": "0.00",
    "expected_goals_conceded": "3.51",
    "transfers_in_event": 4,
-   "transfers_out_event": 191
+   "transfers_out_event": 228
   },
   {
    "id": 309,
@@ -10328,7 +10328,7 @@
    "expected_goals": "0.03",
    "expected_assists": "0.09",
    "expected_goals_conceded": "3.48",
-   "transfers_in_event": 12,
+   "transfers_in_event": 13,
    "transfers_out_event": 15
   },
   {
@@ -10410,7 +10410,7 @@
    "expected_assists": "0.00",
    "expected_goals_conceded": "0.00",
    "transfers_in_event": 21,
-   "transfers_out_event": 9
+   "transfers_out_event": 11
   },
   {
    "id": 313,
@@ -10436,8 +10436,8 @@
    "expected_goals": "1.30",
    "expected_assists": "0.79",
    "expected_goals_conceded": "7.92",
-   "transfers_in_event": 9,
-   "transfers_out_event": 23
+   "transfers_in_event": 10,
+   "transfers_out_event": 25
   },
   {
    "id": 314,
@@ -10491,7 +10491,7 @@
    "expected_assists": "2.04",
    "expected_goals_conceded": "18.03",
    "transfers_in_event": 6,
-   "transfers_out_event": 22
+   "transfers_out_event": 28
   },
   {
    "id": 316,
@@ -10517,8 +10517,8 @@
    "expected_goals": "3.47",
    "expected_assists": "0.26",
    "expected_goals_conceded": "16.47",
-   "transfers_in_event": 108,
-   "transfers_out_event": 842
+   "transfers_in_event": 120,
+   "transfers_out_event": 997
   },
   {
    "id": 317,
@@ -10545,7 +10545,7 @@
    "expected_assists": "0.00",
    "expected_goals_conceded": "0.00",
    "transfers_in_event": 0,
-   "transfers_out_event": 7
+   "transfers_out_event": 9
   },
   {
    "id": 318,
@@ -10625,8 +10625,8 @@
    "expected_goals": "1.30",
    "expected_assists": "0.00",
    "expected_goals_conceded": "6.87",
-   "transfers_in_event": 72,
-   "transfers_out_event": 189
+   "transfers_in_event": 87,
+   "transfers_out_event": 224
   },
   {
    "id": 321,
@@ -10652,8 +10652,8 @@
    "expected_goals": "0.10",
    "expected_assists": "0.00",
    "expected_goals_conceded": "0.24",
-   "transfers_in_event": 330,
-   "transfers_out_event": 794
+   "transfers_in_event": 389,
+   "transfers_out_event": 960
   },
   {
    "id": 322,
@@ -10706,8 +10706,8 @@
    "expected_goals": "0.05",
    "expected_assists": "0.00",
    "expected_goals_conceded": "0.21",
-   "transfers_in_event": 519,
-   "transfers_out_event": 250
+   "transfers_in_event": 606,
+   "transfers_out_event": 293
   },
   {
    "id": 324,
@@ -10761,7 +10761,7 @@
    "expected_assists": "0.00",
    "expected_goals_conceded": "0.00",
    "transfers_in_event": 0,
-   "transfers_out_event": 2
+   "transfers_out_event": 3
   },
   {
    "id": 562,
@@ -10788,7 +10788,7 @@
    "expected_assists": "0.08",
    "expected_goals_conceded": "15.33",
    "transfers_in_event": 8,
-   "transfers_out_event": 43
+   "transfers_out_event": 53
   },
   {
    "id": 564,
@@ -10814,8 +10814,8 @@
    "expected_goals": "0.00",
    "expected_assists": "0.01",
    "expected_goals_conceded": "6.74",
-   "transfers_in_event": 78,
-   "transfers_out_event": 63
+   "transfers_in_event": 93,
+   "transfers_out_event": 73
   },
   {
    "id": 571,
@@ -10841,8 +10841,8 @@
    "expected_goals": "0.48",
    "expected_assists": "0.26",
    "expected_goals_conceded": "12.34",
-   "transfers_in_event": 20,
-   "transfers_out_event": 39
+   "transfers_in_event": 23,
+   "transfers_out_event": 45
   },
   {
    "id": 591,
@@ -10868,8 +10868,8 @@
    "expected_goals": "2.79",
    "expected_assists": "2.78",
    "expected_goals_conceded": "25.79",
-   "transfers_in_event": 177,
-   "transfers_out_event": 878
+   "transfers_in_event": 202,
+   "transfers_out_event": 1013
   },
   {
    "id": 592,
@@ -10895,8 +10895,8 @@
    "expected_goals": "0.29",
    "expected_assists": "0.54",
    "expected_goals_conceded": "21.87",
-   "transfers_in_event": 47,
-   "transfers_out_event": 204
+   "transfers_in_event": 54,
+   "transfers_out_event": 250
   },
   {
    "id": 602,
@@ -10923,7 +10923,7 @@
    "expected_assists": "0.00",
    "expected_goals_conceded": "0.00",
    "transfers_in_event": 0,
-   "transfers_out_event": 4
+   "transfers_out_event": 6
   },
   {
    "id": 619,
@@ -10950,7 +10950,7 @@
    "expected_assists": "0.44",
    "expected_goals_conceded": "20.17",
    "transfers_in_event": 1,
-   "transfers_out_event": 45
+   "transfers_out_event": 53
   },
   {
    "id": 640,
@@ -10976,8 +10976,8 @@
    "expected_goals": "2.07",
    "expected_assists": "0.06",
    "expected_goals_conceded": "8.18",
-   "transfers_in_event": 23,
-   "transfers_out_event": 31
+   "transfers_in_event": 29,
+   "transfers_out_event": 36
   },
   {
    "id": 260,
@@ -11003,8 +11003,8 @@
    "expected_goals": "0.79",
    "expected_assists": "1.33",
    "expected_goals_conceded": "8.88",
-   "transfers_in_event": 168,
-   "transfers_out_event": 214
+   "transfers_in_event": 207,
+   "transfers_out_event": 248
   },
   {
    "id": 326,
@@ -11031,7 +11031,7 @@
    "expected_assists": "0.00",
    "expected_goals_conceded": "0.00",
    "transfers_in_event": 0,
-   "transfers_out_event": 27
+   "transfers_out_event": 32
   },
   {
    "id": 327,
@@ -11057,8 +11057,8 @@
    "expected_goals": "0.13",
    "expected_assists": "0.00",
    "expected_goals_conceded": "4.42",
-   "transfers_in_event": 54,
-   "transfers_out_event": 223
+   "transfers_in_event": 63,
+   "transfers_out_event": 256
   },
   {
    "id": 329,
@@ -11084,8 +11084,8 @@
    "expected_goals": "0.10",
    "expected_assists": "0.06",
    "expected_goals_conceded": "2.62",
-   "transfers_in_event": 43,
-   "transfers_out_event": 83
+   "transfers_in_event": 45,
+   "transfers_out_event": 96
   },
   {
    "id": 330,
@@ -11111,8 +11111,8 @@
    "expected_goals": "2.75",
    "expected_assists": "1.39",
    "expected_goals_conceded": "12.35",
-   "transfers_in_event": 4316,
-   "transfers_out_event": 1513
+   "transfers_in_event": 5241,
+   "transfers_out_event": 1767
   },
   {
    "id": 331,
@@ -11138,8 +11138,8 @@
    "expected_goals": "0.30",
    "expected_assists": "0.67",
    "expected_goals_conceded": "13.08",
-   "transfers_in_event": 332,
-   "transfers_out_event": 83
+   "transfers_in_event": 424,
+   "transfers_out_event": 92
   },
   {
    "id": 332,
@@ -11165,8 +11165,8 @@
    "expected_goals": "0.83",
    "expected_assists": "1.43",
    "expected_goals_conceded": "16.16",
-   "transfers_in_event": 1243,
-   "transfers_out_event": 981
+   "transfers_in_event": 1506,
+   "transfers_out_event": 1097
   },
   {
    "id": 333,
@@ -11219,8 +11219,8 @@
    "expected_goals": "1.18",
    "expected_assists": "0.41",
    "expected_goals_conceded": "17.96",
-   "transfers_in_event": 12573,
-   "transfers_out_event": 1398
+   "transfers_in_event": 16143,
+   "transfers_out_event": 1618
   },
   {
    "id": 335,
@@ -11246,8 +11246,8 @@
    "expected_goals": "1.62",
    "expected_assists": "0.71",
    "expected_goals_conceded": "11.27",
-   "transfers_in_event": 54,
-   "transfers_out_event": 355
+   "transfers_in_event": 62,
+   "transfers_out_event": 426
   },
   {
    "id": 336,
@@ -11274,7 +11274,7 @@
    "expected_assists": "0.71",
    "expected_goals_conceded": "6.66",
    "transfers_in_event": 11,
-   "transfers_out_event": 3484
+   "transfers_out_event": 4025
   },
   {
    "id": 337,
@@ -11301,7 +11301,7 @@
    "expected_assists": "0.06",
    "expected_goals_conceded": "6.96",
    "transfers_in_event": 2,
-   "transfers_out_event": 147
+   "transfers_out_event": 172
   },
   {
    "id": 338,
@@ -11327,8 +11327,8 @@
    "expected_goals": "0.61",
    "expected_assists": "1.21",
    "expected_goals_conceded": "17.96",
-   "transfers_in_event": 164,
-   "transfers_out_event": 1281
+   "transfers_in_event": 167,
+   "transfers_out_event": 1561
   },
   {
    "id": 339,
@@ -11354,8 +11354,8 @@
    "expected_goals": "1.11",
    "expected_assists": "0.70",
    "expected_goals_conceded": "5.96",
-   "transfers_in_event": 356,
-   "transfers_out_event": 420
+   "transfers_in_event": 419,
+   "transfers_out_event": 491
   },
   {
    "id": 341,
@@ -11435,8 +11435,8 @@
    "expected_goals": "0.99",
    "expected_assists": "0.60",
    "expected_goals_conceded": "2.51",
-   "transfers_in_event": 91,
-   "transfers_out_event": 9
+   "transfers_in_event": 116,
+   "transfers_out_event": 11
   },
   {
    "id": 344,
@@ -11462,8 +11462,8 @@
    "expected_goals": "0.00",
    "expected_assists": "0.00",
    "expected_goals_conceded": "1.05",
-   "transfers_in_event": 2,
-   "transfers_out_event": 0
+   "transfers_in_event": 3,
+   "transfers_out_event": 2
   },
   {
    "id": 345,
@@ -11489,8 +11489,8 @@
    "expected_goals": "2.01",
    "expected_assists": "0.37",
    "expected_goals_conceded": "11.05",
-   "transfers_in_event": 122,
-   "transfers_out_event": 117
+   "transfers_in_event": 148,
+   "transfers_out_event": 139
   },
   {
    "id": 346,
@@ -11500,7 +11500,7 @@
    "pos": "FWD",
    "price": 6.4,
    "cost_change_event": 0,
-   "selected_by_percent": "26.6",
+   "selected_by_percent": "26.8",
    "form": "7.3",
    "points_per_game": "5.2",
    "total_points": 83,
@@ -11516,8 +11516,8 @@
    "expected_goals": "10.13",
    "expected_assists": "0.75",
    "expected_goals_conceded": "16.32",
-   "transfers_in_event": 67932,
-   "transfers_out_event": 7132
+   "transfers_in_event": 84770,
+   "transfers_out_event": 7452
   },
   {
    "id": 347,
@@ -11543,8 +11543,8 @@
    "expected_goals": "0.78",
    "expected_assists": "0.36",
    "expected_goals_conceded": "5.89",
-   "transfers_in_event": 108,
-   "transfers_out_event": 116
+   "transfers_in_event": 118,
+   "transfers_out_event": 144
   },
   {
    "id": 348,
@@ -11597,8 +11597,8 @@
    "expected_goals": "0.00",
    "expected_assists": "0.00",
    "expected_goals_conceded": "0.00",
-   "transfers_in_event": 19,
-   "transfers_out_event": 18
+   "transfers_in_event": 22,
+   "transfers_out_event": 23
   },
   {
    "id": 385,
@@ -11624,8 +11624,8 @@
    "expected_goals": "0.00",
    "expected_assists": "0.02",
    "expected_goals_conceded": "17.96",
-   "transfers_in_event": 8121,
-   "transfers_out_event": 1501
+   "transfers_in_event": 9640,
+   "transfers_out_event": 1751
   },
   {
    "id": 598,
@@ -11651,8 +11651,8 @@
    "expected_goals": "0.75",
    "expected_assists": "0.97",
    "expected_goals_conceded": "15.65",
-   "transfers_in_event": 1059,
-   "transfers_out_event": 240
+   "transfers_in_event": 1331,
+   "transfers_out_event": 277
   },
   {
    "id": 603,
@@ -11678,8 +11678,8 @@
    "expected_goals": "0.00",
    "expected_assists": "0.00",
    "expected_goals_conceded": "0.00",
-   "transfers_in_event": 9,
-   "transfers_out_event": 23
+   "transfers_in_event": 13,
+   "transfers_out_event": 27
   },
   {
    "id": 604,
@@ -11705,8 +11705,8 @@
    "expected_goals": "0.00",
    "expected_assists": "0.00",
    "expected_goals_conceded": "0.00",
-   "transfers_in_event": 25,
-   "transfers_out_event": 43
+   "transfers_in_event": 27,
+   "transfers_out_event": 46
   },
   {
    "id": 625,
@@ -11733,7 +11733,7 @@
    "expected_assists": "0.00",
    "expected_goals_conceded": "0.00",
    "transfers_in_event": 26,
-   "transfers_out_event": 29
+   "transfers_out_event": 35
   },
   {
    "id": 629,
@@ -11759,8 +11759,8 @@
    "expected_goals": "0.00",
    "expected_assists": "0.00",
    "expected_goals_conceded": "0.00",
-   "transfers_in_event": 21,
-   "transfers_out_event": 157
+   "transfers_in_event": 24,
+   "transfers_out_event": 182
   },
   {
    "id": 641,
@@ -11786,8 +11786,8 @@
    "expected_goals": "0.00",
    "expected_assists": "0.34",
    "expected_goals_conceded": "1.95",
-   "transfers_in_event": 20,
-   "transfers_out_event": 7
+   "transfers_in_event": 23,
+   "transfers_out_event": 8
   },
   {
    "id": 648,
@@ -11840,8 +11840,8 @@
    "expected_goals": "0.00",
    "expected_assists": "0.01",
    "expected_goals_conceded": "20.65",
-   "transfers_in_event": 1613,
-   "transfers_out_event": 868
+   "transfers_in_event": 1921,
+   "transfers_out_event": 1042
   },
   {
    "id": 351,
@@ -11867,8 +11867,8 @@
    "expected_goals": "0.00",
    "expected_assists": "0.00",
    "expected_goals_conceded": "0.00",
-   "transfers_in_event": 16,
-   "transfers_out_event": 18
+   "transfers_in_event": 17,
+   "transfers_out_event": 21
   },
   {
    "id": 352,
@@ -11894,8 +11894,8 @@
    "expected_goals": "0.00",
    "expected_assists": "0.00",
    "expected_goals_conceded": "0.00",
-   "transfers_in_event": 25,
-   "transfers_out_event": 182
+   "transfers_in_event": 29,
+   "transfers_out_event": 209
   },
   {
    "id": 353,
@@ -11948,7 +11948,7 @@
    "expected_goals": "0.00",
    "expected_assists": "0.00",
    "expected_goals_conceded": "0.00",
-   "transfers_in_event": 20,
+   "transfers_in_event": 21,
    "transfers_out_event": 17
   },
   {
@@ -11975,8 +11975,8 @@
    "expected_goals": "0.00",
    "expected_assists": "0.00",
    "expected_goals_conceded": "0.00",
-   "transfers_in_event": 8,
-   "transfers_out_event": 32
+   "transfers_in_event": 11,
+   "transfers_out_event": 39
   },
   {
    "id": 356,
@@ -12002,8 +12002,8 @@
    "expected_goals": "0.75",
    "expected_assists": "0.52",
    "expected_goals_conceded": "18.02",
-   "transfers_in_event": 59,
-   "transfers_out_event": 13841
+   "transfers_in_event": 70,
+   "transfers_out_event": 16285
   },
   {
    "id": 357,
@@ -12026,11 +12026,11 @@
    "assists": 0,
    "clean_sheets": 0,
    "ict_index": "23.0",
-   "expected_goals": "0.13",
+   "expected_goals": "0.11",
    "expected_assists": "0.87",
-   "expected_goals_conceded": "6.16",
-   "transfers_in_event": 114,
-   "transfers_out_event": 112
+   "expected_goals_conceded": "6.15",
+   "transfers_in_event": 144,
+   "transfers_out_event": 127
   },
   {
    "id": 358,
@@ -12054,10 +12054,10 @@
    "clean_sheets": 5,
    "ict_index": "43.2",
    "expected_goals": "0.27",
-   "expected_assists": "0.59",
+   "expected_assists": "0.60",
    "expected_goals_conceded": "19.52",
-   "transfers_in_event": 216,
-   "transfers_out_event": 299
+   "transfers_in_event": 284,
+   "transfers_out_event": 368
   },
   {
    "id": 359,
@@ -12082,9 +12082,9 @@
    "ict_index": "2.1",
    "expected_goals": "0.10",
    "expected_assists": "0.01",
-   "expected_goals_conceded": "2.78",
-   "transfers_in_event": 54,
-   "transfers_out_event": 17
+   "expected_goals_conceded": "2.77",
+   "transfers_in_event": 68,
+   "transfers_out_event": 21
   },
   {
    "id": 360,
@@ -12110,8 +12110,8 @@
    "expected_goals": "0.00",
    "expected_assists": "0.00",
    "expected_goals_conceded": "0.00",
-   "transfers_in_event": 6,
-   "transfers_out_event": 4
+   "transfers_in_event": 8,
+   "transfers_out_event": 6
   },
   {
    "id": 361,
@@ -12138,7 +12138,7 @@
    "expected_assists": "0.00",
    "expected_goals_conceded": "0.00",
    "transfers_in_event": 18,
-   "transfers_out_event": 26
+   "transfers_out_event": 27
   },
   {
    "id": 362,
@@ -12146,9 +12146,9 @@
    "full_name": "Jeremy Jacquet",
    "team": "LIV",
    "pos": "DEF",
-   "price": 5.2,
-   "cost_change_event": 0,
-   "selected_by_percent": "8.2",
+   "price": 5.3,
+   "cost_change_event": 1,
+   "selected_by_percent": "8.3",
    "form": "4.3",
    "points_per_game": "4.4",
    "total_points": 70,
@@ -12164,8 +12164,8 @@
    "expected_goals": "1.10",
    "expected_assists": "0.37",
    "expected_goals_conceded": "19.85",
-   "transfers_in_event": 5580,
-   "transfers_out_event": 1126
+   "transfers_in_event": 7710,
+   "transfers_out_event": 1352
   },
   {
    "id": 363,
@@ -12191,8 +12191,8 @@
    "expected_goals": "0.00",
    "expected_assists": "0.00",
    "expected_goals_conceded": "0.00",
-   "transfers_in_event": 11,
-   "transfers_out_event": 8
+   "transfers_in_event": 12,
+   "transfers_out_event": 9
   },
   {
    "id": 364,
@@ -12218,8 +12218,8 @@
    "expected_goals": "0.04",
    "expected_assists": "0.14",
    "expected_goals_conceded": "1.14",
-   "transfers_in_event": 13,
-   "transfers_out_event": 15
+   "transfers_in_event": 14,
+   "transfers_out_event": 19
   },
   {
    "id": 365,
@@ -12246,7 +12246,7 @@
    "expected_assists": "0.00",
    "expected_goals_conceded": "0.00",
    "transfers_in_event": 0,
-   "transfers_out_event": 7
+   "transfers_out_event": 10
   },
   {
    "id": 366,
@@ -12269,11 +12269,11 @@
    "assists": 8,
    "clean_sheets": 6,
    "ict_index": "141.6",
-   "expected_goals": "3.51",
-   "expected_assists": "3.85",
+   "expected_goals": "3.52",
+   "expected_assists": "3.87",
    "expected_goals_conceded": "18.09",
-   "transfers_in_event": 13826,
-   "transfers_out_event": 6084
+   "transfers_in_event": 17003,
+   "transfers_out_event": 6904
   },
   {
    "id": 367,
@@ -12296,11 +12296,11 @@
    "assists": 3,
    "clean_sheets": 5,
    "ict_index": "57.7",
-   "expected_goals": "1.97",
-   "expected_assists": "2.37",
+   "expected_goals": "1.98",
+   "expected_assists": "2.52",
    "expected_goals_conceded": "11.17",
-   "transfers_in_event": 9966,
-   "transfers_out_event": 556
+   "transfers_in_event": 13652,
+   "transfers_out_event": 592
   },
   {
    "id": 368,
@@ -12324,10 +12324,10 @@
    "clean_sheets": 6,
    "ict_index": "98.7",
    "expected_goals": "2.98",
-   "expected_assists": "2.51",
+   "expected_assists": "2.53",
    "expected_goals_conceded": "14.28",
-   "transfers_in_event": 1664,
-   "transfers_out_event": 9991
+   "transfers_in_event": 1891,
+   "transfers_out_event": 12539
   },
   {
    "id": 369,
@@ -12352,9 +12352,9 @@
    "ict_index": "37.7",
    "expected_goals": "1.07",
    "expected_assists": "1.92",
-   "expected_goals_conceded": "5.46",
-   "transfers_in_event": 337,
-   "transfers_out_event": 1010
+   "expected_goals_conceded": "5.45",
+   "transfers_in_event": 369,
+   "transfers_out_event": 1235
   },
   {
    "id": 370,
@@ -12380,8 +12380,8 @@
    "expected_goals": "0.00",
    "expected_assists": "0.00",
    "expected_goals_conceded": "0.19",
-   "transfers_in_event": 8,
-   "transfers_out_event": 8
+   "transfers_in_event": 9,
+   "transfers_out_event": 10
   },
   {
    "id": 371,
@@ -12407,8 +12407,8 @@
    "expected_goals": "0.17",
    "expected_assists": "0.17",
    "expected_goals_conceded": "3.76",
-   "transfers_in_event": 1,
-   "transfers_out_event": 131
+   "transfers_in_event": 3,
+   "transfers_out_event": 149
   },
   {
    "id": 372,
@@ -12432,10 +12432,10 @@
    "clean_sheets": 4,
    "ict_index": "53.2",
    "expected_goals": "1.63",
-   "expected_assists": "1.47",
+   "expected_assists": "1.75",
    "expected_goals_conceded": "15.50",
-   "transfers_in_event": 257,
-   "transfers_out_event": 296
+   "transfers_in_event": 305,
+   "transfers_out_event": 349
   },
   {
    "id": 373,
@@ -12489,7 +12489,7 @@
    "expected_assists": "0.00",
    "expected_goals_conceded": "0.00",
    "transfers_in_event": 3,
-   "transfers_out_event": 24
+   "transfers_out_event": 30
   },
   {
    "id": 375,
@@ -12513,10 +12513,10 @@
    "clean_sheets": 1,
    "ict_index": "21.0",
    "expected_goals": "0.31",
-   "expected_assists": "0.45",
+   "expected_assists": "0.46",
    "expected_goals_conceded": "10.30",
-   "transfers_in_event": 435,
-   "transfers_out_event": 49
+   "transfers_in_event": 510,
+   "transfers_out_event": 58
   },
   {
    "id": 376,
@@ -12568,9 +12568,9 @@
    "ict_index": "53.1",
    "expected_goals": "2.00",
    "expected_assists": "0.68",
-   "expected_goals_conceded": "13.53",
-   "transfers_in_event": 400,
-   "transfers_out_event": 322
+   "expected_goals_conceded": "13.52",
+   "transfers_in_event": 466,
+   "transfers_out_event": 399
   },
   {
    "id": 378,
@@ -12596,8 +12596,8 @@
    "expected_goals": "0.00",
    "expected_assists": "0.00",
    "expected_goals_conceded": "0.00",
-   "transfers_in_event": 24,
-   "transfers_out_event": 42
+   "transfers_in_event": 29,
+   "transfers_out_event": 47
   },
   {
    "id": 379,
@@ -12605,9 +12605,9 @@
    "full_name": "Alexander Isak",
    "team": "LIV",
    "pos": "FWD",
-   "price": 9.3,
-   "cost_change_event": 0,
-   "selected_by_percent": "24.6",
+   "price": 9.2,
+   "cost_change_event": -1,
+   "selected_by_percent": "24.4",
    "form": "2.5",
    "points_per_game": "5.1",
    "total_points": 76,
@@ -12620,11 +12620,11 @@
    "assists": 1,
    "clean_sheets": 7,
    "ict_index": "95.4",
-   "expected_goals": "8.18",
+   "expected_goals": "8.21",
    "expected_assists": "0.65",
    "expected_goals_conceded": "15.42",
-   "transfers_in_event": 2331,
-   "transfers_out_event": 38546
+   "transfers_in_event": 2601,
+   "transfers_out_event": 52583
   },
   {
    "id": 380,
@@ -12650,8 +12650,8 @@
    "expected_goals": "0.00",
    "expected_assists": "0.00",
    "expected_goals_conceded": "0.00",
-   "transfers_in_event": 31,
-   "transfers_out_event": 30
+   "transfers_in_event": 37,
+   "transfers_out_event": 34
   },
   {
    "id": 381,
@@ -12677,8 +12677,8 @@
    "expected_goals": "0.90",
    "expected_assists": "0.04",
    "expected_goals_conceded": "4.77",
-   "transfers_in_event": 3,
-   "transfers_out_event": 17
+   "transfers_in_event": 4,
+   "transfers_out_event": 20
   },
   {
    "id": 382,
@@ -12704,8 +12704,8 @@
    "expected_goals": "0.00",
    "expected_assists": "0.00",
    "expected_goals_conceded": "0.00",
-   "transfers_in_event": 56,
-   "transfers_out_event": 83
+   "transfers_in_event": 64,
+   "transfers_out_event": 94
   },
   {
    "id": 383,
@@ -12758,8 +12758,8 @@
    "expected_goals": "1.32",
    "expected_assists": "0.44",
    "expected_goals_conceded": "14.44",
-   "transfers_in_event": 1984,
-   "transfers_out_event": 5411
+   "transfers_in_event": 2010,
+   "transfers_out_event": 9175
   },
   {
    "id": 627,
@@ -12785,8 +12785,8 @@
    "expected_goals": "2.91",
    "expected_assists": "1.88",
    "expected_goals_conceded": "9.43",
-   "transfers_in_event": 776,
-   "transfers_out_event": 1687
+   "transfers_in_event": 942,
+   "transfers_out_event": 1981
   },
   {
    "id": 678,
@@ -12812,8 +12812,8 @@
    "expected_goals": "0.00",
    "expected_assists": "0.00",
    "expected_goals_conceded": "0.00",
-   "transfers_in_event": 5,
-   "transfers_out_event": 1
+   "transfers_in_event": 6,
+   "transfers_out_event": 2
   },
   {
    "id": 682,
@@ -12839,7 +12839,7 @@
    "expected_goals": "0.00",
    "expected_assists": "0.00",
    "expected_goals_conceded": "0.00",
-   "transfers_in_event": 29,
+   "transfers_in_event": 33,
    "transfers_out_event": 2
   },
   {
@@ -12863,11 +12863,11 @@
    "assists": 1,
    "clean_sheets": 6,
    "ict_index": "72.1",
-   "expected_goals": "2.60",
+   "expected_goals": "2.61",
    "expected_assists": "2.27",
-   "expected_goals_conceded": "14.29",
-   "transfers_in_event": 2794,
-   "transfers_out_event": 1716
+   "expected_goals_conceded": "14.31",
+   "transfers_in_event": 3258,
+   "transfers_out_event": 1938
   },
   {
    "id": 237,
@@ -12890,11 +12890,11 @@
    "assists": 5,
    "clean_sheets": 4,
    "ict_index": "89.0",
-   "expected_goals": "3.45",
+   "expected_goals": "3.42",
    "expected_assists": "2.10",
-   "expected_goals_conceded": "18.44",
-   "transfers_in_event": 758,
-   "transfers_out_event": 2106
+   "expected_goals_conceded": "18.46",
+   "transfers_in_event": 863,
+   "transfers_out_event": 2489
   },
   {
    "id": 384,
@@ -12919,9 +12919,9 @@
    "ict_index": "28.9",
    "expected_goals": "0.00",
    "expected_assists": "0.00",
-   "expected_goals_conceded": "19.94",
-   "transfers_in_event": 510,
-   "transfers_out_event": 1938
+   "expected_goals_conceded": "20.06",
+   "transfers_in_event": 565,
+   "transfers_out_event": 2328
   },
   {
    "id": 386,
@@ -12956,9 +12956,9 @@
    "full_name": "Nico O'Reilly",
    "team": "MCI",
    "pos": "DEF",
-   "price": 6.2,
-   "cost_change_event": 0,
-   "selected_by_percent": "7.5",
+   "price": 6.1,
+   "cost_change_event": -1,
+   "selected_by_percent": "7.4",
    "form": "2.7",
    "points_per_game": "2.4",
    "total_points": 31,
@@ -12973,9 +12973,9 @@
    "ict_index": "26.9",
    "expected_goals": "1.56",
    "expected_assists": "0.70",
-   "expected_goals_conceded": "7.00",
-   "transfers_in_event": 590,
-   "transfers_out_event": 2534
+   "expected_goals_conceded": "7.11",
+   "transfers_in_event": 707,
+   "transfers_out_event": 2926
   },
   {
    "id": 388,
@@ -13000,9 +13000,9 @@
    "ict_index": "47.0",
    "expected_goals": "0.95",
    "expected_assists": "0.93",
-   "expected_goals_conceded": "18.49",
-   "transfers_in_event": 739,
-   "transfers_out_event": 3158
+   "expected_goals_conceded": "18.61",
+   "transfers_in_event": 843,
+   "transfers_out_event": 3837
   },
   {
    "id": 389,
@@ -13027,9 +13027,9 @@
    "ict_index": "30.9",
    "expected_goals": "0.15",
    "expected_assists": "0.66",
-   "expected_goals_conceded": "12.65",
-   "transfers_in_event": 49,
-   "transfers_out_event": 329
+   "expected_goals_conceded": "12.73",
+   "transfers_in_event": 58,
+   "transfers_out_event": 379
   },
   {
    "id": 390,
@@ -13054,9 +13054,9 @@
    "ict_index": "40.3",
    "expected_goals": "0.92",
    "expected_assists": "1.11",
-   "expected_goals_conceded": "17.32",
-   "transfers_in_event": 131,
-   "transfers_out_event": 316
+   "expected_goals_conceded": "17.36",
+   "transfers_in_event": 173,
+   "transfers_out_event": 370
   },
   {
    "id": 391,
@@ -13079,11 +13079,11 @@
    "assists": 7,
    "clean_sheets": 3,
    "ict_index": "55.8",
-   "expected_goals": "1.24",
-   "expected_assists": "1.82",
-   "expected_goals_conceded": "16.26",
-   "transfers_in_event": 3876,
-   "transfers_out_event": 2501
+   "expected_goals": "1.31",
+   "expected_assists": "1.83",
+   "expected_goals_conceded": "16.38",
+   "transfers_in_event": 4639,
+   "transfers_out_event": 2937
   },
   {
    "id": 392,
@@ -13109,8 +13109,8 @@
    "expected_goals": "0.00",
    "expected_assists": "0.00",
    "expected_goals_conceded": "0.00",
-   "transfers_in_event": 23,
-   "transfers_out_event": 48
+   "transfers_in_event": 27,
+   "transfers_out_event": 59
   },
   {
    "id": 393,
@@ -13135,9 +13135,9 @@
    "ict_index": "33.0",
    "expected_goals": "0.16",
    "expected_assists": "0.41",
-   "expected_goals_conceded": "11.25",
-   "transfers_in_event": 210,
-   "transfers_out_event": 200
+   "expected_goals_conceded": "11.37",
+   "transfers_in_event": 246,
+   "transfers_out_event": 228
   },
   {
    "id": 394,
@@ -13190,8 +13190,8 @@
    "expected_goals": "0.17",
    "expected_assists": "0.03",
    "expected_goals_conceded": "0.77",
-   "transfers_in_event": 36,
-   "transfers_out_event": 38
+   "transfers_in_event": 45,
+   "transfers_out_event": 45
   },
   {
    "id": 396,
@@ -13241,11 +13241,11 @@
    "assists": 3,
    "clean_sheets": 4,
    "ict_index": "55.3",
-   "expected_goals": "1.15",
+   "expected_goals": "1.12",
    "expected_assists": "1.56",
-   "expected_goals_conceded": "11.45",
-   "transfers_in_event": 319,
-   "transfers_out_event": 2468
+   "expected_goals_conceded": "11.56",
+   "transfers_in_event": 354,
+   "transfers_out_event": 2884
   },
   {
    "id": 398,
@@ -13263,16 +13263,16 @@
    "status": "a",
    "news": "",
    "chance_of_playing_next_round": 100,
-   "minutes": 495,
+   "minutes": 494,
    "goals_scored": 1,
    "assists": 2,
    "clean_sheets": 0,
    "ict_index": "51.4",
    "expected_goals": "2.53",
    "expected_assists": "1.81",
-   "expected_goals_conceded": "6.12",
-   "transfers_in_event": 27,
-   "transfers_out_event": 620
+   "expected_goals_conceded": "6.20",
+   "transfers_in_event": 34,
+   "transfers_out_event": 726
   },
   {
    "id": 399,
@@ -13290,16 +13290,16 @@
    "status": "a",
    "news": "",
    "chance_of_playing_next_round": null,
-   "minutes": 685,
+   "minutes": 686,
    "goals_scored": 5,
    "assists": 2,
    "clean_sheets": 3,
    "ict_index": "88.0",
-   "expected_goals": "2.23",
-   "expected_assists": "2.04",
-   "expected_goals_conceded": "8.97",
-   "transfers_in_event": 873,
-   "transfers_out_event": 10838
+   "expected_goals": "2.21",
+   "expected_assists": "2.03",
+   "expected_goals_conceded": "9.01",
+   "transfers_in_event": 1013,
+   "transfers_out_event": 12959
   },
   {
    "id": 400,
@@ -13323,10 +13323,10 @@
    "clean_sheets": 1,
    "ict_index": "74.2",
    "expected_goals": "1.05",
-   "expected_assists": "2.82",
-   "expected_goals_conceded": "10.14",
-   "transfers_in_event": 620,
-   "transfers_out_event": 3183
+   "expected_assists": "2.87",
+   "expected_goals_conceded": "10.26",
+   "transfers_in_event": 700,
+   "transfers_out_event": 3837
   },
   {
    "id": 402,
@@ -13407,7 +13407,7 @@
    "expected_assists": "0.26",
    "expected_goals_conceded": "1.48",
    "transfers_in_event": 1,
-   "transfers_out_event": 25
+   "transfers_out_event": 29
   },
   {
    "id": 407,
@@ -13488,7 +13488,7 @@
    "expected_assists": "0.00",
    "expected_goals_conceded": "0.00",
    "transfers_in_event": 0,
-   "transfers_out_event": 4
+   "transfers_out_event": 5
   },
   {
    "id": 410,
@@ -13523,8 +13523,8 @@
    "full_name": "Erling Haaland",
    "team": "MCI",
    "pos": "FWD",
-   "price": 15.8,
-   "cost_change_event": 0,
+   "price": 15.9,
+   "cost_change_event": 1,
    "selected_by_percent": "78.6",
    "form": "7.3",
    "points_per_game": "7.1",
@@ -13538,11 +13538,11 @@
    "assists": 0,
    "clean_sheets": 4,
    "ict_index": "132.1",
-   "expected_goals": "12.58",
-   "expected_assists": "1.09",
-   "expected_goals_conceded": "19.87",
-   "transfers_in_event": 11256,
-   "transfers_out_event": 1220
+   "expected_goals": "12.68",
+   "expected_assists": "1.08",
+   "expected_goals_conceded": "19.99",
+   "transfers_in_event": 13635,
+   "transfers_out_event": 1405
   },
   {
    "id": 481,
@@ -13565,11 +13565,11 @@
    "assists": 2,
    "clean_sheets": 5,
    "ict_index": "72.7",
-   "expected_goals": "0.65",
-   "expected_assists": "2.59",
-   "expected_goals_conceded": "18.63",
-   "transfers_in_event": 1151,
-   "transfers_out_event": 847
+   "expected_goals": "0.67",
+   "expected_assists": "2.61",
+   "expected_goals_conceded": "18.67",
+   "transfers_in_event": 1320,
+   "transfers_out_event": 981
   },
   {
    "id": 587,
@@ -13595,8 +13595,8 @@
    "expected_goals": "0.00",
    "expected_assists": "0.00",
    "expected_goals_conceded": "0.00",
-   "transfers_in_event": 7,
-   "transfers_out_event": 7
+   "transfers_in_event": 8,
+   "transfers_out_event": 8
   },
   {
    "id": 616,
@@ -13621,9 +13621,9 @@
    "ict_index": "18.8",
    "expected_goals": "0.23",
    "expected_assists": "0.44",
-   "expected_goals_conceded": "9.50",
-   "transfers_in_event": 208,
-   "transfers_out_event": 352
+   "expected_goals_conceded": "9.58",
+   "transfers_in_event": 236,
+   "transfers_out_event": 409
   },
   {
    "id": 621,
@@ -13649,8 +13649,8 @@
    "expected_goals": "0.10",
    "expected_assists": "0.07",
    "expected_goals_conceded": "0.02",
-   "transfers_in_event": 21,
-   "transfers_out_event": 40
+   "transfers_in_event": 23,
+   "transfers_out_event": 49
   },
   {
    "id": 622,
@@ -13676,8 +13676,8 @@
    "expected_goals": "0.00",
    "expected_assists": "0.00",
    "expected_goals_conceded": "0.00",
-   "transfers_in_event": 36,
-   "transfers_out_event": 60
+   "transfers_in_event": 40,
+   "transfers_out_event": 67
   },
   {
    "id": 628,
@@ -13703,8 +13703,8 @@
    "expected_goals": "0.02",
    "expected_assists": "0.04",
    "expected_goals_conceded": "0.25",
-   "transfers_in_event": 4,
-   "transfers_out_event": 11
+   "transfers_in_event": 5,
+   "transfers_out_event": 13
   },
   {
    "id": 653,
@@ -13730,7 +13730,7 @@
    "expected_goals": "0.00",
    "expected_assists": "0.00",
    "expected_goals_conceded": "0.00",
-   "transfers_in_event": 10,
+   "transfers_in_event": 13,
    "transfers_out_event": 22
   },
   {
@@ -13757,8 +13757,8 @@
    "expected_goals": "1.17",
    "expected_assists": "1.32",
    "expected_goals_conceded": "20.86",
-   "transfers_in_event": 80,
-   "transfers_out_event": 276
+   "transfers_in_event": 88,
+   "transfers_out_event": 315
   },
   {
    "id": 131,
@@ -13785,7 +13785,7 @@
    "expected_assists": "0.05",
    "expected_goals_conceded": "4.76",
    "transfers_in_event": 3,
-   "transfers_out_event": 49
+   "transfers_out_event": 56
   },
   {
    "id": 162,
@@ -13811,8 +13811,8 @@
    "expected_goals": "0.24",
    "expected_assists": "0.37",
    "expected_goals_conceded": "11.59",
-   "transfers_in_event": 86,
-   "transfers_out_event": 124
+   "transfers_in_event": 101,
+   "transfers_out_event": 143
   },
   {
    "id": 325,
@@ -13838,7 +13838,7 @@
    "expected_goals": "0.00",
    "expected_assists": "0.00",
    "expected_goals_conceded": "0.00",
-   "transfers_in_event": 3,
+   "transfers_in_event": 5,
    "transfers_out_event": 10
   },
   {
@@ -13865,8 +13865,8 @@
    "expected_goals": "0.00",
    "expected_assists": "0.04",
    "expected_goals_conceded": "29.66",
-   "transfers_in_event": 254,
-   "transfers_out_event": 1390
+   "transfers_in_event": 290,
+   "transfers_out_event": 1637
   },
   {
    "id": 413,
@@ -13919,8 +13919,8 @@
    "expected_goals": "0.00",
    "expected_assists": "0.00",
    "expected_goals_conceded": "0.00",
-   "transfers_in_event": 31,
-   "transfers_out_event": 20
+   "transfers_in_event": 36,
+   "transfers_out_event": 23
   },
   {
    "id": 415,
@@ -13946,8 +13946,8 @@
    "expected_goals": "1.87",
    "expected_assists": "0.42",
    "expected_goals_conceded": "7.35",
-   "transfers_in_event": 20,
-   "transfers_out_event": 81
+   "transfers_in_event": 23,
+   "transfers_out_event": 89
   },
   {
    "id": 416,
@@ -13973,8 +13973,8 @@
    "expected_goals": "0.16",
    "expected_assists": "0.11",
    "expected_goals_conceded": "6.95",
-   "transfers_in_event": 9,
-   "transfers_out_event": 106
+   "transfers_in_event": 10,
+   "transfers_out_event": 115
   },
   {
    "id": 417,
@@ -14000,8 +14000,8 @@
    "expected_goals": "0.37",
    "expected_assists": "1.15",
    "expected_goals_conceded": "24.98",
-   "transfers_in_event": 96,
-   "transfers_out_event": 229
+   "transfers_in_event": 119,
+   "transfers_out_event": 274
   },
   {
    "id": 418,
@@ -14027,8 +14027,8 @@
    "expected_goals": "1.38",
    "expected_assists": "0.62",
    "expected_goals_conceded": "24.75",
-   "transfers_in_event": 167,
-   "transfers_out_event": 628
+   "transfers_in_event": 200,
+   "transfers_out_event": 729
   },
   {
    "id": 419,
@@ -14054,8 +14054,8 @@
    "expected_goals": "0.29",
    "expected_assists": "0.88",
    "expected_goals_conceded": "16.05",
-   "transfers_in_event": 4,
-   "transfers_out_event": 210
+   "transfers_in_event": 5,
+   "transfers_out_event": 239
   },
   {
    "id": 420,
@@ -14082,7 +14082,7 @@
    "expected_assists": "0.39",
    "expected_goals_conceded": "16.63",
    "transfers_in_event": 6,
-   "transfers_out_event": 140
+   "transfers_out_event": 160
   },
   {
    "id": 421,
@@ -14108,8 +14108,8 @@
    "expected_goals": "0.12",
    "expected_assists": "0.05",
    "expected_goals_conceded": "8.44",
-   "transfers_in_event": 27,
-   "transfers_out_event": 40
+   "transfers_in_event": 36,
+   "transfers_out_event": 44
   },
   {
    "id": 422,
@@ -14135,8 +14135,8 @@
    "expected_goals": "0.24",
    "expected_assists": "0.13",
    "expected_goals_conceded": "8.33",
-   "transfers_in_event": 17,
-   "transfers_out_event": 51
+   "transfers_in_event": 19,
+   "transfers_out_event": 58
   },
   {
    "id": 423,
@@ -14162,8 +14162,8 @@
    "expected_goals": "0.63",
    "expected_assists": "0.78",
    "expected_goals_conceded": "11.83",
-   "transfers_in_event": 185,
-   "transfers_out_event": 329
+   "transfers_in_event": 225,
+   "transfers_out_event": 415
   },
   {
    "id": 424,
@@ -14189,8 +14189,8 @@
    "expected_goals": "0.00",
    "expected_assists": "0.00",
    "expected_goals_conceded": "0.00",
-   "transfers_in_event": 20,
-   "transfers_out_event": 41
+   "transfers_in_event": 25,
+   "transfers_out_event": 51
   },
   {
    "id": 425,
@@ -14243,8 +14243,8 @@
    "expected_goals": "5.02",
    "expected_assists": "3.93",
    "expected_goals_conceded": "27.51",
-   "transfers_in_event": 1326,
-   "transfers_out_event": 6877
+   "transfers_in_event": 1564,
+   "transfers_out_event": 8019
   },
   {
    "id": 427,
@@ -14270,8 +14270,8 @@
    "expected_goals": "6.62",
    "expected_assists": "2.28",
    "expected_goals_conceded": "25.04",
-   "transfers_in_event": 1109,
-   "transfers_out_event": 4856
+   "transfers_in_event": 1273,
+   "transfers_out_event": 5759
   },
   {
    "id": 428,
@@ -14279,8 +14279,8 @@
    "full_name": "Matheus Santos Carneiro da Cunha",
    "team": "MUN",
    "pos": "MID",
-   "price": 7.8,
-   "cost_change_event": 0,
+   "price": 7.7,
+   "cost_change_event": -1,
    "selected_by_percent": "5.5",
    "form": "2.8",
    "points_per_game": "4.4",
@@ -14297,8 +14297,8 @@
    "expected_goals": "2.45",
    "expected_assists": "1.52",
    "expected_goals_conceded": "18.50",
-   "transfers_in_event": 203,
-   "transfers_out_event": 7742
+   "transfers_in_event": 229,
+   "transfers_out_event": 8942
   },
   {
    "id": 429,
@@ -14324,8 +14324,8 @@
    "expected_goals": "0.94",
    "expected_assists": "1.01",
    "expected_goals_conceded": "4.99",
-   "transfers_in_event": 255,
-   "transfers_out_event": 116
+   "transfers_in_event": 297,
+   "transfers_out_event": 135
   },
   {
    "id": 430,
@@ -14351,8 +14351,8 @@
    "expected_goals": "1.40",
    "expected_assists": "0.44",
    "expected_goals_conceded": "9.22",
-   "transfers_in_event": 40,
-   "transfers_out_event": 28
+   "transfers_in_event": 50,
+   "transfers_out_event": 36
   },
   {
    "id": 431,
@@ -14378,8 +14378,8 @@
    "expected_goals": "1.56",
    "expected_assists": "0.55",
    "expected_goals_conceded": "11.72",
-   "transfers_in_event": 39,
-   "transfers_out_event": 98
+   "transfers_in_event": 44,
+   "transfers_out_event": 110
   },
   {
    "id": 432,
@@ -14405,8 +14405,8 @@
    "expected_goals": "0.51",
    "expected_assists": "0.89",
    "expected_goals_conceded": "19.62",
-   "transfers_in_event": 85,
-   "transfers_out_event": 213
+   "transfers_in_event": 96,
+   "transfers_out_event": 244
   },
   {
    "id": 433,
@@ -14459,8 +14459,8 @@
    "expected_goals": "0.00",
    "expected_assists": "0.00",
    "expected_goals_conceded": "0.00",
-   "transfers_in_event": 0,
-   "transfers_out_event": 3
+   "transfers_in_event": 1,
+   "transfers_out_event": 4
   },
   {
    "id": 435,
@@ -14486,8 +14486,8 @@
    "expected_goals": "0.43",
    "expected_assists": "0.15",
    "expected_goals_conceded": "1.62",
-   "transfers_in_event": 61,
-   "transfers_out_event": 29
+   "transfers_in_event": 72,
+   "transfers_out_event": 31
   },
   {
    "id": 436,
@@ -14540,8 +14540,8 @@
    "expected_goals": "0.00",
    "expected_assists": "0.00",
    "expected_goals_conceded": "0.00",
-   "transfers_in_event": 16,
-   "transfers_out_event": 23
+   "transfers_in_event": 20,
+   "transfers_out_event": 33
   },
   {
    "id": 438,
@@ -14567,8 +14567,8 @@
    "expected_goals": "0.00",
    "expected_assists": "0.00",
    "expected_goals_conceded": "0.00",
-   "transfers_in_event": 22,
-   "transfers_out_event": 78
+   "transfers_in_event": 25,
+   "transfers_out_event": 90
   },
   {
    "id": 439,
@@ -14594,8 +14594,8 @@
    "expected_goals": "0.39",
    "expected_assists": "0.01",
    "expected_goals_conceded": "2.00",
-   "transfers_in_event": 15,
-   "transfers_out_event": 115
+   "transfers_in_event": 17,
+   "transfers_out_event": 129
   },
   {
    "id": 440,
@@ -14621,8 +14621,8 @@
    "expected_goals": "1.37",
    "expected_assists": "0.64",
    "expected_goals_conceded": "8.24",
-   "transfers_in_event": 110,
-   "transfers_out_event": 165
+   "transfers_in_event": 123,
+   "transfers_out_event": 194
   },
   {
    "id": 441,
@@ -14649,7 +14649,7 @@
    "expected_assists": "0.00",
    "expected_goals_conceded": "0.00",
    "transfers_in_event": 0,
-   "transfers_out_event": 102
+   "transfers_out_event": 116
   },
   {
    "id": 683,
@@ -14675,7 +14675,7 @@
    "expected_goals": "0.00",
    "expected_assists": "0.00",
    "expected_goals_conceded": "0.00",
-   "transfers_in_event": 15,
+   "transfers_in_event": 18,
    "transfers_out_event": 3
   },
   {
@@ -14702,8 +14702,8 @@
    "expected_goals": "0.05",
    "expected_assists": "0.86",
    "expected_goals_conceded": "12.41",
-   "transfers_in_event": 24,
-   "transfers_out_event": 106
+   "transfers_in_event": 30,
+   "transfers_out_event": 125
   },
   {
    "id": 442,
@@ -14729,8 +14729,8 @@
    "expected_goals": "0.00",
    "expected_assists": "0.00",
    "expected_goals_conceded": "0.00",
-   "transfers_in_event": 34,
-   "transfers_out_event": 169
+   "transfers_in_event": 38,
+   "transfers_out_event": 189
   },
   {
    "id": 443,
@@ -14784,7 +14784,7 @@
    "expected_assists": "0.00",
    "expected_goals_conceded": "0.00",
    "transfers_in_event": 16,
-   "transfers_out_event": 15
+   "transfers_out_event": 17
   },
   {
    "id": 445,
@@ -14810,8 +14810,8 @@
    "expected_goals": "0.60",
    "expected_assists": "1.13",
    "expected_goals_conceded": "20.78",
-   "transfers_in_event": 996,
-   "transfers_out_event": 1461
+   "transfers_in_event": 1163,
+   "transfers_out_event": 1705
   },
   {
    "id": 446,
@@ -14837,8 +14837,8 @@
    "expected_goals": "0.12",
    "expected_assists": "0.04",
    "expected_goals_conceded": "5.88",
-   "transfers_in_event": 30,
-   "transfers_out_event": 96
+   "transfers_in_event": 34,
+   "transfers_out_event": 107
   },
   {
    "id": 447,
@@ -14865,7 +14865,7 @@
    "expected_assists": "0.22",
    "expected_goals_conceded": "12.79",
    "transfers_in_event": 17,
-   "transfers_out_event": 467
+   "transfers_out_event": 545
   },
   {
    "id": 448,
@@ -14891,8 +14891,8 @@
    "expected_goals": "0.51",
    "expected_assists": "0.23",
    "expected_goals_conceded": "12.06",
-   "transfers_in_event": 115,
-   "transfers_out_event": 779
+   "transfers_in_event": 129,
+   "transfers_out_event": 916
   },
   {
    "id": 449,
@@ -14918,8 +14918,8 @@
    "expected_goals": "0.78",
    "expected_assists": "1.50",
    "expected_goals_conceded": "24.72",
-   "transfers_in_event": 7497,
-   "transfers_out_event": 3026
+   "transfers_in_event": 9067,
+   "transfers_out_event": 3610
   },
   {
    "id": 450,
@@ -14946,7 +14946,7 @@
    "expected_assists": "0.01",
    "expected_goals_conceded": "1.70",
    "transfers_in_event": 5,
-   "transfers_out_event": 64
+   "transfers_out_event": 70
   },
   {
    "id": 451,
@@ -14983,7 +14983,7 @@
    "pos": "MID",
    "price": 6.5,
    "cost_change_event": 0,
-   "selected_by_percent": "23.4",
+   "selected_by_percent": "23.5",
    "form": "9.0",
    "points_per_game": "6.1",
    "total_points": 98,
@@ -14999,8 +14999,8 @@
    "expected_goals": "5.20",
    "expected_assists": "1.95",
    "expected_goals_conceded": "24.07",
-   "transfers_in_event": 52421,
-   "transfers_out_event": 6301
+   "transfers_in_event": 61151,
+   "transfers_out_event": 7014
   },
   {
    "id": 454,
@@ -15026,8 +15026,8 @@
    "expected_goals": "1.21",
    "expected_assists": "0.87",
    "expected_goals_conceded": "11.09",
-   "transfers_in_event": 130,
-   "transfers_out_event": 675
+   "transfers_in_event": 144,
+   "transfers_out_event": 792
   },
   {
    "id": 456,
@@ -15053,8 +15053,8 @@
    "expected_goals": "0.46",
    "expected_assists": "0.42",
    "expected_goals_conceded": "7.86",
-   "transfers_in_event": 98,
-   "transfers_out_event": 36
+   "transfers_in_event": 117,
+   "transfers_out_event": 41
   },
   {
    "id": 457,
@@ -15080,8 +15080,8 @@
    "expected_goals": "0.63",
    "expected_assists": "1.68",
    "expected_goals_conceded": "12.86",
-   "transfers_in_event": 176,
-   "transfers_out_event": 108
+   "transfers_in_event": 211,
+   "transfers_out_event": 117
   },
   {
    "id": 458,
@@ -15107,8 +15107,8 @@
    "expected_goals": "0.40",
    "expected_assists": "0.20",
    "expected_goals_conceded": "6.78",
-   "transfers_in_event": 99,
-   "transfers_out_event": 14
+   "transfers_in_event": 115,
+   "transfers_out_event": 15
   },
   {
    "id": 459,
@@ -15134,8 +15134,8 @@
    "expected_goals": "0.56",
    "expected_assists": "0.59",
    "expected_goals_conceded": "18.89",
-   "transfers_in_event": 21,
-   "transfers_out_event": 31
+   "transfers_in_event": 27,
+   "transfers_out_event": 37
   },
   {
    "id": 460,
@@ -15161,8 +15161,8 @@
    "expected_goals": "2.80",
    "expected_assists": "0.48",
    "expected_goals_conceded": "16.43",
-   "transfers_in_event": 40,
-   "transfers_out_event": 360
+   "transfers_in_event": 42,
+   "transfers_out_event": 412
   },
   {
    "id": 461,
@@ -15188,8 +15188,8 @@
    "expected_goals": "0.37",
    "expected_assists": "0.28",
    "expected_goals_conceded": "2.16",
-   "transfers_in_event": 3,
-   "transfers_out_event": 32
+   "transfers_in_event": 5,
+   "transfers_out_event": 36
   },
   {
    "id": 462,
@@ -15216,7 +15216,7 @@
    "expected_assists": "0.12",
    "expected_goals_conceded": "6.19",
    "transfers_in_event": 9,
-   "transfers_out_event": 37
+   "transfers_out_event": 41
   },
   {
    "id": 463,
@@ -15243,7 +15243,7 @@
    "expected_assists": "0.01",
    "expected_goals_conceded": "0.38",
    "transfers_in_event": 0,
-   "transfers_out_event": 25
+   "transfers_out_event": 27
   },
   {
    "id": 464,
@@ -15269,8 +15269,8 @@
    "expected_goals": "3.51",
    "expected_assists": "0.19",
    "expected_goals_conceded": "12.45",
-   "transfers_in_event": 80,
-   "transfers_out_event": 4965
+   "transfers_in_event": 81,
+   "transfers_out_event": 5842
   },
   {
    "id": 465,
@@ -15296,8 +15296,8 @@
    "expected_goals": "0.91",
    "expected_assists": "0.35",
    "expected_goals_conceded": "11.86",
-   "transfers_in_event": 140,
-   "transfers_out_event": 857
+   "transfers_in_event": 160,
+   "transfers_out_event": 962
   },
   {
    "id": 466,
@@ -15324,7 +15324,7 @@
    "expected_assists": "0.00",
    "expected_goals_conceded": "0.00",
    "transfers_in_event": 0,
-   "transfers_out_event": 71
+   "transfers_out_event": 84
   },
   {
    "id": 559,
@@ -15350,8 +15350,8 @@
    "expected_goals": "0.05",
    "expected_assists": "0.05",
    "expected_goals_conceded": "2.33",
-   "transfers_in_event": 15,
-   "transfers_out_event": 15
+   "transfers_in_event": 17,
+   "transfers_out_event": 21
   },
   {
    "id": 567,
@@ -15377,8 +15377,8 @@
    "expected_goals": "0.03",
    "expected_assists": "0.00",
    "expected_goals_conceded": "24.76",
-   "transfers_in_event": 399,
-   "transfers_out_event": 792
+   "transfers_in_event": 460,
+   "transfers_out_event": 924
   },
   {
    "id": 593,
@@ -15393,9 +15393,9 @@
    "points_per_game": "2.5",
    "total_points": 30,
    "event_points": 0,
-   "status": "a",
-   "news": "",
-   "chance_of_playing_next_round": 100,
+   "status": "d",
+   "news": "Hamstring injury - 75% chance of playing",
+   "chance_of_playing_next_round": 75,
    "minutes": 794,
    "goals_scored": 0,
    "assists": 2,
@@ -15404,8 +15404,8 @@
    "expected_goals": "0.18",
    "expected_assists": "0.40",
    "expected_goals_conceded": "16.22",
-   "transfers_in_event": 33,
-   "transfers_out_event": 610
+   "transfers_in_event": 34,
+   "transfers_out_event": 748
   },
   {
    "id": 609,
@@ -15432,7 +15432,7 @@
    "expected_assists": "0.00",
    "expected_goals_conceded": "0.00",
    "transfers_in_event": 0,
-   "transfers_out_event": 22
+   "transfers_out_event": 28
   },
   {
    "id": 634,
@@ -15458,8 +15458,8 @@
    "expected_goals": "1.55",
    "expected_assists": "0.44",
    "expected_goals_conceded": "7.42",
-   "transfers_in_event": 4515,
-   "transfers_out_event": 277
+   "transfers_in_event": 5203,
+   "transfers_out_event": 319
   },
   {
    "id": 659,
@@ -15485,8 +15485,8 @@
    "expected_goals": "0.00",
    "expected_assists": "0.00",
    "expected_goals_conceded": "0.00",
-   "transfers_in_event": 87,
-   "transfers_out_event": 79
+   "transfers_in_event": 99,
+   "transfers_out_event": 94
   },
   {
    "id": 663,
@@ -15513,7 +15513,7 @@
    "expected_assists": "0.00",
    "expected_goals_conceded": "0.00",
    "transfers_in_event": 10,
-   "transfers_out_event": 5
+   "transfers_out_event": 6
   },
   {
    "id": 664,
@@ -15539,8 +15539,8 @@
    "expected_goals": "0.00",
    "expected_assists": "0.00",
    "expected_goals_conceded": "0.00",
-   "transfers_in_event": 68,
-   "transfers_out_event": 107
+   "transfers_in_event": 79,
+   "transfers_out_event": 123
   },
   {
    "id": 665,
@@ -15566,7 +15566,7 @@
    "expected_goals": "0.00",
    "expected_assists": "0.00",
    "expected_goals_conceded": "0.00",
-   "transfers_in_event": 8,
+   "transfers_in_event": 10,
    "transfers_out_event": 5
   },
   {
@@ -15593,7 +15593,7 @@
    "expected_goals": "0.00",
    "expected_assists": "0.00",
    "expected_goals_conceded": "0.00",
-   "transfers_in_event": 7,
+   "transfers_in_event": 9,
    "transfers_out_event": 4
   },
   {
@@ -15620,8 +15620,8 @@
    "expected_goals": "0.00",
    "expected_assists": "0.00",
    "expected_goals_conceded": "0.00",
-   "transfers_in_event": 81,
-   "transfers_out_event": 14
+   "transfers_in_event": 92,
+   "transfers_out_event": 16
   },
   {
    "id": 167,
@@ -15647,8 +15647,8 @@
    "expected_goals": "4.22",
    "expected_assists": "0.79",
    "expected_goals_conceded": "15.99",
-   "transfers_in_event": 1734,
-   "transfers_out_event": 669
+   "transfers_in_event": 1997,
+   "transfers_out_event": 794
   },
   {
    "id": 201,
@@ -15674,8 +15674,8 @@
    "expected_goals": "1.10",
    "expected_assists": "1.02",
    "expected_goals_conceded": "18.09",
-   "transfers_in_event": 148,
-   "transfers_out_event": 789
+   "transfers_in_event": 175,
+   "transfers_out_event": 941
   },
   {
    "id": 467,
@@ -15701,8 +15701,8 @@
    "expected_goals": "0.00",
    "expected_assists": "0.07",
    "expected_goals_conceded": "20.87",
-   "transfers_in_event": 128,
-   "transfers_out_event": 227
+   "transfers_in_event": 142,
+   "transfers_out_event": 263
   },
   {
    "id": 468,
@@ -15755,8 +15755,8 @@
    "expected_goals": "1.06",
    "expected_assists": "1.40",
    "expected_goals_conceded": "20.42",
-   "transfers_in_event": 234,
-   "transfers_out_event": 1152
+   "transfers_in_event": 272,
+   "transfers_out_event": 1396
   },
   {
    "id": 470,
@@ -15809,8 +15809,8 @@
    "expected_goals": "0.21",
    "expected_assists": "0.14",
    "expected_goals_conceded": "10.04",
-   "transfers_in_event": 78,
-   "transfers_out_event": 86
+   "transfers_in_event": 95,
+   "transfers_out_event": 104
   },
   {
    "id": 472,
@@ -15836,8 +15836,8 @@
    "expected_goals": "1.40",
    "expected_assists": "0.75",
    "expected_goals_conceded": "20.87",
-   "transfers_in_event": 18,
-   "transfers_out_event": 2454
+   "transfers_in_event": 24,
+   "transfers_out_event": 2829
   },
   {
    "id": 473,
@@ -15845,8 +15845,8 @@
    "full_name": "Ola Aina",
    "team": "NFO",
    "pos": "DEF",
-   "price": 4.1,
-   "cost_change_event": 0,
+   "price": 4.0,
+   "cost_change_event": -1,
    "selected_by_percent": "1.1",
    "form": "0.2",
    "points_per_game": "1.4",
@@ -15863,8 +15863,8 @@
    "expected_goals": "0.06",
    "expected_assists": "0.54",
    "expected_goals_conceded": "6.56",
-   "transfers_in_event": 59,
-   "transfers_out_event": 301
+   "transfers_in_event": 73,
+   "transfers_out_event": 355
   },
   {
    "id": 474,
@@ -15890,8 +15890,8 @@
    "expected_goals": "0.65",
    "expected_assists": "0.21",
    "expected_goals_conceded": "17.64",
-   "transfers_in_event": 74,
-   "transfers_out_event": 74
+   "transfers_in_event": 88,
+   "transfers_out_event": 88
   },
   {
    "id": 475,
@@ -15944,8 +15944,8 @@
    "expected_goals": "0.00",
    "expected_assists": "0.00",
    "expected_goals_conceded": "0.00",
-   "transfers_in_event": 20,
-   "transfers_out_event": 56
+   "transfers_in_event": 26,
+   "transfers_out_event": 66
   },
   {
    "id": 477,
@@ -15972,7 +15972,7 @@
    "expected_assists": "0.00",
    "expected_goals_conceded": "0.00",
    "transfers_in_event": 0,
-   "transfers_out_event": 24
+   "transfers_out_event": 26
   },
   {
    "id": 478,
@@ -15998,8 +15998,8 @@
    "expected_goals": "0.00",
    "expected_assists": "0.03",
    "expected_goals_conceded": "0.69",
-   "transfers_in_event": 4,
-   "transfers_out_event": 2
+   "transfers_in_event": 5,
+   "transfers_out_event": 3
   },
   {
    "id": 479,
@@ -16026,7 +16026,7 @@
    "expected_assists": "0.00",
    "expected_goals_conceded": "0.00",
    "transfers_in_event": 0,
-   "transfers_out_event": 10
+   "transfers_out_event": 15
   },
   {
    "id": 480,
@@ -16052,8 +16052,8 @@
    "expected_goals": "5.06",
    "expected_assists": "3.34",
    "expected_goals_conceded": "19.73",
-   "transfers_in_event": 2052,
-   "transfers_out_event": 9090
+   "transfers_in_event": 2406,
+   "transfers_out_event": 10722
   },
   {
    "id": 482,
@@ -16079,8 +16079,8 @@
    "expected_goals": "0.21",
    "expected_assists": "0.10",
    "expected_goals_conceded": "0.85",
-   "transfers_in_event": 13,
-   "transfers_out_event": 23
+   "transfers_in_event": 15,
+   "transfers_out_event": 25
   },
   {
    "id": 483,
@@ -16106,8 +16106,8 @@
    "expected_goals": "3.30",
    "expected_assists": "1.39",
    "expected_goals_conceded": "12.65",
-   "transfers_in_event": 93,
-   "transfers_out_event": 136
+   "transfers_in_event": 106,
+   "transfers_out_event": 157
   },
   {
    "id": 484,
@@ -16134,7 +16134,7 @@
    "expected_assists": "0.00",
    "expected_goals_conceded": "0.00",
    "transfers_in_event": 0,
-   "transfers_out_event": 1
+   "transfers_out_event": 2
   },
   {
    "id": 485,
@@ -16187,8 +16187,8 @@
    "expected_goals": "1.43",
    "expected_assists": "1.79",
    "expected_goals_conceded": "14.32",
-   "transfers_in_event": 2,
-   "transfers_out_event": 43
+   "transfers_in_event": 3,
+   "transfers_out_event": 47
   },
   {
    "id": 487,
@@ -16215,7 +16215,7 @@
    "expected_assists": "0.01",
    "expected_goals_conceded": "0.95",
    "transfers_in_event": 0,
-   "transfers_out_event": 12
+   "transfers_out_event": 15
   },
   {
    "id": 488,
@@ -16241,8 +16241,8 @@
    "expected_goals": "0.11",
    "expected_assists": "0.12",
    "expected_goals_conceded": "2.47",
-   "transfers_in_event": 36,
-   "transfers_out_event": 51
+   "transfers_in_event": 38,
+   "transfers_out_event": 61
   },
   {
    "id": 489,
@@ -16268,8 +16268,8 @@
    "expected_goals": "0.65",
    "expected_assists": "0.05",
    "expected_goals_conceded": "8.77",
-   "transfers_in_event": 324,
-   "transfers_out_event": 392
+   "transfers_in_event": 374,
+   "transfers_out_event": 460
   },
   {
    "id": 490,
@@ -16295,8 +16295,8 @@
    "expected_goals": "1.65",
    "expected_assists": "0.02",
    "expected_goals_conceded": "2.73",
-   "transfers_in_event": 5,
-   "transfers_out_event": 459
+   "transfers_in_event": 6,
+   "transfers_out_event": 523
   },
   {
    "id": 491,
@@ -16322,8 +16322,8 @@
    "expected_goals": "2.14",
    "expected_assists": "0.14",
    "expected_goals_conceded": "7.67",
-   "transfers_in_event": 253,
-   "transfers_out_event": 191
+   "transfers_in_event": 293,
+   "transfers_out_event": 221
   },
   {
    "id": 493,
@@ -16349,7 +16349,7 @@
    "expected_goals": "0.03",
    "expected_assists": "0.00",
    "expected_goals_conceded": "0.73",
-   "transfers_in_event": 6,
+   "transfers_in_event": 7,
    "transfers_out_event": 8
   },
   {
@@ -16376,8 +16376,8 @@
    "expected_goals": "0.49",
    "expected_assists": "1.06",
    "expected_goals_conceded": "17.69",
-   "transfers_in_event": 89,
-   "transfers_out_event": 94
+   "transfers_in_event": 103,
+   "transfers_out_event": 110
   },
   {
    "id": 581,
@@ -16403,8 +16403,8 @@
    "expected_goals": "0.45",
    "expected_assists": "0.03",
    "expected_goals_conceded": "10.79",
-   "transfers_in_event": 77,
-   "transfers_out_event": 76
+   "transfers_in_event": 90,
+   "transfers_out_event": 94
   },
   {
    "id": 590,
@@ -16430,7 +16430,7 @@
    "expected_goals": "0.00",
    "expected_assists": "0.00",
    "expected_goals_conceded": "0.00",
-   "transfers_in_event": 10,
+   "transfers_in_event": 14,
    "transfers_out_event": 5
   },
   {
@@ -16457,8 +16457,8 @@
    "expected_goals": "0.00",
    "expected_assists": "0.00",
    "expected_goals_conceded": "0.00",
-   "transfers_in_event": 8,
-   "transfers_out_event": 5
+   "transfers_in_event": 11,
+   "transfers_out_event": 6
   },
   {
    "id": 112,
@@ -16483,9 +16483,9 @@
    "ict_index": "81.4",
    "expected_goals": "1.97",
    "expected_assists": "0.98",
-   "expected_goals_conceded": "16.28",
-   "transfers_in_event": 1633,
-   "transfers_out_event": 10896
+   "expected_goals_conceded": "16.31",
+   "transfers_in_event": 1974,
+   "transfers_out_event": 13143
   },
   {
    "id": 147,
@@ -16512,7 +16512,7 @@
    "expected_assists": "0.04",
    "expected_goals_conceded": "1.73",
    "transfers_in_event": 1,
-   "transfers_out_event": 31
+   "transfers_out_event": 34
   },
   {
    "id": 401,
@@ -16535,11 +16535,11 @@
    "assists": 1,
    "clean_sheets": 6,
    "ict_index": "43.3",
-   "expected_goals": "1.30",
+   "expected_goals": "1.29",
    "expected_assists": "0.44",
-   "expected_goals_conceded": "8.62",
-   "transfers_in_event": 141,
-   "transfers_out_event": 1084
+   "expected_goals_conceded": "8.61",
+   "transfers_in_event": 158,
+   "transfers_out_event": 1334
   },
   {
    "id": 403,
@@ -16565,8 +16565,8 @@
    "expected_goals": "0.59",
    "expected_assists": "0.95",
    "expected_goals_conceded": "3.69",
-   "transfers_in_event": 9,
-   "transfers_out_event": 68
+   "transfers_in_event": 11,
+   "transfers_out_event": 75
   },
   {
    "id": 455,
@@ -16577,10 +16577,10 @@
    "price": 5.2,
    "cost_change_event": 0,
    "selected_by_percent": "1.4",
-   "form": "1.7",
-   "points_per_game": "3.1",
-   "total_points": 44,
-   "event_points": 2,
+   "form": "1.8",
+   "points_per_game": "3.2",
+   "total_points": 45,
+   "event_points": 3,
    "status": "a",
    "news": "",
    "chance_of_playing_next_round": 100,
@@ -16590,10 +16590,10 @@
    "clean_sheets": 5,
    "ict_index": "56.1",
    "expected_goals": "1.45",
-   "expected_assists": "2.00",
-   "expected_goals_conceded": "16.01",
-   "transfers_in_event": 182,
-   "transfers_out_event": 565
+   "expected_assists": "1.97",
+   "expected_goals_conceded": "16.04",
+   "transfers_in_event": 209,
+   "transfers_out_event": 673
   },
   {
    "id": 494,
@@ -16620,7 +16620,7 @@
    "expected_assists": "0.00",
    "expected_goals_conceded": "0.00",
    "transfers_in_event": 0,
-   "transfers_out_event": 17
+   "transfers_out_event": 19
   },
   {
    "id": 495,
@@ -16646,8 +16646,8 @@
    "expected_goals": "0.00",
    "expected_assists": "0.00",
    "expected_goals_conceded": "0.00",
-   "transfers_in_event": 61,
-   "transfers_out_event": 179
+   "transfers_in_event": 65,
+   "transfers_out_event": 205
   },
   {
    "id": 496,
@@ -16672,9 +16672,9 @@
    "ict_index": "32.5",
    "expected_goals": "0.00",
    "expected_assists": "0.00",
-   "expected_goals_conceded": "17.91",
-   "transfers_in_event": 1558,
-   "transfers_out_event": 3220
+   "expected_goals_conceded": "17.94",
+   "transfers_in_event": 1857,
+   "transfers_out_event": 3956
   },
   {
    "id": 497,
@@ -16700,8 +16700,8 @@
    "expected_goals": "0.00",
    "expected_assists": "0.00",
    "expected_goals_conceded": "0.00",
-   "transfers_in_event": 1905,
-   "transfers_out_event": 2909
+   "transfers_in_event": 2301,
+   "transfers_out_event": 3519
   },
   {
    "id": 498,
@@ -16727,8 +16727,8 @@
    "expected_goals": "0.00",
    "expected_assists": "0.18",
    "expected_goals_conceded": "5.35",
-   "transfers_in_event": 82,
-   "transfers_out_event": 488
+   "transfers_in_event": 97,
+   "transfers_out_event": 603
   },
   {
    "id": 499,
@@ -16753,9 +16753,9 @@
    "ict_index": "37.1",
    "expected_goals": "1.29",
    "expected_assists": "1.19",
-   "expected_goals_conceded": "8.09",
-   "transfers_in_event": 634,
-   "transfers_out_event": 1122
+   "expected_goals_conceded": "8.12",
+   "transfers_in_event": 748,
+   "transfers_out_event": 1382
   },
   {
    "id": 500,
@@ -16807,9 +16807,9 @@
    "ict_index": "69.6",
    "expected_goals": "0.27",
    "expected_assists": "2.46",
-   "expected_goals_conceded": "14.38",
-   "transfers_in_event": 1285,
-   "transfers_out_event": 929
+   "expected_goals_conceded": "14.42",
+   "transfers_in_event": 1536,
+   "transfers_out_event": 1146
   },
   {
    "id": 503,
@@ -16834,9 +16834,9 @@
    "ict_index": "38.8",
    "expected_goals": "0.76",
    "expected_assists": "0.34",
-   "expected_goals_conceded": "13.22",
-   "transfers_in_event": 675,
-   "transfers_out_event": 909
+   "expected_goals_conceded": "13.25",
+   "transfers_in_event": 804,
+   "transfers_out_event": 1065
   },
   {
    "id": 505,
@@ -16863,7 +16863,7 @@
    "expected_assists": "0.00",
    "expected_goals_conceded": "0.00",
    "transfers_in_event": 0,
-   "transfers_out_event": 11
+   "transfers_out_event": 14
   },
   {
    "id": 506,
@@ -16888,9 +16888,9 @@
    "ict_index": "12.5",
    "expected_goals": "0.00",
    "expected_assists": "0.86",
-   "expected_goals_conceded": "3.18",
-   "transfers_in_event": 23,
-   "transfers_out_event": 40
+   "expected_goals_conceded": "3.17",
+   "transfers_in_event": 24,
+   "transfers_out_event": 50
   },
   {
    "id": 507,
@@ -16943,8 +16943,8 @@
    "expected_goals": "0.04",
    "expected_assists": "0.00",
    "expected_goals_conceded": "0.25",
-   "transfers_in_event": 26,
-   "transfers_out_event": 213
+   "transfers_in_event": 29,
+   "transfers_out_event": 248
   },
   {
    "id": 509,
@@ -16970,8 +16970,8 @@
    "expected_goals": "0.00",
    "expected_assists": "0.00",
    "expected_goals_conceded": "0.00",
-   "transfers_in_event": 11,
-   "transfers_out_event": 13
+   "transfers_in_event": 12,
+   "transfers_out_event": 16
   },
   {
    "id": 510,
@@ -16997,8 +16997,8 @@
    "expected_goals": "0.00",
    "expected_assists": "0.00",
    "expected_goals_conceded": "0.00",
-   "transfers_in_event": 28,
-   "transfers_out_event": 19
+   "transfers_in_event": 33,
+   "transfers_out_event": 20
   },
   {
    "id": 511,
@@ -17025,7 +17025,7 @@
    "expected_assists": "0.00",
    "expected_goals_conceded": "0.00",
    "transfers_in_event": 0,
-   "transfers_out_event": 21
+   "transfers_out_event": 24
   },
   {
    "id": 512,
@@ -17033,9 +17033,9 @@
    "full_name": "Mohammed Kudus",
    "team": "TOT",
    "pos": "MID",
-   "price": 6.5,
-   "cost_change_event": 0,
-   "selected_by_percent": "1.4",
+   "price": 6.4,
+   "cost_change_event": -1,
+   "selected_by_percent": "1.3",
    "form": "3.7",
    "points_per_game": "3.3",
    "total_points": 50,
@@ -17050,9 +17050,9 @@
    "ict_index": "65.1",
    "expected_goals": "1.72",
    "expected_assists": "1.47",
-   "expected_goals_conceded": "10.13",
-   "transfers_in_event": 476,
-   "transfers_out_event": 1989
+   "expected_goals_conceded": "10.16",
+   "transfers_in_event": 552,
+   "transfers_out_event": 2464
   },
   {
    "id": 513,
@@ -17078,7 +17078,7 @@
    "expected_goals": "0.00",
    "expected_assists": "0.00",
    "expected_goals_conceded": "0.00",
-   "transfers_in_event": 6,
+   "transfers_in_event": 7,
    "transfers_out_event": 10
   },
   {
@@ -17104,9 +17104,9 @@
    "ict_index": "38.3",
    "expected_goals": "0.78",
    "expected_assists": "0.56",
-   "expected_goals_conceded": "7.99",
-   "transfers_in_event": 59,
-   "transfers_out_event": 59
+   "expected_goals_conceded": "8.03",
+   "transfers_in_event": 62,
+   "transfers_out_event": 75
   },
   {
    "id": 515,
@@ -17131,9 +17131,9 @@
    "ict_index": "46.6",
    "expected_goals": "2.08",
    "expected_assists": "1.10",
-   "expected_goals_conceded": "6.70",
-   "transfers_in_event": 2219,
-   "transfers_out_event": 1030
+   "expected_goals_conceded": "6.73",
+   "transfers_in_event": 2847,
+   "transfers_out_event": 1092
   },
   {
    "id": 516,
@@ -17160,7 +17160,7 @@
    "expected_assists": "0.25",
    "expected_goals_conceded": "9.48",
    "transfers_in_event": 6,
-   "transfers_out_event": 18
+   "transfers_out_event": 24
   },
   {
    "id": 517,
@@ -17214,7 +17214,7 @@
    "expected_assists": "0.00",
    "expected_goals_conceded": "0.00",
    "transfers_in_event": 0,
-   "transfers_out_event": 6
+   "transfers_out_event": 7
   },
   {
    "id": 519,
@@ -17240,8 +17240,8 @@
    "expected_goals": "1.43",
    "expected_assists": "0.33",
    "expected_goals_conceded": "5.50",
-   "transfers_in_event": 13,
-   "transfers_out_event": 47
+   "transfers_in_event": 14,
+   "transfers_out_event": 50
   },
   {
    "id": 520,
@@ -17267,8 +17267,8 @@
    "expected_goals": "0.18",
    "expected_assists": "0.31",
    "expected_goals_conceded": "3.11",
-   "transfers_in_event": 6,
-   "transfers_out_event": 17
+   "transfers_in_event": 9,
+   "transfers_out_event": 19
   },
   {
    "id": 521,
@@ -17295,7 +17295,7 @@
    "expected_assists": "0.09",
    "expected_goals_conceded": "1.14",
    "transfers_in_event": 12,
-   "transfers_out_event": 25
+   "transfers_out_event": 32
   },
   {
    "id": 522,
@@ -17321,8 +17321,8 @@
    "expected_goals": "0.64",
    "expected_assists": "0.77",
    "expected_goals_conceded": "13.00",
-   "transfers_in_event": 24,
-   "transfers_out_event": 88
+   "transfers_in_event": 26,
+   "transfers_out_event": 101
   },
   {
    "id": 523,
@@ -17375,8 +17375,8 @@
    "expected_goals": "0.00",
    "expected_assists": "0.00",
    "expected_goals_conceded": "0.00",
-   "transfers_in_event": 29,
-   "transfers_out_event": 173
+   "transfers_in_event": 33,
+   "transfers_out_event": 210
   },
   {
    "id": 525,
@@ -17384,8 +17384,8 @@
    "full_name": "Mateus Fernandes",
    "team": "TOT",
    "pos": "MID",
-   "price": 5.6,
-   "cost_change_event": 0,
+   "price": 5.5,
+   "cost_change_event": -1,
    "selected_by_percent": "0.6",
    "form": "1.7",
    "points_per_game": "2.4",
@@ -17401,9 +17401,9 @@
    "ict_index": "40.7",
    "expected_goals": "0.38",
    "expected_assists": "1.09",
-   "expected_goals_conceded": "9.72",
-   "transfers_in_event": 36,
-   "transfers_out_event": 219
+   "expected_goals_conceded": "9.75",
+   "transfers_in_event": 41,
+   "transfers_out_event": 260
   },
   {
    "id": 526,
@@ -17428,9 +17428,9 @@
    "ict_index": "61.1",
    "expected_goals": "4.40",
    "expected_assists": "0.37",
-   "expected_goals_conceded": "11.18",
-   "transfers_in_event": 403,
-   "transfers_out_event": 646
+   "expected_goals_conceded": "11.21",
+   "transfers_in_event": 470,
+   "transfers_out_event": 770
   },
   {
    "id": 527,
@@ -17457,7 +17457,7 @@
    "expected_assists": "0.00",
    "expected_goals_conceded": "3.02",
    "transfers_in_event": 0,
-   "transfers_out_event": 31
+   "transfers_out_event": 34
   },
   {
    "id": 528,
@@ -17484,7 +17484,7 @@
    "expected_assists": "0.00",
    "expected_goals_conceded": "0.00",
    "transfers_in_event": 0,
-   "transfers_out_event": 141
+   "transfers_out_event": 162
   },
   {
    "id": 578,
@@ -17510,8 +17510,8 @@
    "expected_goals": "0.00",
    "expected_assists": "0.00",
    "expected_goals_conceded": "0.16",
-   "transfers_in_event": 0,
-   "transfers_out_event": 2
+   "transfers_in_event": 1,
+   "transfers_out_event": 4
   },
   {
    "id": 601,
@@ -17537,8 +17537,8 @@
    "expected_goals": "1.19",
    "expected_assists": "0.66",
    "expected_goals_conceded": "3.53",
-   "transfers_in_event": 139,
-   "transfers_out_event": 1557
+   "transfers_in_event": 169,
+   "transfers_out_event": 1807
   },
   {
    "id": 671,
@@ -17564,8 +17564,8 @@
    "expected_goals": "0.00",
    "expected_assists": "0.00",
    "expected_goals_conceded": "0.00",
-   "transfers_in_event": 6,
-   "transfers_out_event": 10
+   "transfers_in_event": 8,
+   "transfers_out_event": 15
   },
   {
    "id": 501,
@@ -17591,8 +17591,8 @@
    "expected_goals": "0.30",
    "expected_assists": "0.24",
    "expected_goals_conceded": "14.24",
-   "transfers_in_event": 55,
-   "transfers_out_event": 31
+   "transfers_in_event": 70,
+   "transfers_out_event": 33
   },
   {
    "id": 529,
@@ -17618,8 +17618,8 @@
    "expected_goals": "0.00",
    "expected_assists": "0.06",
    "expected_goals_conceded": "24.88",
-   "transfers_in_event": 377,
-   "transfers_out_event": 499
+   "transfers_in_event": 432,
+   "transfers_out_event": 579
   },
   {
    "id": 530,
@@ -17646,7 +17646,7 @@
    "expected_assists": "0.00",
    "expected_goals_conceded": "0.00",
    "transfers_in_event": 0,
-   "transfers_out_event": 21
+   "transfers_out_event": 27
   },
   {
    "id": 531,
@@ -17672,8 +17672,8 @@
    "expected_goals": "0.00",
    "expected_assists": "0.00",
    "expected_goals_conceded": "0.00",
-   "transfers_in_event": 2,
-   "transfers_out_event": 10
+   "transfers_in_event": 5,
+   "transfers_out_event": 12
   },
   {
    "id": 532,
@@ -17699,8 +17699,8 @@
    "expected_goals": "0.31",
    "expected_assists": "0.16",
    "expected_goals_conceded": "8.66",
-   "transfers_in_event": 2,
-   "transfers_out_event": 162
+   "transfers_in_event": 4,
+   "transfers_out_event": 191
   },
   {
    "id": 533,
@@ -17726,8 +17726,8 @@
    "expected_goals": "1.08",
    "expected_assists": "0.88",
    "expected_goals_conceded": "21.09",
-   "transfers_in_event": 387,
-   "transfers_out_event": 334
+   "transfers_in_event": 462,
+   "transfers_out_event": 397
   },
   {
    "id": 534,
@@ -17753,8 +17753,8 @@
    "expected_goals": "1.44",
    "expected_assists": "1.17",
    "expected_goals_conceded": "20.55",
-   "transfers_in_event": 833,
-   "transfers_out_event": 378
+   "transfers_in_event": 1006,
+   "transfers_out_event": 467
   },
   {
    "id": 535,
@@ -17781,7 +17781,7 @@
    "expected_assists": "0.02",
    "expected_goals_conceded": "4.56",
    "transfers_in_event": 1,
-   "transfers_out_event": 37
+   "transfers_out_event": 45
   },
   {
    "id": 536,
@@ -17807,8 +17807,8 @@
    "expected_goals": "0.03",
    "expected_assists": "0.40",
    "expected_goals_conceded": "20.81",
-   "transfers_in_event": 44,
-   "transfers_out_event": 32
+   "transfers_in_event": 55,
+   "transfers_out_event": 37
   },
   {
    "id": 537,
@@ -17888,8 +17888,8 @@
    "expected_goals": "1.33",
    "expected_assists": "0.29",
    "expected_goals_conceded": "13.36",
-   "transfers_in_event": 1265,
-   "transfers_out_event": 496
+   "transfers_in_event": 1520,
+   "transfers_out_event": 570
   },
   {
    "id": 540,
@@ -17916,7 +17916,7 @@
    "expected_assists": "0.00",
    "expected_goals_conceded": "0.00",
    "transfers_in_event": 0,
-   "transfers_out_event": 19
+   "transfers_out_event": 23
   },
   {
    "id": 541,
@@ -17942,8 +17942,8 @@
    "expected_goals": "0.49",
    "expected_assists": "0.66",
    "expected_goals_conceded": "8.33",
-   "transfers_in_event": 11,
-   "transfers_out_event": 16
+   "transfers_in_event": 14,
+   "transfers_out_event": 18
   },
   {
    "id": 542,
@@ -17969,8 +17969,8 @@
    "expected_goals": "3.99",
    "expected_assists": "1.95",
    "expected_goals_conceded": "17.90",
-   "transfers_in_event": 17,
-   "transfers_out_event": 913
+   "transfers_in_event": 21,
+   "transfers_out_event": 1083
   },
   {
    "id": 543,
@@ -17996,7 +17996,7 @@
    "expected_goals": "0.07",
    "expected_assists": "0.17",
    "expected_goals_conceded": "1.73",
-   "transfers_in_event": 13,
+   "transfers_in_event": 21,
    "transfers_out_event": 5
   },
   {
@@ -18024,7 +18024,7 @@
    "expected_assists": "1.82",
    "expected_goals_conceded": "15.75",
    "transfers_in_event": 3,
-   "transfers_out_event": 591
+   "transfers_out_event": 694
   },
   {
    "id": 545,
@@ -18032,8 +18032,8 @@
    "full_name": "Noah Sadiki",
    "team": "SUN",
    "pos": "MID",
-   "price": 4.8,
-   "cost_change_event": 0,
+   "price": 4.7,
+   "cost_change_event": -1,
    "selected_by_percent": "0.2",
    "form": "2.2",
    "points_per_game": "2.7",
@@ -18051,7 +18051,7 @@
    "expected_assists": "0.53",
    "expected_goals_conceded": "20.37",
    "transfers_in_event": 4,
-   "transfers_out_event": 136
+   "transfers_out_event": 159
   },
   {
    "id": 546,
@@ -18132,7 +18132,7 @@
    "expected_assists": "0.25",
    "expected_goals_conceded": "11.46",
    "transfers_in_event": 4,
-   "transfers_out_event": 28
+   "transfers_out_event": 33
   },
   {
    "id": 549,
@@ -18159,7 +18159,7 @@
    "expected_assists": "0.49",
    "expected_goals_conceded": "6.35",
    "transfers_in_event": 1,
-   "transfers_out_event": 58
+   "transfers_out_event": 65
   },
   {
    "id": 550,
@@ -18185,7 +18185,7 @@
    "expected_goals": "0.00",
    "expected_assists": "0.03",
    "expected_goals_conceded": "0.47",
-   "transfers_in_event": 1,
+   "transfers_in_event": 5,
    "transfers_out_event": 0
   },
   {
@@ -18212,8 +18212,8 @@
    "expected_goals": "0.79",
    "expected_assists": "0.36",
    "expected_goals_conceded": "10.31",
-   "transfers_in_event": 13,
-   "transfers_out_event": 20
+   "transfers_in_event": 17,
+   "transfers_out_event": 25
   },
   {
    "id": 552,
@@ -18239,8 +18239,8 @@
    "expected_goals": "4.21",
    "expected_assists": "0.14",
    "expected_goals_conceded": "10.76",
-   "transfers_in_event": 660,
-   "transfers_out_event": 636
+   "transfers_in_event": 764,
+   "transfers_out_event": 746
   },
   {
    "id": 553,
@@ -18266,8 +18266,8 @@
    "expected_goals": "3.72",
    "expected_assists": "0.23",
    "expected_goals_conceded": "12.58",
-   "transfers_in_event": 51,
-   "transfers_out_event": 415
+   "transfers_in_event": 64,
+   "transfers_out_event": 482
   },
   {
    "id": 612,
@@ -18293,7 +18293,7 @@
    "expected_goals": "0.03",
    "expected_assists": "0.01",
    "expected_goals_conceded": "3.97",
-   "transfers_in_event": 2,
+   "transfers_in_event": 4,
    "transfers_out_event": 3
   },
   {
@@ -18320,8 +18320,8 @@
    "expected_goals": "0.54",
    "expected_assists": "0.28",
    "expected_goals_conceded": "9.73",
-   "transfers_in_event": 344,
-   "transfers_out_event": 115
+   "transfers_in_event": 425,
+   "transfers_out_event": 140
   },
   {
    "id": 646,
@@ -18347,8 +18347,8 @@
    "expected_goals": "0.42",
    "expected_assists": "0.03",
    "expected_goals_conceded": "6.17",
-   "transfers_in_event": 11,
-   "transfers_out_event": 15
+   "transfers_in_event": 18,
+   "transfers_out_event": 19
   },
   {
    "id": 651,
@@ -18374,8 +18374,8 @@
    "expected_goals": "0.00",
    "expected_assists": "0.00",
    "expected_goals_conceded": "0.15",
-   "transfers_in_event": 145,
-   "transfers_out_event": 243
+   "transfers_in_event": 166,
+   "transfers_out_event": 285
   },
   {
    "id": 668,
@@ -18401,8 +18401,8 @@
    "expected_goals": "0.02",
    "expected_assists": "0.00",
    "expected_goals_conceded": "3.79",
-   "transfers_in_event": 6,
-   "transfers_out_event": 1
+   "transfers_in_event": 9,
+   "transfers_out_event": 2
   },
   {
    "id": 673,
@@ -18428,8 +18428,8 @@
    "expected_goals": "0.00",
    "expected_assists": "0.00",
    "expected_goals_conceded": "0.00",
-   "transfers_in_event": 2,
-   "transfers_out_event": 12
+   "transfers_in_event": 3,
+   "transfers_out_event": 13
   },
   {
    "id": 675,
@@ -18455,7 +18455,7 @@
    "expected_goals": "0.00",
    "expected_assists": "0.00",
    "expected_goals_conceded": "0.00",
-   "transfers_in_event": 9,
+   "transfers_in_event": 12,
    "transfers_out_event": 5
   },
   {
@@ -18482,7 +18482,7 @@
    "expected_goals": "0.00",
    "expected_assists": "0.00",
    "expected_goals_conceded": "0.00",
-   "transfers_in_event": 21,
+   "transfers_in_event": 26,
    "transfers_out_event": 6
   }
  ]
