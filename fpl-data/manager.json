@@ -22,7 +22,7 @@
             "league_id": 1,
             "phase": 1,
             "rank": 18248,
-            "rank_count": 1306776,
+            "rank_count": 1306873,
             "rank_sort": 18380,
             "total": 1039
           },
@@ -32,9 +32,9 @@
             "last_rank": 151626,
             "league_id": 1,
             "phase": 6,
-            "rank": 34066,
-            "rank_count": 1306776,
-            "rank_sort": 34750,
+            "rank": 34068,
+            "rank_count": 1306873,
+            "rank_sort": 34752,
             "total": 277
           },
           {
@@ -43,9 +43,9 @@
             "last_rank": 0,
             "league_id": 1,
             "phase": 12,
-            "rank": 32205,
-            "rank_count": 1306774,
-            "rank_sort": 33476,
+            "rank": 32210,
+            "rank_count": 1306871,
+            "rank_sort": 33481,
             "total": 103
           }
         ],
@@ -67,7 +67,7 @@
         "max_entries": null,
         "name": "Arsenal",
         "rank": null,
-        "rank_count": 1306776,
+        "rank_count": 1306873,
         "scoring": "c",
         "short_name": "team-1",
         "start_event": 1
@@ -81,7 +81,7 @@
             "league_id": 170,
             "phase": 1,
             "rank": 771,
-            "rank_count": 49863,
+            "rank_count": 49862,
             "rank_sort": 774,
             "total": 1039
           },
@@ -92,7 +92,7 @@
             "league_id": 170,
             "phase": 6,
             "rank": 1690,
-            "rank_count": 49863,
+            "rank_count": 49862,
             "rank_sort": 1725,
             "total": 277
           },
@@ -103,7 +103,7 @@
             "league_id": 170,
             "phase": 12,
             "rank": 1665,
-            "rank_count": 49863,
+            "rank_count": 49862,
             "rank_sort": 1733,
             "total": 103
           }
@@ -126,7 +126,7 @@
         "max_entries": null,
         "name": "Nepal",
         "rank": null,
-        "rank_count": 49863,
+        "rank_count": 49862,
         "scoring": "c",
         "short_name": "region-150",
         "start_event": 1
@@ -140,7 +140,7 @@
             "league_id": 276,
             "phase": 1,
             "rank": 164503,
-            "rank_count": 8882443,
+            "rank_count": 8882337,
             "rank_sort": 165517,
             "total": 1039
           },
@@ -151,7 +151,7 @@
             "league_id": 276,
             "phase": 6,
             "rank": 290520,
-            "rank_count": 8882443,
+            "rank_count": 8882337,
             "rank_sort": 296353,
             "total": 277
           },
@@ -162,7 +162,7 @@
             "league_id": 276,
             "phase": 12,
             "rank": 278508,
-            "rank_count": 8882443,
+            "rank_count": 8882337,
             "rank_sort": 289955,
             "total": 103
           }
@@ -185,7 +185,7 @@
         "max_entries": null,
         "name": "Gameweek 1",
         "rank": null,
-        "rank_count": 8882443,
+        "rank_count": 8882337,
         "scoring": "c",
         "short_name": "event-1",
         "start_event": 1
@@ -199,7 +199,7 @@
             "league_id": 314,
             "phase": 1,
             "rank": 164520,
-            "rank_count": 11391430,
+            "rank_count": 11391247,
             "rank_sort": 165534,
             "total": 1039
           },
@@ -210,7 +210,7 @@
             "league_id": 314,
             "phase": 6,
             "rank": 306725,
-            "rank_count": 11391430,
+            "rank_count": 11391247,
             "rank_sort": 312558,
             "total": 277
           },
@@ -221,7 +221,7 @@
             "league_id": 314,
             "phase": 12,
             "rank": 300793,
-            "rank_count": 11391430,
+            "rank_count": 11391247,
             "rank_sort": 312240,
             "total": 103
           }
@@ -244,7 +244,7 @@
         "max_entries": null,
         "name": "Overall",
         "rank": null,
-        "rank_count": 11391430,
+        "rank_count": 11391247,
         "scoring": "c",
         "short_name": "overall",
         "start_event": 1
@@ -317,7 +317,7 @@
             "league_id": 2430021,
             "phase": 1,
             "rank": 379061,
-            "rank_count": 11391430,
+            "rank_count": 11391247,
             "rank_sort": 382159,
             "total": 675
           },
@@ -328,7 +328,7 @@
             "league_id": 2430021,
             "phase": 6,
             "rank": 306725,
-            "rank_count": 11391430,
+            "rank_count": 11391247,
             "rank_sort": 312558,
             "total": 277
           },
@@ -339,7 +339,7 @@
             "league_id": 2430021,
             "phase": 12,
             "rank": 300793,
-            "rank_count": 11391430,
+            "rank_count": 11391247,
             "rank_sort": 312240,
             "total": 103
           }
@@ -362,7 +362,7 @@
         "max_entries": null,
         "name": "Second Chance",
         "rank": null,
-        "rank_count": 11391430,
+        "rank_count": 11391247,
         "scoring": "c",
         "short_name": "sc",
         "start_event": 6
