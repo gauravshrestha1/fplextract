@@ -143,12 +143,12 @@
         "club_badge_src": "https://fantasy.premierleague.com/gcs/plfpl-production-adobe-approved/plfpl-production/2826197/360791d2-ef26-4e7d-8598-eaa3aad89981.png",
         "entry": 2826197,
         "entry_name": "The Vault",
-        "event_total": 42,
+        "event_total": 48,
         "last_rank": 10,
         "player_name": "Bepeen Koirala",
         "rank": 12,
         "rank_sort": 12,
-        "total": 1091
+        "total": 1097
       },
       {
         "club_badge_src": null,
@@ -162,15 +162,26 @@
         "total": 1076
       },
       {
+        "club_badge_src": null,
+        "entry": 2317391,
+        "entry_name": "What the VAR!",
+        "event_total": 66,
+        "last_rank": 14,
+        "player_name": "Puspa R Timilsena",
+        "rank": 14,
+        "rank_sort": 14,
+        "total": 1070
+      },
+      {
         "club_badge_src": "https://fantasy.premierleague.com/gcs/plfpl-production-adobe-approved/plfpl-production/4766761/8efac951-b44c-41fd-8187-07743a28d32a.png",
         "entry": 4766761,
         "entry_name": "Eki-tiki-taka",
-        "event_total": 72,
+        "event_total": 71,
         "last_rank": 16,
         "player_name": "Anurag Thapa",
-        "rank": 14,
-        "rank_sort": 14,
-        "total": 1071
+        "rank": 15,
+        "rank_sort": 15,
+        "total": 1070
       },
       {
         "club_badge_src": null,
@@ -179,20 +190,9 @@
         "event_total": 56,
         "last_rank": 13,
         "player_name": "Nischal Karkee",
-        "rank": 15,
-        "rank_sort": 15,
-        "total": 1068
-      },
-      {
-        "club_badge_src": null,
-        "entry": 2317391,
-        "entry_name": "What the VAR!",
-        "event_total": 60,
-        "last_rank": 14,
-        "player_name": "Puspa R Timilsena",
         "rank": 16,
         "rank_sort": 16,
-        "total": 1064
+        "total": 1068
       },
       {
         "club_badge_src": "https://fantasy.premierleague.com/gcs/plfpl-production-adobe-approved/plfpl-production/6301914/6e9589a1-872b-4174-94c4-1a9ea26607c2.png",
@@ -229,58 +229,58 @@
       },
       {
         "club_badge_src": null,
+        "entry": 791285,
+        "entry_name": "ST09",
+        "event_total": 81,
+        "last_rank": 21,
+        "player_name": "Sujan Timalsina",
+        "rank": 20,
+        "rank_sort": 20,
+        "total": 1013
+      },
+      {
+        "club_badge_src": null,
         "entry": 1490679,
         "entry_name": "Rice Rice Baby",
         "event_total": 84,
         "last_rank": 23,
         "player_name": "Bikash Maharjan",
-        "rank": 20,
-        "rank_sort": 20,
-        "total": 1010
-      },
-      {
-        "club_badge_src": null,
-        "entry": 791285,
-        "entry_name": "ST09",
-        "event_total": 75,
-        "last_rank": 21,
-        "player_name": "Sujan Timalsina",
         "rank": 21,
         "rank_sort": 21,
-        "total": 1007
+        "total": 1010
       },
       {
         "club_badge_src": "https://fantasy.premierleague.com/gcs/plfpl-production-adobe-approved/plfpl-production/3799384/887ae1d9-135e-4a30-82a7-0fc601ed5994.png",
         "entry": 1465381,
         "entry_name": "Nepalese Warriors FC",
-        "event_total": 48,
+        "event_total": 51,
         "last_rank": 20,
         "player_name": "Shishir Joshi",
         "rank": 22,
         "rank_sort": 22,
-        "total": 1003
+        "total": 1006
       },
       {
         "club_badge_src": null,
         "entry": 1756357,
         "entry_name": "ysatnaf 11",
-        "event_total": 53,
+        "event_total": 56,
         "last_rank": 22,
         "player_name": "Pablo Emilio",
         "rank": 23,
         "rank_sort": 23,
-        "total": 983
+        "total": 986
       },
       {
         "club_badge_src": null,
         "entry": 1671771,
         "entry_name": "BsalFc",
-        "event_total": 51,
+        "event_total": 53,
         "last_rank": 24,
         "player_name": "Bishal Ghimire",
         "rank": 24,
         "rank_sort": 24,
-        "total": 974
+        "total": 976
       },
       {
         "club_badge_src": null,
@@ -295,7 +295,7 @@
       }
     ]
   },
-  "last_updated_data": "2026-12-31T09:18:16Z",
+  "last_updated_data": "2026-12-31T17:48:11Z",
   "new_entries": {
     "has_next": false,
     "page": 1,
